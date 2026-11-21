@@ -3405,3 +3405,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest local file is (33), size 292953, mtime 2026-11-13 17:34 UTC, unchanged from ingested v33. md5 of (33) hit EDEADLK on the vault mount, so content was not compared; logged, no workaround. No new file in __inbox. Revenue Pulse untouched.
 - Creators: refreshed via Chrome (generated_at 2026-11-20T12:34:29Z, data for Thu 11/19). 76 pts, 3 of 13 on target (Jim Coventry, +EV Bettors, Jagger May), 1 with no posts (OddsJam).
 - Encryption: ✓ Encrypted, validation ok. Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Tim Schuler, 49,299, Dustin, Gannett). Auto-push log shows push 19e0e29 at 05:35 after the write.
+
+## 2026-11-21
+- Decisions merged: 0 new (Chrome localStorage read OK, 7 found, all already merged; Google Form not set up, QUEUE_SINK.formAction empty).
+- Queue: 7 open, 0 added, 0 dropped, 9 in overflow. Lead agents did not run for 11/21 (no proposals/2026-11-21 folder); reused the 11/20 set and flagged it in QUEUE_META.writtenBy. nightsShown bumped for all open cards. This run fired about 8 hours after its 05:32 MT schedule. Several cards are past due (rw-mrr-restatement-framing 11/17; px deeplink, staff status message, nextbet, support hours, Gannett 11/20).
+- Proposal files present: none for 11/21; 11/20 set (finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds) reused.
+- KPI tiles: 7 live / 1 stale / 6 pending. Nothing demoted (oldest live asOf is 11/12), no new lead KPIs. Mission Control still treated as illustrative.
+- Forecast scan: newest local file is (33), size 292953, mtime 2026-11-13 17:34 UTC, unchanged from ingested v33. No file in __inbox. Revenue Pulse untouched.
+- Creators: scoreboard fetched via Chrome (cloud proxy blocked the host), generated_at 2026-11-21T20:37:59Z. Scored for Fri 11/20 from per-day history: 81 pts, 1 of 13 on target (Dustin, unscored by analysis), OddsJam account had no posts. Tweets, replies, likes and RTs are API window totals. The snapshot also includes partial Sat 11/21.
+- Encryption: ✓ Encrypted, validation ok. Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Tim Schuler, 49,299, Dustin, Gannett).
