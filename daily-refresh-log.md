@@ -3414,3 +3414,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest local file is (33), size 292953, mtime 2026-11-13 17:34 UTC, unchanged from ingested v33. No file in __inbox. Revenue Pulse untouched.
 - Creators: scoreboard fetched via Chrome (cloud proxy blocked the host), generated_at 2026-11-21T20:37:59Z. Scored for Fri 11/20 from per-day history: 81 pts, 1 of 13 on target (Dustin, unscored by analysis), OddsJam account had no posts. Tweets, replies, likes and RTs are API window totals. The snapshot also includes partial Sat 11/21.
 - Encryption: ✓ Encrypted, validation ok. Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Tim Schuler, 49,299, Dustin, Gannett).
+
+## 2026-11-22 (chief-of-staff 5:30, scheduled 05:32 MT, fired ~12:03 MT)
+- Decisions merged: 0 new (Chrome localStorage read OK, 7 found; Google Form not set up)
+- Queue: 7 open, 2 added (Onyx and Polymarket overdue invoices as one merged finance card; Polymarket 90K follow-up), 2 dropped as resolved (staff status message, GAN unpublish), 7 overflow. Lead agents did not run 11/22 (no folder), so the 11/21 proposals were used.
+- Proposal files present (11/21): finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr and oddsjam were EDEADLK on the mount at first and read after retries.
+- KPI tiles: 8 live / 1 stale / 5 pending
+- Forecast scan: v33 unchanged, no newer file under gamb/ (find -newer clean)
+- Creators: refreshed (generated_at 2026-11-22T19:06:58Z); scored Sat 11/21 is 34 pts, 0 of 13 on target, 6 creators unscored; API window includes partial Sun 11/22
+- Encryption OK, leak probe clean (0 hits), auto-push.log showed a push (bed79a6) on tail; rechecked below

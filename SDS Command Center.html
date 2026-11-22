@@ -1327,11 +1327,11 @@
     </div>
 
     <!-- Sunday combine callout (X-able; refreshed weekly by sunday-team-briefing; dismissal keyed to data-week so a new Sunday re-shows it) -->
-    <div id="sec-combine" data-week="2026-11-22" style="position:relative; border:1px solid var(--purple); background:var(--purple-dim, rgba(124,58,237,0.12)); border-radius:10px; padding:14px 42px 14px 16px; margin-bottom:16px; font-size:13px; color:var(--text-secondary); line-height:1.5;">
+    <div id="sec-combine" data-week="2026-11-15" style="position:relative; border:1px solid var(--purple); background:var(--purple-dim, rgba(124,58,237,0.12)); border-radius:10px; padding:14px 42px 14px 16px; margin-bottom:16px; font-size:13px; color:var(--text-secondary); line-height:1.5;">
         <button onclick="dismissCombine()" title="Dismiss for this week" aria-label="Dismiss" style="position:absolute; top:7px; right:10px; background:none; border:none; color:var(--text-muted); font-size:22px; line-height:1; cursor:pointer; padding:2px 6px;">&times;</button>
-        <strong style="color:var(--text-primary);">Combine step &mdash; this week&rsquo;s sheet is staged, not merged.</strong> Open the dated sheet, copy the rows, then paste <strong>values-only</strong> (<code>Cmd/Ctrl+Shift+V</code>) into the master <strong>ToDos by Lead (9.7.26)</strong> tab so your colors, hidden columns, widths and titles survive. Delete the weekly file afterwards. Your 73 rows are carried forward verbatim; the 17 new Slack findings sit below a <em>&ldquo;new from slack - add these?&rdquo;</em> divider in each block as suggestions to approve.
+        <strong style="color:var(--text-primary);">Combine step &mdash; this week&rsquo;s sheet is staged, not merged.</strong> Open the dated sheet, copy the rows, then paste <strong>values-only</strong> (<code>Cmd/Ctrl+Shift+V</code>) into the master <strong>ToDos by Lead (9.7.26)</strong> tab so your colors, hidden columns, widths and titles survive. Delete the weekly file afterwards. Your 73 rows are carried forward verbatim; the 16 new Slack findings sit below a <em>&ldquo;new from slack - add these?&rdquo;</em> divider in each block as suggestions to approve.
         <span style="display:block; margin-top:6px;">
-            <a href="https://docs.google.com/spreadsheets/d/1GCW2egemcvSvo1oSrCLQde4abyodA5x0AtD9vyfeqlU/edit?usp=drivesdk" target="_blank" style="color:var(--purple); font-weight:600; text-decoration:none;">This week&rsquo;s dated sheet &#8599;</a>
+            <a href="https://docs.google.com/spreadsheets/d/1mpPZtk02tHiQCBXQDGI0m793QdBg7bTYJ6ulnfx-UvY/edit?usp=drivesdk" target="_blank" style="color:var(--purple); font-weight:600; text-decoration:none;">This week&rsquo;s dated sheet &#8599;</a>
             &nbsp;&middot;&nbsp;
             <a href="https://docs.google.com/spreadsheets/d/1blu7IIPSvhPE9djlYOvxok5Jtxy-N9nsatDqNhKshLg/edit?gid=1758027542#gid=1758027542" target="_blank" style="color:var(--purple); font-weight:600; text-decoration:none;">Master &middot; To-Dos by Lead &#8599;</a>
         </span>
@@ -1344,7 +1344,7 @@
         <div class="section collapsed" id="sec-strategic">
             <div class="section-header" onclick="toggleSection('sec-strategic')">
                 <h2>Strategic Context Questions</h2>
-                <span class="freshness-chip" title="Refreshed by the Sunday team briefing">updated Nov 22</span>
+                <span class="freshness-chip" title="Refreshed by the Sunday team briefing">updated Nov 15</span>
                 <span class="section-chevron">&#9660;</span>
             </div>
             <div class="section-body">
@@ -1356,17 +1356,17 @@
                     #sec-strategic #strategicQuestions li.strat-done .strat-text{ text-decoration:line-through; opacity:0.45; }
                 </style>
                 <div style="margin-bottom:14px; font-size:12px; color:var(--text-secondary);">
-                    <strong style="color:var(--text-secondary);">Updated Sun, Nov 22, 2026.</strong> The week's cross-cutting questions to walk in with &mdash; <em>check one to cross it off</em> once it's no longer a strategic focus (saved on this device). Full person-by-person checklist &rarr;
+                    <strong style="color:var(--text-secondary);">Updated Sun, Nov 15, 2026.</strong> The week's cross-cutting questions to walk in with &mdash; <em>check one to cross it off</em> once it's no longer a strategic focus (saved on this device). Full person-by-person checklist &rarr;
                     <a href="https://docs.google.com/spreadsheets/d/1blu7IIPSvhPE9djlYOvxok5Jtxy-N9nsatDqNhKshLg/edit?gid=1758027542#gid=1758027542" target="_blank" style="color:var(--purple); font-weight:600; text-decoration:none;">To-Dos by Lead &#8599;</a>
                 </div>
                 <ol id="strategicQuestions">
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Why is OJ MRR sliding?</strong> MRR bot went $1.129M (11/15) to $1.116M (11/18), three straight down days, converted trials down ~15% WoW, and the 2x trial-event spike is unverified. Brian mapped mid-funnel owners Tuesday, Sendblue is the only play and had weekend errors. <span style="color:var(--text-muted);">Desired: one owner per mid-funnel tactic, trial events verified before anyone reads the 2x2, a backup channel if Sendblue breaks.</span></span></label></li>
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Which MRR is real?</strong> You had $1.063M, Pedro&rsquo;s view looked low on RotoWire and you only have DGF + OJ. RW restatement and v33 are still floating. KJ starts 11/30. <span style="color:var(--text-muted);">Desired: one MRR table by brand incl. RW, signed off before earnings travel the week of 11/29.</span></span></label></li>
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Who runs Optic with Ryan out?</strong> Pragmatic is ceasing as a B2B, DAZN Bet is negotiating, the Nov/Dec invoicing tracker has no owner, Apuesta needs you + Stein, BetMGM Tennessee is on you. <span style="color:var(--text-muted);">Desired: one named delegate for contracts and invoicing, a Pragmatic customer-capture plan this week.</span></span></label></li>
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Who covers ESPN escalations?</strong> Biagio is alone overnight Europe, Rohan is MIA when tagged, you said we&rsquo;re struggling and asked for support hours. Vincenzo suggested a hire. <span style="color:var(--text-muted);">Desired: a support-hours schedule and a named backup for ESPN this week.</span></span></label></li>
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Is eng thin going into December?</strong> Principal eng search needs ~10 interviews, Vincenzo is out most of December, MTS investment plan question has no reply, live-odds slow complaint unaddressed. <span style="color:var(--text-muted);">Desired: a December coverage owner and an answer on the MTS plan.</span></span></label></li>
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">What do we run for Black Friday?</strong> Projections launch Tue 11/24 at $199 (BF $149), RW $49.99 annual pass and an OJ 50% off proposal are on the table, and the sport-split pass call has sat with you since 10/21. <span style="color:var(--text-muted);">Desired: BF offers locked by Monday, sport-split decided or parked until January.</span></span></label></li>
-                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">What is sitting on you?</strong> Gavin&rsquo;s 5y plan + KPI history for the refi (no reply since 11/9), Apuesta indemnity approval, Tennessee email to Michael Stein, Theo and the RW talent call, all-hands Friday still unscheduled. <span style="color:var(--text-muted);">Desired: each closed or delegated by Monday noon.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Which RW number do we stand behind?</strong> ChartMogul counted Braintree subs that never renewed since summer 2024, Nick&rsquo;s patch runs all weekend, and Tim wants to suppress everything reported so far. Forecast v33 just replaced the odd v32 too. <span style="color:var(--text-muted);">Desired: One restated subs/MRR baseline and one message to staff before Monday.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">What do we tell Kevin before earnings?</strong> The RW growth story was going out as very solid future growth, and the restatement lowers the base. Earnings travel is the week of 11/29. <span style="color:var(--text-muted);">Desired: A restated baseline and a narrative Kevin has seen before 11/29.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Who signs while Ryan is out?</strong> The Apuesta OO agreement still has uncapped third-party IP indemnity and SLA wording open, IGM came back with comments, and Fantrax sent a letter agreement. Leo and Abe are covering with no visible reply. <span style="color:var(--text-muted);">Desired: One delegate and a cap position on indemnity this week.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Who owns OJ incidents?</strong> Redis alerts and arb worker pressure on 11/9, then the custom_ev queue at 30,643 messages on 11/10, with only a passing &rsquo;all good&rsquo; in channel. <span style="color:var(--text-muted);">Desired: A named owner and a short postmortem on the queue.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">What are the pod priorities for Monday&rsquo;s Loom?</strong> Nick&rsquo;s RW product-pod list was due 11/13 and hasn&rsquo;t landed, Tim is taking three priority boxes and asked whether Theo sets them. <span style="color:var(--text-muted);">Desired: One priority list per pod locked before the Loom goes out.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Is OJ core eroding behind Momentum?</strong> MRR is $1.128M, up only 0.32%, with Momentum +7.5% while Prediction Traders and Sharp Money Pro are both down. Trial to paid is under 12% and iMessage experiments are stuck waiting on dev/prod secrets. <span style="color:var(--text-muted);">Desired: A trial-to-paid target and the iMessage secrets unblocked.</span></span></label></li>
+                    <li><label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer;"><input type="checkbox" class="strat-check" onchange="stratToggle(this)"><span class="strat-text"><strong style="color:var(--text-primary);">Which asks to leads are sitting on you?</strong> Jeremy&rsquo;s setup ask (11/11), Vincenzo&rsquo;s enrollment doc (11/13), Nick&rsquo;s Claude account switch and Tim&rsquo;s staff-framing question all have no visible reply. <span style="color:var(--text-muted);">Desired: Every open ask to a lead answered or delegated by Monday noon.</span></span></label></li>
                 </ol>
             </div>
         </div>
@@ -1658,33 +1658,32 @@ const DATA = {
         "abovePct": -9.45
     },
     "creators": {
-        "date": "2026-11-20",
-        "ingestedAt": "2026-11-21T13:40:00-07:00",
-        "generatedAt": "2026-11-21T20:37:59.379Z",
+        "date": "2026-11-21",
+        "ingestedAt": "2026-11-22T12:15:00-07:00",
+        "generatedAt": "2026-11-22T19:06:58.836Z",
         "totals": {
-            "allPoints": 80,
-            "allHit": 1,
+            "allPoints": 34,
+            "allHit": 0,
             "allTotal": 13,
-            "ojPoints": 18,
+            "ojPoints": 20,
             "ojTotal": 4,
-            "rwPoints": 47,
+            "rwPoints": 14,
             "rwTotal": 8
         },
-        "leaders": [
+        "leaders": [],
+        "laggards": [
             {
                 "handle": "SportsByDustin",
                 "name": "Dustin",
                 "pod": "DGF",
-                "pts": 15,
-                "tweets": 12,
-                "replies": 7,
-                "likes": 25,
-                "rts": 1,
-                "onTarget": true,
-                "reason": "Hit target on Fri 11/20 (15/10 pts)."
-            }
-        ],
-        "laggards": [
+                "pts": 0,
+                "tweets": 0,
+                "replies": 0,
+                "likes": 0,
+                "rts": 0,
+                "onTarget": false,
+                "reason": "No posts on Sat 11/21 (unscored)."
+            },
             {
                 "handle": "OddsJam",
                 "name": "OddsJam",
@@ -1695,7 +1694,55 @@ const DATA = {
                 "likes": 0,
                 "rts": 0,
                 "onTarget": false,
-                "reason": "No posts on Fri 11/20."
+                "reason": "No posts on Sat 11/21 (unscored)."
+            },
+            {
+                "handle": "JagSays",
+                "name": "Jagger May",
+                "pod": "RW",
+                "pts": 0,
+                "tweets": 0,
+                "replies": 0,
+                "likes": 0,
+                "rts": 0,
+                "onTarget": false,
+                "reason": "No posts on Sat 11/21 (unscored)."
+            },
+            {
+                "handle": "Jeff_Erickson",
+                "name": "Jeff Erickson",
+                "pod": "RW",
+                "pts": 0,
+                "tweets": 0,
+                "replies": 0,
+                "likes": 0,
+                "rts": 0,
+                "onTarget": false,
+                "reason": "No posts on Sat 11/21 (unscored)."
+            },
+            {
+                "handle": "RealJRAnderson",
+                "name": "James Anderson",
+                "pod": "RW",
+                "pts": 0,
+                "tweets": 0,
+                "replies": 0,
+                "likes": 0,
+                "rts": 0,
+                "onTarget": false,
+                "reason": "No posts on Sat 11/21 (unscored)."
+            },
+            {
+                "handle": "wha1en",
+                "name": "Nick Whalen",
+                "pod": "RW",
+                "pts": 0,
+                "tweets": 0,
+                "replies": 0,
+                "likes": 0,
+                "rts": 0,
+                "onTarget": false,
+                "reason": "No posts on Sat 11/21 (unscored)."
             }
         ],
         "midTier": [
@@ -1703,78 +1750,50 @@ const DATA = {
                 "handle": "EVBettors",
                 "name": "+EV Bettors",
                 "pod": "OJ",
-                "pts": 9,
-                "reason": "Under target. 9 pts on Fri 11/20."
-            },
-            {
-                "handle": "JimCoventryNFL",
-                "name": "Jim Coventry",
-                "pod": "RW",
                 "pts": 8,
-                "reason": "Under target. 8 pts on Fri 11/20."
-            },
-            {
-                "handle": "Jeff_Erickson",
-                "name": "Jeff Erickson",
-                "pod": "RW",
-                "pts": 9,
-                "reason": "Under target. 9 pts on Fri 11/20."
-            },
-            {
-                "handle": "johns_tailgate",
-                "name": "John McKechnie",
-                "pod": "RW",
-                "pts": 9,
-                "reason": "Under target. 9 pts on Fri 11/20."
-            },
-            {
-                "handle": "JagSays",
-                "name": "Jagger May",
-                "pod": "RW",
-                "pts": 7,
-                "reason": "Under target. 7 pts on Fri 11/20."
+                "reason": "Under target. 8 pts on Sat 11/21."
             },
             {
                 "handle": "clarkknowsball",
                 "name": "Clark Gary",
                 "pod": "OJ",
-                "pts": 6,
-                "reason": "Under target. 6 pts on Fri 11/20."
-            },
-            {
-                "handle": "erik_halterman",
-                "name": "Erik Halterman",
-                "pod": "RW",
-                "pts": 6,
-                "reason": "Under target. 6 pts on Fri 11/20."
-            },
-            {
-                "handle": "BaruthaAlex",
-                "name": "Alex Barutha",
-                "pod": "RW",
-                "pts": 4,
-                "reason": "Under target. 4 pts on Fri 11/20."
+                "pts": 8,
+                "reason": "Under target. 8 pts on Sat 11/21."
             },
             {
                 "handle": "C0llins_Billy",
                 "name": "Billy C",
                 "pod": "OJ",
-                "pts": 3,
-                "reason": "Under target. 3 pts on Fri 11/20."
+                "pts": 4,
+                "reason": "Under target. 4 pts on Sat 11/21."
             },
             {
-                "handle": "RealJRAnderson",
-                "name": "James Anderson",
+                "handle": "JimCoventryNFL",
+                "name": "Jim Coventry",
                 "pod": "RW",
-                "pts": 2,
-                "reason": "Under target. 2 pts on Fri 11/20."
+                "pts": 6,
+                "reason": "Under target. 6 pts on Sat 11/21."
             },
             {
-                "handle": "wha1en",
-                "name": "Nick Whalen",
+                "handle": "johns_tailgate",
+                "name": "John McKechnie",
+                "pod": "RW",
+                "pts": 4,
+                "reason": "Under target. 4 pts on Sat 11/21."
+            },
+            {
+                "handle": "erik_halterman",
+                "name": "Erik Halterman",
                 "pod": "RW",
                 "pts": 2,
-                "reason": "Under target. 2 pts on Fri 11/20."
+                "reason": "Under target. 2 pts on Sat 11/21."
+            },
+            {
+                "handle": "BaruthaAlex",
+                "name": "Alex Barutha",
+                "pod": "RW",
+                "pts": 2,
+                "reason": "Under target. 2 pts on Sat 11/21."
             }
         ]
     }
@@ -1795,9 +1814,9 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-    "writtenAt": "2026-11-21T13:40:00-07:00",
-    "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run 11/21; carried the 11/20 proposals)",
-    "sources": "Proposals 2026-11-20 reused (no 2026-11-21 folder, so lead agents did not run): finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds. Decisions: Chrome localStorage read OK, 7 found, 0 new; Google Form not set up. No cards added or dropped. Overflow held off the page: Polymarket pull-back, OJ packaging, Sam Hill plan ask and events decisions, Optic Product pod owner, Penn invoice thread, three RotoWire items."
+    "writtenAt": "2026-11-22T12:15:00-07:00",
+    "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run 11/22; used the 11/21 proposals)",
+    "sources": "Proposals 2026-11-21 (no 2026-11-22 folder, so lead agents did not run): finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds. Decisions: Chrome localStorage read OK, 7 found, 0 new; Google Form not set up. Dropped as resolved: staff status message, GAN unpublish. New: Onyx and Polymarket overdue invoices (one merged finance card), Polymarket 90K follow-up. Overflow held off the page: Polymarket pull-back, Sam Hill plan ask and events decisions, Optic Product pod owner, three RotoWire items."
 };
 const QUEUE = [
     {
@@ -1838,7 +1857,8 @@ const QUEUE = [
             "Tim 11/13 4:36 PM: 'Bad news: It's gonna suppress all the results we've been reporting.' and 'How do we best frame this with the staff?'",
             "Tracker Fri 11/13 to Sat 11/14: 55,284 to 49,964 subs, $573K to $522K MRR.",
             "Tracker Thu 11/19 (data as of 11/18): 49,299 subs, $514K MRR, down $796 day over day.",
-            "Tim sheet 11.16.26, priority 1: 'First step: Fix ChartMogul issues with Nick.' Due 11/26."
+            "Tim sheet 11.16.26, priority 1: 'First step: Fix ChartMogul issues with Nick.' Due 11/26.",
+            "Tracker bot Sat 11/21 7:00 AM (data as of EOD Fri 11/20): 49,211 paid subs and $511K MRR, 7-day change -0.8%. No post from Tim, Nick or anyone on the restated basis since 11/19."
         ],
         "alternatives": [
             "Post a short correction note in #sds-subscription-performance today so staff do not read the drop as real, then cover it in the Monday Loom",
@@ -1860,10 +1880,18 @@ const QUEUE = [
         "lead": "oddsjam",
         "loop": "decide",
         "priority": 1,
-        "title": "ProphetX: Matt's 'i'll chase pX' to Vincenzo is due today, Fri 11/20, and nothing has moved",
-        "problem": "Matt told Vincenzo on Thu 11/12 'i'll chase pX'. It was due Mon 11/16 and rolled to Fri 11/20 to line up with the deals weekly and the Partnerships trade flow card. Between Thu 11/19 17:20 and Fri 11/20 03:15 there is still no PX message from anyone: the Vincenzo DM, #prj-bet-volume, #sds-paid and #proj-oj-direct-bet are empty, and a Slack search for ProphetX and PX found only an automated ktag-alert about a broken /go/prophetx/offer link on bettexas.com (03:05, a bot, not a person). The facts from yesterday still hold: Underdog wants an ISV deal but lacks the license, Rasile has the bet365 meeting Fri afternoon, and his state level breakdown ask from Wed 11/18 has no visible answer. PX itself (1k a day on weekends before it pulled the 1-click deal, 1.5k a month now per Vincenzo 11/17) has no owner. Cross-lead: very likely the same relationship as partnerships-tradeflow-termination-nov (due Fri 11/20). Merged with the Partnerships trade flow card: Michael Rasile told Matt on Thu 11/12 that a partner gave 14 days notice and turned the trade flow deal off, which puts the end around Thu 11/26. The party and the end date are still not confirmed in writing, and nobody has posted a replacement plan. It is the same relationship, so decide both together.",
-        "recommendation": "Decide today whether you call PX yourself. If not, hand the PX conversation to Michael Rasile now with the 11/17 ISV numbers as the ask, and tell Vincenzo to hold the attribution param removal until Rasile has talked to PX. Decide this together with the Partnerships trade flow card. Ask Rasile to confirm the party and end date from the email chain, and to bring a replacement plan to today's deals weekly.",
+        "title": "ProphetX: Matt's 'i'll chase pX' to Vincenzo was due Fri 11/20 and is now overdue; still no PX message from anyone",
+        "problem": "Matt told Vincenzo on Thu 11/12 'i'll chase pX'. It was due Mon 11/16, rolled to Fri 11/20, and is now a day past. Between Fri 11/20 03:50 and Sat 11/21 13:38 the Vincenzo DM (one unrelated forward), #prj-bet-volume (nothing on PX or bet365), #sds-paid and #proj-oj-direct-bet show no PX activity, and there is no visible readout of Rasile's Friday bet365 meeting or his state level breakdown ask from Wed 11/18. What changed: ISV is becoming the pattern for bet volume. Jamie Mulligan posted Matchbook terms on Fri 11/20 (70% rev share when a user we referred trades through OJ's own ISV, 50% on any trade through OJ's ISV, beta Jan 15, live Feb 1, OAuth docs wanted before Jan 15). On Sat 11/21 Michael Stein sent Rasile a Grandstand form ISV agreement, drafted from the ProphetX form. So PX is the one partner with an OJ integration and no owner while the other ISV deals are moving. PX numbers are unchanged (1k a day on weekends before the 1-click deal was pulled, about 1.5k a month now per Vincenzo 11/17). Cross-lead: same relationship as partnerships-tradeflow-termination-nov.",
+        "recommendation": "Decide this weekend whether you call PX yourself. If not, hand the PX conversation to Michael Rasile with the 11/17 ISV numbers and the new form ISV agreement as the ask, and tell Vincenzo to keep the attribution param until Rasile has talked to PX. Decide together with the Partnerships trade flow card.",
         "where": [
+            {
+                "label": "#prj-bet-volume: Jamie Mulligan on Matchbook commercial terms and ISV rev share (Fri 11/20 13:47)",
+                "url": "https://gdcgroup.slack.com/archives/C0BKSBHPMC4/p1795207640869249"
+            },
+            {
+                "label": "#us-commercial-contracts: Michael Stein sends Rasile a form ISV agreement drafted from the ProphetX form (Sat 11/21 10:34)",
+                "url": "https://gdcgroup.slack.com/archives/C0B7N680CDU/p1795282474925739"
+            },
             {
                 "label": "#prj-bet-volume: Rasile on Underdog ISV deal, license pending (Thu 11/19 11:18)",
                 "url": "https://gdcgroup.slack.com/archives/C0BKSBHPMC4/p1795112323084939"
@@ -1879,105 +1907,38 @@ const QUEUE = [
             {
                 "label": "Vincenzo DM: Matt says he will chase PX (Thu 11/12)",
                 "url": "https://gdcgroup.slack.com/archives/D0871Q0BQUX/p1794538219015309"
-            },
-            {
-                "label": "Michael Rasile DM: Friday meeting, bring something specific (Wed 11/18 17:16)",
-                "url": "https://gdcgroup.slack.com/archives/D08C98VGWSD/p1795047388757219"
-            },
-            {
-                "label": "Rasile DM, 'Jake... 14 days notice' (Thu 2026-11-12)",
-                "url": "https://gdcgroup.slack.com/archives/D08C98VGWSD/p1794538364007829"
-            },
-            {
-                "label": "Rasile DM, Stein view and email chain sent (Thu 2026-11-12 to Fri 2026-11-13)",
-                "url": "https://gdcgroup.slack.com/archives/D08C98VGWSD/p1794540135753899"
-            },
-            {
-                "label": "#prj-bet-volume, ProphetX deep link thread (Thu 2026-11-12)",
-                "url": "https://gdcgroup.slack.com/archives/C0BKSBHPMC4/p1794518619002349"
-            },
-            {
-                "label": "#prj-bet-volume, Rasile 'only getting paid through ISV'",
-                "url": "https://gdcgroup.slack.com/archives/C0BKSBHPMC4/p1794518770801599"
-            },
-            {
-                "label": "SDS - Marketing & Bet Volume Deals agenda",
-                "url": "https://docs.google.com/document/d/1Ec50AC6Z00YmccE4crjXIAxKxz_ee7G_nbX3zPoWbyY/edit"
             }
         ],
         "evidence": [
             "Matt to Vincenzo, Thu 11/12: 'i'll chase pX btw thanks for flagging that again'.",
             "Vincenzo, Tue 11/17: 'these numbers are awful' and 'we went to 1k/day on weekends to 1.5k/month.'",
-            "Rasile, Thu 11/19 11:18: 'spoke with Underdog about an ISV deal - they want to do it they just do not have the license necessary to do so yet.'",
-            "Empty reads 11/19 17:20 to 11/20 03:15: Vincenzo DM, #prj-bet-volume, #sds-paid, #proj-oj-direct-bet. Search for ProphetX/PX returned only a ktag-alert bot post about /go/prophetx/offer (11/20 03:05).",
-            "Rasile DM Thu 11/12: 'they can no longer have the trade flow deal in places so the gave us 14 days notice and turned it off.' No message names the party or an end date."
+            "Michael Stein to Rasile, Sat 11/21 10:34: 'it was drafted internally first based on the ProphetX form, and reflects Milbank's comments.'",
+            "Jamie Mulligan, Fri 11/20 13:47: 'They will be ready on Jan 15th for beta launch, and fully live on Feb 1' and 'Trying to have OAuth and integration documentation ready before Jan 15'.",
+            "Searches for ProphetX and PX in the window (11/20 03:50 to 11/21 13:38) returned no person-written PX message in OJ channels."
         ],
         "alternatives": [
             "Hand PX to Rasile and let Vincenzo remove the attribution param, treating PX as ISV only.",
-            "Keep tracking in place and let Brian and Jeremy run the PX one click user email push, with a PX line added back to the weekly engineering update.",
-            "Accept the end date and ask Rasile and Jamie Mulligan for a replacement plan at the deals weekly."
+            "Keep tracking in place and let Brian and Jeremy run the PX one click user email push, with a PX line added back to the weekly engineering update."
         ],
         "risk": "medium",
         "reversible": true,
-        "authorizes": "Nothing is sent for you. Agents may keep the drafted notes in drafts only.",
+        "authorizes": "Nothing is sent for you. Agents may keep the drafted note in drafts only.",
         "owner": "Matt Restivo",
         "due": "2026-11-20",
         "firstSeen": "2026-11-14",
         "draft": {
             "channel": "Vincenzo Ampolo DM (D0871Q0BQUX)",
-            "text": "hey, hold off on pulling the px attribution param for now. isv numbers are rough and i still owe px a call. i'll tell you by friday if michael is taking it."
+            "text": "hey, hold off on pulling the px attribution param for now. isv numbers are rough and i still owe px a call. i'll tell you by monday if michael is taking it."
         }
-    },
-    {
-        "id": "sds-staff-status-message",
-        "lead": "sds",
-        "loop": "decide",
-        "priority": 1,
-        "title": "All-hands is this afternoon: sync with McKinzey on messaging and settle the RotoWire correction line",
-        "problem": "Thu 11/19 at 2:32 PM MT you asked McKinzey Sayers to 'sync quickly on messaging tomorrow'. She was on the earnings call and offered to chat after. No follow-up is visible in the DM. Silvia Guarino mentioned at 2:24 AM Fri that 'we have an all hands meeting in the afternoon', so it looks scheduled for today, Fri 11/20. Tim Schuler's Fri 11/13 question on how to frame the corrected RotoWire basis with staff still has no answer in his DM (tracker 11/19: 49,299 subs, $514K MRR on the restated series).",
-        "recommendation": "Grab McKinzey this morning to lock the messaging, and decide whether you say the RotoWire correction line yourself or leave it to Tim with his team. Tell Tim which before the meeting.",
-        "where": [
-            {
-                "label": "Matt to McKinzey: sync on messaging tomorrow (Thu 11/19 2:32 PM)",
-                "url": "https://gdcgroup.slack.com/archives/D08D8PHAJP8/p1795123978606029"
-            },
-            {
-                "label": "Silvia: all hands in the afternoon (Fri 11/20 2:24 AM)",
-                "url": "https://gdcgroup.slack.com/archives/C0AEG85AJG5/p1795166688672049"
-            },
-            {
-                "label": "Tim DM: how do we frame this with staff (Fri 11/13)",
-                "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1794612978706819"
-            },
-            {
-                "label": "Tim DM: two all-hands topic options (Wed 11/18)",
-                "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1795028249872659"
-            }
-        ],
-        "evidence": [
-            "Matt to McKinzey Thu 2:32 PM: 'wanted to sync quickly' / 'on messaging tomorrow'",
-            "McKinzey Thu 2:34 PM: 'I'm on earnings call but can chat after'; nothing after in the DM",
-            "Silvia Guarino, #ap-payments Fri 2:24 AM: 'i see we have an all hands meeting in the afternoon'",
-            "Tim's 11/13 framing question still unanswered; RotoWire lead confirms restatement not on the topic list"
-        ],
-        "alternatives": [
-            "Keep the all-hands to priorities and people changes and let Tim explain the RotoWire correction to his own staff"
-        ],
-        "risk": "low",
-        "reversible": true,
-        "authorizes": "Nothing is sent for you. On approve, agents draft all-hands talking points (priorities, Shannon hand-off, RotoWire correction line, creators channel change) to agents/drafts/ for you.",
-        "owner": "Matt Restivo",
-        "due": "2026-11-20",
-        "firstSeen": "2026-11-11"
     },
     {
         "id": "optic-nextbet-leadership-escalation",
         "lead": "optic",
         "loop": "join",
         "priority": 1,
-        "title": "NextBet leadership (CEO, COO, CTO) letter to Shay still has no visible reply or owner",
-        "problem": "Carried, no change. NextBet's CEO, COO and CTO met Mon 11/16 and Shay got a formal letter Tue 11/17 (Plain T-7291, High, assigned to Vincenzo). Vincenzo said 11/18 he does not have time to format it as requested. No Slack message about NextBet from anyone since Wed 11/18, #optic-sales is empty since Tue 11/17 3:32 PM MT, and the Thu 11/19 GTM weekly has not appeared. Ryan is on leave and Vincenzo was in a deposition 11/18, so nobody is named to reply.",
-        "recommendation": "DM Shay for the full NextBet letter and the name of whoever is replying, and offer to join a call with NextBet's COO or CEO this week.",
+        "title": "NextBet leadership letter to Shay: due Fri 11/20 passed, still no visible reply, owner or call",
+        "problem": "Overdue. NextBet's CEO, COO and CTO met Mon 11/16 and sent a formal letter Tue 11/17 (Plain T-7291, High, assigned to Vincenzo). Vincenzo said 11/18 he does not have time to format it as NextBet asked. Since then there is no NextBet message from anyone (Slack search after 11/19: 0 results), no post from Shay in any channel I can search, nothing in Matt's DMs with Sam, Leo or the group DMs, and #optic-sales has only an unrelated reminder from Alex Gerson (Fri 14:02) and Matt's Sat 06:48 prospect post. The Thu 11/19 GTM weekly and the Fri 11/20 one have not appeared. Ryan is on leave. The only possible trace is a Fri 14:16 to 14:19 exchange in Matt's DM with Ryan (Ryan: 'not 100% sure what to respond tbh', 'he's not wrong'; Matt: 'call me when free'), which does not say what it was about, so I am not treating it as the NextBet call. Whether a call or reply happened by phone or text is unknown. Monday 11/23 is the next working day.",
+        "recommendation": "Confirm whether you or Shay already answered NextBet. If not, DM Shay today for the full letter and the name of whoever is replying, and offer to join a call with their COO or CEO on Monday or Tuesday.",
         "where": [
             {
                 "label": "Plain T-7291, NextBet / Optic Odds integration review (#sds-oo-support-plain, Tue 11/17)",
@@ -1988,6 +1949,10 @@ const QUEUE = [
                 "url": "https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1794954772156999"
             },
             {
+                "label": "#optic-sales: latest posts, Alex Gerson Fri 11/20 14:02 (no NextBet content)",
+                "url": "https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1795208535588479"
+            },
+            {
                 "label": "Pipeline lag alert (#sds-optic-alerts, Wed 11/18)",
                 "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795040011815059"
             }
@@ -1995,10 +1960,11 @@ const QUEUE = [
         "evidence": [
             "T-7291: 'The meeting involved our CEO, COO, CTO, senior Engineering, Trading and Product representatives... Optic Odds is becoming fundamental to our entire sports offering.'",
             "Vincenzo 11/18 1:47 AM: 'They ask this to be sent and to be formatted as they want. I don't have time for it.'",
-            "Slack search 'NextBet' after 11/18: 0 results. #optic-sales: no messages since 11/17 3:32 PM MT."
+            "Slack search 'NextBet' after 11/19: 0 results. #optic-sales since 11/20 03:50 MT: only Alex Gerson's RotoWire closed-won reminder (Fri 14:02) and Matt's sportspredict post (Sat 06:48).",
+            "Searches for posts from Shay Scheft and Sam Hill after 11/19: 0 results."
         ],
         "alternatives": [
-            "Leave it with Shay and Vincenzo and ask for a one-line status in the next GTM weekly.",
+            "Leave it with Shay and Vincenzo and ask for a one-line status in Wednesday's GTM sync (Wed 11/25).",
             "Ask Rohan Challa to own the technical write-up so Shay owns the commercial reply."
         ],
         "risk": "high",
@@ -2009,7 +1975,84 @@ const QUEUE = [
         "firstSeen": "2026-11-18",
         "draft": {
             "channel": "DM to Shay Scheft",
-            "text": "shay, saw nextbet's letter after their leadership meeting. can you send me the full email and tell me who is replying? i'm happy to get on a call with their coo or ceo this week. also want to know if wednesday's latency mess touched them, and if this and stoked are the same issue"
+            "text": "shay, saw nextbet's letter after their leadership meeting. can you send me the full email and tell me who is replying? i'm happy to get on a call with their coo or ceo monday or tuesday. also want to know if wednesday's latency mess touched them, and if this and stoked are the same issue"
+        }
+    },
+    {
+        "id": "optic-mts-investment-plan-answer",
+        "lead": "optic",
+        "loop": "decide",
+        "priority": 1,
+        "title": "MTS Lite is now mid-February on Vincenzo's roadmap, not end of year, with two engineers on it. Matt needs to accept the date or change the resourcing",
+        "problem": "Matt asked Vincenzo for 'a roadmap with achievable dates w the staff' in #vrr Thu 11/19 at 8:34 PM MT, and asked 'does that make sense?' Fri 11/20 at 6:49 AM. Vincenzo answered Fri 11/20 at 10:04 AM by pointing back to the roadmap image he posted Tue 11/10 at 10:59 PM: 'You can see MTS light and MTS full. The completion for MTS Lite is mid-February. It's due to the resources, it's just Salvo and Biagio.' So the roadmap exists and the date is mid-February 2027. That conflicts with three earlier statements. Ryan said Thu 11/5 that MTS lite is end of year. Vincenzo said Thu 11/19 that Ahti and Biagio are working on MTS (now it is Salvo and Biagio, and Ahti's risk scope is not mentioned). On 11/10 Vincenzo wrote that Salvo works closer to Ahti on product features and that Biagio is the only person who can debug the whole core stack, so Biagio is also the escalation backstop. The same Biagio is named as the Switcher builder, the MTS base, and the person asked to cover Copilot latency debugging. His proposed fix is the two roles already open (a senior engineer and a support person) plus a risk team he still needs to define with Ahti. Matt called MTS 'the most important initiative in the company' on 11/5. The 2027 plan carries $529,200 of MTS minimum guarantees and $0 in 2026, so a mid-February Lite pushes the customer-ready date later than the end-of-year framing. I could not read the roadmap image, so I cannot say what the MTS Full date is or what scope Lite means. No reply from Matt after 10:04 AM Fri is visible. Separately, Matt's 11/20 10:28 AM DM thread with Gavin Smith shows the 2027 budget carries one MTS hire; Vincenzo is describing two (senior engineer and support). That is a finance and product mismatch to settle in the same conversation.",
+        "recommendation": "Make the call Monday: either accept mid-February for MTS Lite, or change the inputs. Inputs to change are who is on it (free Salvo and Biagio from other work, move Ahti to own risk scope now, or bring in a contractor), the Lite scope (what is the smallest version that goes in front of a real customer), and the hire timing. Ask Vincenzo for one line per option: date for Lite, date for Full, who is on it, and what drops. Also ask who covers Biagio's escalation load while he builds.",
+        "where": [
+            {
+                "label": "Vincenzo: 'completion for MTS Lite is mid-February... just Salvo and Biagio' (#vrr, Fri 11/20 10:04 AM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795194275052999"
+            },
+            {
+                "label": "Matt: 'does that make sense?' (#vrr, Fri 11/20 6:49 AM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795182548049859"
+            },
+            {
+                "label": "Matt: 'with achievable dates w the staff' (#vrr, Thu 11/19 8:34 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795145666211939"
+            },
+            {
+                "label": "Vincenzo's roadmap image (#vrr, Tue 11/10 10:59 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1794376774753549"
+            },
+            {
+                "label": "Vincenzo: Biagio is the only core person, Salvo works with Ahti, looking for a Principal engineer (#vrr, Tue 11/10 9:51 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1794372682688639"
+            },
+            {
+                "label": "Matt: 'need to settle this in the next 24hrs before next 6w pods' (#vrr, Tue 11/10)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1794370828275769"
+            },
+            {
+                "label": "Vincenzo: Ahti and Biagio on MTS, hire a senior person and a support person, risk team TBD with Ahti (#vrr, Thu 11/19 5:39 to 5:40 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795135222288299"
+            },
+            {
+                "label": "Ryan: MTS lite end of year, MTS full next year (#vrr, Thu 11/5 5:16 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1793924165200009"
+            },
+            {
+                "label": "Matt: 'it's the most important initiative in the company' (#vrr, Thu 11/5 7:31 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1793932265247979"
+            },
+            {
+                "label": "Matt and Gavin Smith DM on 2027 new hires (context for the hire mismatch)",
+                "url": "https://gdcgroup.slack.com/archives/D09NJB2N0QY/p1795195688620799"
+            }
+        ],
+        "evidence": [
+            "Vincenzo, #vrr Fri 11/20 10:04 AM MT: 'this is the roadmap i shared with you 10 days ago. You can see MTS light and MTS full. The completion for MTS Lite is mid-February. It's due to the resources, it's just Salvo and Biagio.'",
+            "Ryan, #vrr Thu 11/5: MTS lite is end of year, MTS full is next year (carried from last run). Conflict with mid-February is between Ryan 11/5 and Vincenzo 11/20.",
+            "Vincenzo, #vrr Thu 11/19 5:39 PM MT: 'Ahti and Biagio are already working on MTS.' On 11/20 the named people are Salvo and Biagio. Conflict is between Vincenzo 11/19 and Vincenzo 11/20.",
+            "Vincenzo, #vrr Tue 11/10 9:51 PM MT: 'Salvo is working closer to Ahti for more product features... core new development is in Biagio.' Roadmap image posted 10:59 PM the same night.",
+            "Vincenzo, #vrr Thu 11/19 5:40 PM MT: investment is 'another senior person to work with Biagio and a support person', risk team 'need to iron that through with Ahti'. Same two roles as the Eng update Nov 16 'Hiring: 1 Support, 1 Sr Eng/Principal'.",
+            "Matt, #vrr Thu 11/19 8:34 PM MT: 'i'm looking for a roadmap' and 'with achievable dates w the staff'. No Matt message after Vincenzo's 10:04 AM Fri reply.",
+            "Matt and Gavin Smith DM, Fri 11/20 10:28 AM MT: Gavin says the 2027 plan has two new hires including an MTS person. Vincenzo's plan has two MTS-related hires (senior engineer and support). Compare 2027 plan before approving either.",
+            "SDS 2027 plan (Oct 15 deck, from earlier runs): MTS minimum guarantees $529,200 in 2027, $0 in 2026.",
+            "No MTS post in #sds-oo-eng, #sds-oo-product or the Ryan+Ahti MTS group DM between 11/20 3:50 AM and 11/21 1:38 PM."
+        ],
+        "alternatives": [
+            "Accept mid-February for MTS Lite and ask only for a monthly checkpoint with Vincenzo and Ahti.",
+            "Ask Ahti, as product owner, to propose a smaller Lite scope that can reach a pilot customer in December, with Vincenzo adding engineering dates.",
+            "Hold a 30 minute working session this week with Vincenzo, Ahti and Biagio and settle the plan live."
+        ],
+        "risk": "medium",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you. A draft DM to Vincenzo is below for you to send yourself.",
+        "owner": "Vincenzo Ampolo",
+        "due": "2026-11-23",
+        "firstSeen": "2026-11-19",
+        "draft": {
+            "channel": "DM to Vincenzo Ampolo (or reply in #vrr)",
+            "text": "v, got it on feb for mts lite. that's two months after what ryan told me and i don't want to just accept it. send me three lines by monday: lite date, full date, who is on it. then one version where we pull ahti or a contractor in and one smaller lite that gets in front of a real customer sooner, with what drops in each. and tell me who covers biagio's escalations while he builds. let's decide monday"
         }
     },
     {
@@ -2017,9 +2060,9 @@ const QUEUE = [
         "lead": "optic",
         "loop": "decide",
         "priority": 1,
-        "title": "Optic escalation coverage: still no written US night or European night schedule, and overnight alerts in #sds-optic-alerts show no human reply",
-        "problem": "Unchanged since Wed 11/18: after Matt fielded the ESPN and Penn escalation himself, Vincenzo said the US escalation owner was not reachable when tagged and that Biagio alone cannot do escalations deep at night in Europe. Matt asked 'can we just schedule his support hours?' and 'if he's not gunna answer it has to be scheduled'. No schedule or reply is visible as of Fri 11/20 3:15 AM MT. New overnight signals: #sds-optic-alerts (bot posts only) shows the FanDuel ncaaf stream probe 'main delivery slow' alert firing and resolving about 11 times between Thu 5:24 PM and Fri 3:06 AM MT, at 76 to 100 percent of odds over 1 second when firing; a Copilot celery queue alert at 12:03 AM (queue-copilot-odds 22,909 messages against a 20,000 limit); and a v4 daily CLV and grading job failure at 1:58 AM. No human acknowledgement is visible in that channel, though responses may happen in other tools. In #sds-oo-support Shay flagged 'Pinnacle is down' at 2:33 AM MT and Salvo Polizzi answered at 2:38 AM that it was up, so European daytime responders are covering the early morning US hours. The two open hires (support engineer, Sr Eng or Principal) match what Vincenzo named as the MTS investment. This card is about coverage, not performance.",
-        "recommendation": "Ask Vincenzo for a written escalation rota by Fri 11/20 with a named primary and backup for US day, US night and European night, hours, and tag rules for ESPN, Penn and Copilot customers, including who acknowledges #sds-optic-alerts. Matt reviews it. Keep hiring separate.",
+        "title": "Optic escalation coverage: second Friday-night incident handled live with Vincenzo in the thread, still no written US night or Europe night rota",
+        "problem": "Unchanged since Wed 11/18: Matt asked 'can we just schedule his support hours?' and 'if he's not gunna answer it has to be scheduled'. No schedule, rota or reply from Vincenzo is visible as of Sat 11/21 1:38 PM MT, and a search for escalation, on call and rota after 11/19 found nothing. The card's original due date was Fri 11/20. New since last run: Thu 11/20 6:41 PM MT Penn (Pascal D'Ambrosio) wrote in the ESPN and Penn channel that two live NCAAF games (Bowling Green/Toledo and UTEP/Air Force) had been moved to finished and dropped off odds screens. Vincenzo forwarded it at 6:42 PM and was in the thread himself with Sam Fonseca, who cleared the cached Redis key at 7:11 PM and the games returned (31 replies). Sam found the data source Sportrix sent 'stopped' then 'ended' mid-game and Optic cached it. Scott Goodell proposed a failsafe in both directions, and Vincenzo texted the source. Vincenzo pinged Rohan Challa at 6:54 PM to look at the screen and no reply from Rohan is visible in the thread. Resolution took about 30 minutes from Penn's post, which is fast, but it relied on Vincenzo and two data engineers being online at 6:40 PM MT. Overnight, #sds-optic-alerts kept firing with no human reply: queue-results Celery queue at 3,000 to 3,400 messages against a 500 limit (hourly, 9:58 PM Thu to 3:58 AM Sat MT), the FD ncaaf stream probe alerts flapping, and the v4 daily CLV and grading job failed again (4 fixtures, 3:05 AM Sat). Vincenzo's 11/19 request for a Copilot latency dashboard for ESPN-type escalations was answered by Biagio at 12:55 AM Sat MT: none exists, the push server Grafana dashboard covers Copilot. This card is about coverage, not performance.",
+        "recommendation": "Ask Vincenzo for a written escalation rota by Mon 11/23: named primary and backup for US day, US night and Europe night, hours, who is tagged for ESPN, Penn and Copilot customers, and who acknowledges #sds-optic-alerts overnight (the Celery queue alert has repeated hourly for two nights). Matt reviews it. Keep the two open hires as a separate decision.",
         "where": [
             {
                 "label": "Matt: 'can we just schedule his support hours?' (#vrr, Wed 11/18 8:48 PM)",
@@ -2034,174 +2077,149 @@ const QUEUE = [
                 "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795059412966339"
             },
             {
-                "label": "Copilot celery queue alert 22,909 over 20,000 (#sds-optic-alerts, Fri 11/20 12:03 AM)",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795158192941379"
+                "label": "Penn: NCAAF games moved to finished, off odds screens (#oo-pub-espn-opticodds, Thu 11/20 6:41 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C08RYPFKENP/p1795225314455019"
             },
             {
-                "label": "v4 daily CLV and grading job failed (#sds-optic-alerts, Fri 11/20 1:58 AM)",
+                "label": "Vincenzo escalates in #sds-oo-support, 31-reply thread (Thu 11/20 6:42 to 7:22 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795225363056409"
+            },
+            {
+                "label": "Sam: removed the redis key, back on screen (Thu 11/20 7:11 PM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795227107776879"
+            },
+            {
+                "label": "Biagio: no Copilot dashboard, push server Grafana covers it (#sds-oo-eng, Sat 11/21 12:55 AM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKP96BX/p1795247731519099"
+            },
+            {
+                "label": "#sds-optic-alerts channel (Celery queue-results alerts through Sat 11/21 3:58 AM MT)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9"
+            },
+            {
+                "label": "v4 daily CLV and grading job failed (#sds-optic-alerts, Fri 11/20 1:58 AM, earlier failure)",
                 "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795165098734749"
-            },
-            {
-                "label": "Shay: Pinnacle is down; Salvo Polizzi: seeing it up (#sds-oo-support, Fri 11/20 2:33 to 2:38 AM)",
-                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795167231339569"
-            },
-            {
-                "label": "Vincenzo asks for a Copilot latency dashboard for ESPN type escalations (#sds-oo-eng, Thu 11/19 12:02 PM)",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKP96BX/p1795114934252929"
             }
         ],
         "evidence": [
-            "Vincenzo, #vrr 11/18 8:36 PM: 'Biagio alone cannot do escalations as is deep at night in Europe.' Matt: 'can we just schedule his support hours?' No reply visible.",
-            "#sds-optic-alerts Fri 11/20 12:03 AM: 'queue-copilot-odds: 22,909 messages (limit: 20,000, consumers: 72)'. No human reply in channel.",
-            "#sds-optic-alerts, Thu 11/19 5:24 PM to Fri 11/20 3:06 AM MT: FD ncaaf stream probe alert fired repeatedly (for example 99.93 percent of odds over 1 s at 12:25 AM, 100 percent at 3:01 AM), no human reply in channel.",
-            "#sds-optic-alerts Fri 11/20 1:58 AM: 'v4 daily CLV/grading job FAILED, 1 fixture(s) failed'.",
-            "#sds-oo-support Fri 11/20: Shay 2:33 AM 'Looks like Pinnacle is down', Salvo Polizzi 2:38 AM 'Seeing it up actually atm'.",
-            "Eng update Nov 16: 'Hiring: 1 Support, 1 Sr Eng/Principal'. Vincenzo #vrr 11/19 5:40 PM names the same two hires as the investment."
+            "Matt, #vrr 11/18: 'can we just schedule his support hours?' and 'if he's not gunna answer it has to be scheduled'. No schedule or Vincenzo reply visible as of Sat 11/21 1:38 PM MT; search for escalation, on call, rota after 11/19 found nothing.",
+            "Penn, Thu 11/20 6:41 PM MT: two NCAAF games 'moved to finished and are no longer appearing on odds screens... still in the 1st and 2nd quarter'. Fixed 7:11 PM by Sam clearing a Redis key; root cause a mid-game 'ended' from Sportrix that Optic cached.",
+            "Scott Goodell, #sds-oo-support 7:19 PM Thu: 'we should have a failsafe for this scenario'; a revert-to-v1 safeguard exists for the opposite case (game not completed) but not for early completion. Team owns the fix; no ticket seen.",
+            "#sds-optic-alerts: 'queue-results: 3,016 messages (limit: 500, consumers: 13)' at Sat 11/21 3:58 AM MT, 3,253 at 1:58 AM, 3,431 at 12:58 AM, 3,036 at Fri 11:58 PM. No human reply in channel.",
+            "#sds-optic-alerts Sat 11/21 3:05 AM MT: 'v4 daily CLV/grading job FAILED, 4 fixture(s) failed' (1 fixture failed on Fri 11/20 1:58 AM). No human reply in channel.",
+            "Biagio, #sds-oo-eng Sat 11/21 12:55 AM MT: 'there's no copilot specific dashboard at the moment but the push server dashboard in grafana covers copilot also.' Vincenzo had pinged the thread 'Ping.' Fri 11/20 7:34 PM MT.",
+            "Rohan Challa was pinged by Vincenzo Fri 6:54 PM MT in the support thread; no Rohan reply is visible in that thread. Rohan posted in #sds-data-requests Fri 1:40 PM MT. Coverage observation only."
         ],
         "alternatives": [
             "Ask Vincenzo to propose the rota and Matt only approves it.",
-            "Treat the two hires as the fix and accept the gap until they start. Not recommended with ESPN and Penn live."
+            "Ask Shay Scheft (support lead) to draft the rota from the people already answering in #sds-oo-support, with Vincenzo naming the engineering backup.",
+            "Treat the two hires as the fix and accept the gap until they start. Not recommended with ESPN and Penn live and NCAAF and NFL weekends ahead."
         ],
         "risk": "high",
         "reversible": true,
         "authorizes": "Nothing is sent for you. A draft DM to Vincenzo is below for you to send yourself. This card does not authorize any personnel action.",
         "owner": "Vincenzo Ampolo",
-        "due": "2026-11-20",
-        "firstSeen": "2026-11-19",
-        "draft": {
-            "channel": "DM to Vincenzo Ampolo",
-            "text": "v, on last night's escalation. i need a written coverage schedule by end of day. primary and backup for us day, us night and euro night, with hours, who gets tagged for espn, penn and copilot, and who acknowledges the optic alerts channel overnight. if there's a hole tell me where and we'll figure out the hire. i don't want to be the one answering at 9pm"
-        }
-    },
-    {
-        "id": "partnerships-gan-cms-unpublish-nov",
-        "lead": "partnerships",
-        "loop": "unblock",
-        "priority": 1,
-        "title": "Gannett CMS change could cut Gannett search revenue by 50%+; Jamie and Craig need to know if Matt or Kevin should call GAN execs",
-        "problem": "Thu 2026-11-19 08:09 MT Jamie told the group that GAN changed its CMS (Presto) so URLs lose dates and said GAN does not want us to unpublish and republish content. Kates says that daily unpublish and republish is what built the Gannett revenue and that GAN's SEO team had OK'd it. Jamie's first estimate was a revenue hit of more than 50%, and he told GAN 60%. GAN raised a red flag on their side and Caroline at GAN is in the loop. A call ran around 09:30 to 10:30 MT and Maia said a USAT editor (Richard) is the biggest blocker. At 11:18 Jamie asked whether to flag Kevin and/or Lee because there may be no path back to the normal process. Craig said he had flagged them and would update them this afternoon. Kates is looking at other newspaper sites for short-term wins and says November may still come close to projection but later months will be hard. Jamie sent the one-pager to GAN at 13:49. Nothing after that shows what GAN said or whether Kevin and Lee were updated. The November Gannett forecast is $600,000 of the $1,718,900 affiliate November number, so this is the biggest live revenue risk on the partnerships side. Matt is in the group DM, so this card is about closing the loop, not news.",
-        "recommendation": "Ask Jamie and Craig tonight for the one-line outcome of the GAN call and the one-pager, and whether Kevin and Lee were updated. If GAN has not agreed to revert or allow a workaround by the Fri 2026-11-20 deals weekly, decide there whether Matt makes the exec-level call to GAN.",
-        "where": [
-            {
-                "label": "Jamie flags revenue impact to GAN (group DM)",
-                "url": "https://gdcgroup.slack.com/archives/C0CL478SD7A"
-            },
-            {
-                "label": "Kates on why unpublish and republish matters",
-                "url": "https://gdcgroup.slack.com/archives/C0CL478SD7A/p1795101101436509"
-            },
-            {
-                "label": "Maia: Richard is the biggest blocker",
-                "url": "https://gdcgroup.slack.com/archives/C0CL478SD7A/p1795110363353849"
-            },
-            {
-                "label": "Craig: I flagged them already, will update this afternoon",
-                "url": "https://gdcgroup.slack.com/archives/C0CL478SD7A/p1795112312132729"
-            },
-            {
-                "label": "Kates: November may come close, going forward challenging",
-                "url": "https://gdcgroup.slack.com/archives/C0CL478SD7A/p1795101729174189"
-            },
-            {
-                "label": "Kates posts the one-pager for GAN",
-                "url": "https://gdcgroup.slack.com/archives/C0CL478SD7A/p1795119690736639"
-            }
-        ],
-        "evidence": [
-            "Jamie Mulligan 11/19 08:09 MT: GAN 'do not want us to ever unpublish and republish content... could impact revenue by >50%'",
-            "Jamie Mulligan 11/19 08:10 MT: 'I have already informed GAN this will impact revenue by 60% and they have raised red flag on their side'",
-            "Jamie Mulligan 11/19 11:18 MT: 'Do we need to flag this to Kevin and/or Lee now as we might not have a path to BAU process and it will materially impact revenue'",
-            "Craig Cummings 11/19 11:18 MT: 'I flagged them already' then 'I will update them this afternoon'",
-            "Michael Kates 11/19 08:22 MT: 'We had a fairly strong start to November, so we still may come close to the projection. But going forward will be challenging.'",
-            "Craig Cummings 11/18 reforecast: Gannett November forecast $600,000 (#sds-affiliate-performance)"
-        ],
-        "alternatives": [
-            "Let Jamie and Craig run it with GAN's SEO team and only step in if GAN will not revert by the Fri 2026-11-20 deals weekly.",
-            "Ask Craig to put a revised Gannett Dec and 2027 forecast in the next reforecast so the cost is visible."
-        ],
-        "risk": "high",
-        "reversible": true,
-        "authorizes": "Nothing is sent for you.",
-        "owner": "Jamie Mulligan",
-        "due": "2026-11-20",
-        "firstSeen": "2026-11-19",
-        "draft": {
-            "channel": "Slack DM to Jamie Mulligan and Craig Cummings (Matt sends)",
-            "text": "what came out of the gan call and the one pager? did kevin and lee get the update. if gan wont revert by tmrw's deals weekly i want to know and we decide if i call their execs"
-        }
-    },
-    {
-        "id": "optic-mts-investment-plan-answer",
-        "lead": "optic",
-        "loop": "unblock",
-        "priority": 1,
-        "title": "MTS plan: Vincenzo answered on hires but gave no dates, and Matt has now asked him for a roadmap with achievable dates with the staff",
-        "problem": "Matt asked Vincenzo in #vrr Wed 11/18 at 9:33 PM MT 'how are we looking on the investment plan for MTS'. Vincenzo replied Thu 11/19 at 5:39 to 5:40 PM MT (after last night's read cut off): 'Ahti and Biagio are already working on MTS. Biagio is implementing the switcher which is the base on which the MTS is based on', 'the investment here is to hire another senior person to work with Biagio and a support person. Other investment is the risk team but need to iron that through with Ahti', and 'is this what you have in mind or are you thinking about other investments'. At 8:34 PM MT Matt answered 'i'm looking for a roadmap' and 'with achievable dates w the staff'. No reply from Vincenzo is visible as of Fri 11/20 3:15 AM MT. So the investment question got a partial answer (two hires, a risk team still undefined), and the real ask, a dated roadmap, is open. MTS here means Managed Trading Service. Known from before: Ryan said 11/5 MTS lite is end of year and MTS full is next year; Matt said 11/5 'it's the most important initiative in the company'; the 2027 plan carries $529,200 of MTS minimum guarantees and a Q4 rock to put the MTS MVP in front of real customers. Visible work is still thin: Ahti on the liability flow, Biagio on the Switcher. The C7 PODS tab (as read 11/19) has no MTS line. Vincenzo is at limited capacity and out most of December. No MTS messages appeared in #sds-oo-eng, #sds-oo-product, the Ryan+Ahti MTS group DM or Vincenzo's DM in this window.",
-        "recommendation": "Matt already made the ask in #vrr. Hold Vincenzo to a date: the one page MTS roadmap by Mon 11/23 with workstream owners and dates for MTS lite (end of year) and MTS full, the two hires and the risk team scope, and who runs MTS in December. Have Ahti own the risk and product scope and Vincenzo own engineering dates. Put MTS on the C7 PODS tab.",
-        "where": [
-            {
-                "label": "Matt: 'i'm looking for a roadmap' (#vrr, Thu 11/19 8:34 PM MT)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795145657527929"
-            },
-            {
-                "label": "Matt: 'with achievable dates w the staff' (#vrr, Thu 11/19 8:34 PM MT)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795145666211939"
-            },
-            {
-                "label": "Vincenzo: Ahti and Biagio already on MTS, Switcher is the base (#vrr, Thu 11/19 5:39 PM)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795135164517479"
-            },
-            {
-                "label": "Vincenzo: the investment is a senior hire and a support person, risk team to iron out with Ahti (#vrr, Thu 11/19 5:40 PM)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795135222288299"
-            },
-            {
-                "label": "Vincenzo: 'is this what you have in mind or are you thinking about other investments' (#vrr, Thu 11/19 5:40 PM)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795135243381049"
-            },
-            {
-                "label": "Matt asks about the MTS investment plan (#vrr, Wed 11/18 9:33 PM MT)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795062781031319"
-            },
-            {
-                "label": "Matt: 'it's the most important initiative in the company' (#vrr, Thu 11/5 7:31 PM)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1793932265247979"
-            },
-            {
-                "label": "Ryan: MTS lite (EOY) and MTS full (next year) (#vrr, Thu 11/5 5:16 PM)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1793924165200009"
-            },
-            {
-                "label": "SDS Engineering update, Nov 16 section",
-                "url": "https://docs.google.com/document/d/1rhUX6zj05_CaJKBQc6An8P3EIaZXyOZudHoCif3BMVY/edit"
-            },
-            {
-                "label": "Weekly Ops Sheet, C7 PODS tab",
-                "url": "https://docs.google.com/spreadsheets/d/1jlWSvSU1iOW16OuEKd9DVUUp41x6RG3ewSt9Jw6G5g4"
-            }
-        ],
-        "evidence": [
-            "Vincenzo, #vrr Thu 11/19 5:40 PM: 'the investment here is to hire another senior person to work with Biagio and a support person. Other investment is the risk team but need to iron that through with Ahti.'",
-            "Vincenzo, #vrr Thu 11/19 5:39 PM: 'Biagio is implementing the switcher which is the base on which the MTS is based on.' No dates given.",
-            "Matt, #vrr Thu 11/19 8:34 PM: 'i'm looking for a roadmap' then 'with achievable dates w the staff'. No reply visible through Fri 11/20 3:15 AM.",
-            "Matt, #vrr Thu 11/5: 'there's a lot to build with zero plan' and 'it's the most important initiative in the company'.",
-            "Eng update Nov 16: 'Hiring: 1 Support, 1 Sr Eng/Principal'. #optic-hiring had no posts as of 11/19. The two hires Vincenzo names are the same two open roles, so no new spend is described.",
-            "No MTS post in #sds-oo-eng, #sds-oo-product, Ryan+Ahti MTS group DM or Vincenzo DM between Thu 11/19 5:20 PM and Fri 11/20 3:15 AM.",
-            "SDS 2027 plan (Oct 15 deck, from last run): MTS minimum guarantees $529,200 in 2027, $0 in 2026."
-        ],
-        "alternatives": [
-            "Ask Ahti, as the product owner, to draft the roadmap and have Vincenzo add engineering dates.",
-            "Hold a 30 minute working session with Vincenzo and Ahti this week instead of waiting for a written plan."
-        ],
-        "risk": "medium",
-        "reversible": true,
-        "authorizes": "Nothing is sent for you. A draft DM to Vincenzo is below for you to send yourself.",
-        "owner": "Vincenzo Ampolo",
         "due": "2026-11-23",
         "firstSeen": "2026-11-19",
         "draft": {
-            "channel": "DM to Vincenzo Ampolo (or reply in #vrr)",
-            "text": "v, thanks for the hires answer. what i need is the mts roadmap on one page by monday: lite and full, owner per workstream, a date per milestone you and ahti both believe, what the senior hire, support hire and risk team add and when, and who runs it while you're out in december. please get ahti to own the risk scope. and add mts to the pods tab"
+            "channel": "DM to Vincenzo Ampolo",
+            "text": "v, thanks for jumping on the penn ncaaf thing friday night, sam's fix was fast. but it was you and two data engineers at 6:40pm. i still need the written coverage schedule i asked for wednesday, by monday. primary and backup for us day, us night and euro night, hours, who gets tagged for espn, penn and copilot, and who owns the optic alerts channel overnight. the celery results queue has been over limit for two nights. if there's a hole tell me where and we'll figure out the hire"
+        }
+    },
+    {
+        "id": "finance-ar-aging-report-onyx-poly",
+        "lead": "finance",
+        "loop": "unblock",
+        "priority": 2,
+        "title": "Overdue receivables: Onyx owes about $469K since June and Polymarket is far behind. Hold Gary Malone to a weekly AR aging report starting Monday",
+        "problem": "Fri 11/20 Matt learned Onyx has about $469K unpaid with June invoices still open, and Gary Malone flagged 920K+ of well overdue Grandstand America invoices (Polymarket among them). Kevin McCrystle said none of finance knew until Friday and that Gary owns AR and AP, while Olga and Jean only compile the books. Matt chased Penn and Polymarket personally that day and DMed a Polymarket contact, who pointed him to Liam Roth. At 9:43 PM Matt asked Gary in the AR group for an AR report asap and a weekly one (invoice number, customer, last contact date, amount descending, in 15-30, 30-60, 60-90 and 91+ day buckets). No reply from Gary is visible yet. Pedro's MBR doc also still lists AR aging 60+ as only partial (NetSuite aging report missing), so this report would close that MBR gap too. Month-end is Mon 11/30 and Kevin's team is pushing cash before year end. The Penn and Polymarket chasing is folded into this card. Separately, Jamie Mulligan told Matt on Fri 11/20 that Onyx owes SDS substantial money on data and marketing and they need to talk before the card-rip pitch to Onyx goes further. Kevin asked 'What's substantial?' and nobody has answered.",
+        "recommendation": "On Mon 11/23, check that Gary's first AR aging report landed in the group. If not, ask Kevin McCrystle to get it from Gary that day. Then decide whether Onyx needs a founder-level escalation from you or stays with Elias. Also reply to Jamie's Onyx thread so the card-rip pitch and the collection question have one owner.",
+        "where": [
+            {
+                "label": "Matt asks Gary for AR report and weekly buckets (Fri 11/20 9:43 PM)",
+                "url": "https://gdcgroup.slack.com/archives/C0CLN1B1Z1N/p1795236192160989"
+            },
+            {
+                "label": "Kevin/Jamie/Matt group DM: Onyx not paid since June",
+                "url": "https://gdcgroup.slack.com/archives/C0B5B6C2YTY/p1795233948113219"
+            },
+            {
+                "label": "Kevin: 'They owe 480k?!??' and AR ownership",
+                "url": "https://gdcgroup.slack.com/archives/C0B5B6C2YTY/p1795234708205569"
+            },
+            {
+                "label": "Gary Malone DM: 920K+ Grandstand America invoices overdue (Fri 11/20 5:18 AM)",
+                "url": "https://gdcgroup.slack.com/archives/D087YN8CCES/p1795177120184989"
+            },
+            {
+                "label": "Pedro MBR Automation doc (AR aging 60+ partial)",
+                "url": "https://docs.google.com/document/d/1FoYMdXtREbAGD6J3B4AVniTXbTLEJmQcNhiVQyaPxjQ/edit?tab=t.0"
+            },
+            {
+                "label": "Jamie to Matt on Onyx (thread, 11/20 20:03 MT)",
+                "url": "https://gdcgroup.slack.com/archives/C0C1UMLLE4R/p1795230180032359?thread_ts=1795230152.085129&cid=C0C1UMLLE4R"
+            },
+            {
+                "label": "Kevin McCrystle: 'What's substantial?' (11/20 20:48 MT)",
+                "url": "https://gdcgroup.slack.com/archives/C0C1UMLLE4R/p1795232898867919?thread_ts=1795230152.085129&cid=C0C1UMLLE4R"
+            }
+        ],
+        "evidence": [
+            "Matt to Gary 11/20 9:43 PM: 'just learned onyx owes us 469k and has june invoices outstanding' and asks for the report every week in buckets over 91d, 60-90d, 30-60d, 15-30d",
+            "Gary Malone 11/20 5:18 AM: 'These are all Grandstand America invoices that are well overdue. 920k+ worth.'",
+            "Kevin McCrystle 11/20: 'Crazy none of us knew till now' and 'anything over 15 days late should get ringing alarm bells'",
+            "Kevin McCrystle 11/20: 'Gary Malone' answers who is responsible for AR; Olga and Jean 'just compile the books'",
+            "Pedro MBR doc: 'AR and AR aging 60+ ... Partial. Cube has the balance sheet ... The NetSuite aging report.'",
+            "Jamie Mulligan 11/20 20:03 MT, #project_card_rips thread: 'we need to speak actually on Onyx, I think they owe us substantial money across data and marketing'"
+        ],
+        "alternatives": [
+            "Matt emails the Onyx founder himself (he said he would rather not, as a matter of principle)",
+            "Leave it with Kevin and Jamie, who are already working outstanding revenue as a top priority",
+            "Hand the collection question to Michael Stein or finance and keep the card-rip pitch moving"
+        ],
+        "risk": "medium",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you. Agents may check Monday whether the AR report was posted and draft a reply to Jamie in drafts/ for you to send yourself.",
+        "owner": "Kevin McCrystle",
+        "due": "2026-11-23",
+        "firstSeen": "2026-11-21",
+        "draft": {
+            "channel": "Slack thread reply to Jamie Mulligan in #project_card_rips (Matt sends)",
+            "text": "yes lets talk onyx. send me the number and what's invoiced vs unpaid on data and marketing before monday. holding the card rip pitch until i see it"
+        }
+    },
+    {
+        "id": "sds-poly-90k-followup-liam",
+        "lead": "sds",
+        "loop": "reply",
+        "priority": 2,
+        "title": "You told Liam Roth (Polymarket) you'd follow up on why we invoiced 90k instead of 95,833",
+        "problem": "Fri 11/20 Liam said $95,833.00 is the correct monthly amount and asked why the invoices differ. You said 'idk why we sent 90 i'll follow up' (9:11 PM) and that finance is in Europe. Liam is setting up auto payment. No answer from finance is visible yet.",
+        "recommendation": "Get Gary or Elias to confirm the right amount Monday morning, then send Liam a one-liner so the auto payment is set at the right number.",
+        "where": [
+            {
+                "label": "Liam DM, your promise 11/20 9:11 PM",
+                "url": "https://gdcgroup.slack.com/archives/D0CLHCEUUSU/p1795234303134639"
+            },
+            {
+                "label": "AR group DM with Kevin and Jamie 11/20",
+                "url": "https://gdcgroup.slack.com/archives/C0B5B6C2YTY/p1795234800881339"
+            }
+        ],
+        "evidence": [
+            "Liam 11/20 12:57 PM: '$95,833.00 is the correct amount.'",
+            "Matt 11/20 9:11 PM: 'yea idk why we sent 90 i'll follow up'",
+            "Liam 11/20 9:44 PM: 'I'm working on getting an auto payment in place'"
+        ],
+        "risk": "low",
+        "reversible": true,
+        "authorizes": "Drafts a short reply to Liam for you. Nothing is sent for you.",
+        "owner": "Matt Restivo",
+        "due": "2026-11-23",
+        "firstSeen": "2026-11-21",
+        "draft": {
+            "channel": "DM Liam Roth",
+            "text": "hey liam, confirmed with finance. 95,833 is the right monthly number, the 90 was [reason]. go ahead and set the auto payment at 95,833. thanks again for pushing it through"
         }
     }
 ];
@@ -2218,7 +2236,7 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-    "updatedAt": "2026-11-21T13:40:00-07:00",
+    "updatedAt": "2026-11-22T12:15:00-07:00",
     "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
     "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so MBR tiles stay pending until its actuals and FY26 budget land. Live tiles come from the #oj-b2c and #sds-subscription-performance bots. RotoWire tiles are on the restated ChartMogul basis."
 };
@@ -2258,26 +2276,26 @@ const SDS_KPIS = [
     {
         "group": "OddsJam",
         "label": "B2C Subs",
-        "value": "6,796",
-        "meta": "Subs counted. Customers 4,909 and paying customers 4,511 from the same bot. Fourth straight daily decline (6,816 on 11/16, 6,803 on 11/17, 6,800 on 11/18, 6,796 on 11/19). No newer bot post in window.",
-        "source": "#oj-b2c MRR bot, 2026-11-19",
+        "value": "6,771",
+        "meta": "Subs counted. Customers 4,887, paying 4,488. Down 15 d/d, sixth straight daily decline (6,796 on 11/19).",
+        "source": "#oj-b2c MRR bot, 2026-11-21 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795257983074029)",
         "status": "live",
-        "asOf": "2026-11-19"
+        "asOf": "2026-11-21"
     },
     {
         "group": "OddsJam",
         "label": "B2C MRR",
-        "value": "$1,114,916",
-        "meta": "-0.07% d/d (-$814). Platinum $684,807, Prediction Traders $64,440, Momentum $49,974. USD via static FX, customer discounts excluded (bot fast mode). Turns stale if no post by Thu 11/26.",
-        "source": "#oj-b2c MRR bot, 2026-11-19 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795085182714339)",
+        "value": "$1,112,918",
+        "meta": "-$1,421 (-0.13%) vs yesterday. Platinum $683,166. USD via static FX, customer discounts excluded (bot fast mode).",
+        "source": "#oj-b2c MRR bot, 2026-11-21",
         "status": "live",
-        "asOf": "2026-11-19"
+        "asOf": "2026-11-21"
     },
     {
         "group": "OddsJam",
         "label": "Trial→Paid",
         "value": "~22%",
-        "meta": "Momentum plan only, trials with 8+ days to mature (Jeremy Tran 11/16). Not blended. Converted trials for week of Nov 9 were 204 vs 241 the week before. The 11/19 growth meeting note mentions trial conversion about 9% vs 15% historic (blended, via ingest summary, not used as a tile).",
+        "meta": "Momentum plan only, trials with 8+ days to mature (Jeremy Tran 11/16). Not blended. Blended trial conversion about 9% vs 15% historic per 11/19 growth meeting summary (not used as tile).",
         "source": "#oj-b2c, Jeremy Tran 2026-11-16 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1794865282030529)",
         "status": "live",
         "asOf": "2026-11-16"
@@ -2286,7 +2304,7 @@ const SDS_KPIS = [
         "group": "OddsJam",
         "label": "Blended CAC",
         "value": "$162",
-        "meta": "Carried from 11/16: paid media only, last 30 days to 11/15, $28,043 spend over 173 subs. Excludes organic and creator cost",
+        "meta": "Carried from 11/16: paid media only, last 30 days to 11/15, $28,043 spend over 173 subs. Excludes organic and creator cost.",
         "source": "#sds-paid, Nigel Carreiro, 2026-11-16 (blend computed by agent)",
         "status": "live",
         "asOf": "2026-11-15"
@@ -2294,20 +2312,20 @@ const SDS_KPIS = [
     {
         "group": "RotoWire",
         "label": "Paid Subs",
-        "value": "49,299",
-        "meta": "Restated series. DoD -0.07% (-36), -0.4% over 7 days, +4.7% YoY.",
-        "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 2026-11-19 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795096808578369)",
+        "value": "49,211",
+        "meta": "Restated series. DoD -23 (-0.05%), -0.4% over 7 days, +4.6% YoY.",
+        "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 2026-11-21 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795269608805129)",
         "status": "live",
-        "asOf": "2026-11-18"
+        "asOf": "2026-11-20"
     },
     {
         "group": "RotoWire",
         "label": "MRR",
-        "value": "$514K",
-        "meta": "Restated series. DoD -0.15% (-$796), -0.6% over 7 days, +1.5% YoY.",
-        "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 2026-11-19",
+        "value": "$511K",
+        "meta": "Restated series. DoD -$775 (-0.15%), -0.8% over 7 days, +1.1% YoY.",
+        "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 2026-11-21",
         "status": "live",
-        "asOf": "2026-11-18"
+        "asOf": "2026-11-20"
     },
     {
         "group": "RotoWire",
@@ -2338,7 +2356,7 @@ const SDS_KPIS = [
         "group": "OpticOdds",
         "label": "Pipeline",
         "value": "45 trial and post-trial deals",
-        "meta": "Carried from Shay's GTM weekly of Thu 11/12. The 11/19 weekly was not posted.",
+        "meta": "Carried from Shay's GTM weekly of Thu 11/12. No GTM weekly posted on 11/19 or 11/20.",
         "source": "#optic-sales GTM Weekly Update (https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1794473641752479)",
         "status": "live",
         "asOf": "2026-11-12"
