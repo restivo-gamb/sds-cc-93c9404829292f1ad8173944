@@ -3423,3 +3423,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: v33 unchanged, no newer file under gamb/ (find -newer clean)
 - Creators: refreshed (generated_at 2026-11-22T19:06:58Z); scored Sat 11/21 is 34 pts, 0 of 13 on target, 6 creators unscored; API window includes partial Sun 11/22
 - Encryption OK, leak probe clean (0 hits), auto-push.log showed a push (bed79a6) on tail; rechecked below
+
+## 2026-11-23 (chief-of-staff 5:30, ran about 05:35 MT, on time)
+- Decisions merged: 0 new (Chrome localStorage read OK, 13 found, all already merged by the 11/23 nightly; Google Form not set up)
+- Queue: 4 open, 1 added (Projections launch date decision), 7 dropped on Matt's decisions (MRR restatement reject, ProphetX deeplink done, NextBet escalation done, MTS investment plan done, support hours reject, Polymarket 90K defer to 11/30), 5 overflow (Polymarket pull-back, Optic Product pod owner, three RotoWire P3s). Sam Hill plan ask and events decisions moved from overflow onto the page. Lead agents ran 11/23.
+- Proposal files present (11/23): finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds
+- KPI tiles: 7 live / 1 stale / 6 pending. Blended CAC and Pipeline fell back to the OddsJam and Optic leads. B2B Customers stays stale (Apr 15).
+- Forecast scan: newest local file is still (33), size 292953, mtime 2026-11-13; nothing newer in finance/ or __inbox. Revenue Pulse untouched.
+- Creators: refreshed (generated_at 2026-11-23T12:33:54Z); scored Sun 11/22 is 59 pts, 1 of 13 on target (Jeff Erickson), 1 unscored zero (James Anderson)
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push.log shows push b829aeb after the write
