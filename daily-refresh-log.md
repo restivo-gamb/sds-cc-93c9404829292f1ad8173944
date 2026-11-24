@@ -3432,3 +3432,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest local file is still (33), size 292953, mtime 2026-11-13; nothing newer in finance/ or __inbox. Revenue Pulse untouched.
 - Creators: refreshed (generated_at 2026-11-23T12:33:54Z); scored Sun 11/22 is 59 pts, 1 of 13 on target (Jeff Erickson), 1 unscored zero (James Anderson)
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push.log shows push b829aeb after the write
+
+## 2026-11-24 (chief-of-staff 5:30, ran about 05:34 MT, on time)
+- Decisions merged: 0 new (Chrome localStorage read OK, 17 found, all already merged by the 11/24 nightly; Google Form not set up)
+- Queue: 5 open, 3 added (Polymarket July invoice $233K vs about $380K; Alan Seslowsky call; Vincenzo Sportrix idea), 3 dropped on Matt's decisions (Onyx and Polymarket AR report done, Sam Hill plan ask done, Optic events and PR defer to 12/1), 2 overflow (RotoWire C7 PODS Theo, RotoWire features pod, both P3). Optic MTS owner and dates came back from overflow. Projections launch card re-emitted as a reminder at Matt's request. Polymarket content pull-back and RotoWire news template closed by leads.
+- Proposal files present (11/24): finance-mbr, oddsjam, optic-product, optic, partnerships, rotowire, sds. Lead agents ran.
+- KPI tiles: 7 live / 1 stale / 6 pending. Finance supplied OddsJam, RotoWire subs and MRR; Blended CAC and Pipeline fell back to the OddsJam and Optic leads. Trial to Paid conflict noted on the tile (finance ~22% from 11/16, OddsJam lead ~9% from 11/19). Pipeline asOf 11/12 turns stale tomorrow.
+- Forecast scan: newest local file is still (33), mtime 2026-11-13; nothing newer under gamb/. Revenue Pulse untouched.
+- Creators: refreshed (generated_at 2026-11-24T12:33:53Z); scored Mon 11/23 is 68 pts, 4 of 13 on target (Jim Coventry, Dustin, Jagger May, +EV Bettors), 3 with no posts. 4 on-target creators show analysis:false, so their points are unscored estimates. Fetched via Chrome.
+- Encryption OK (✓ Encrypted), validation ok, leak probe on index.html clean (0 hits), auto-push.log shows push 5ca231f after the write
