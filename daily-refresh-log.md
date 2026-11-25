@@ -3441,3 +3441,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest local file is still (33), mtime 2026-11-13; nothing newer under gamb/. Revenue Pulse untouched.
 - Creators: refreshed (generated_at 2026-11-24T12:33:53Z); scored Mon 11/23 is 68 pts, 4 of 13 on target (Jim Coventry, Dustin, Jagger May, +EV Bettors), 3 with no posts. 4 on-target creators show analysis:false, so their points are unscored estimates. Fetched via Chrome.
 - Encryption OK (✓ Encrypted), validation ok, leak probe on index.html clean (0 hits), auto-push.log shows push 5ca231f after the write
+
+## 2026-11-25
+- Decisions merged: 0 new (Chrome localStorage read OK, 17 found, all already merged; Google Form not set up).
+- Queue: 7 open, 5 added (Optic Oct P&L gap Milica, FanDuel attribution, RW pass terms, Alan call and OJ MRR bot channel carried or new as listed in QUEUE_META), 5 dropped (Poly July invoice and Projections launch resolved, Polymarket $500 invoice gap moved to notes, plus rolled items), overflow 2 (RW C7 PODS Theo, RW features pod, both P3).
+- Lead proposal files present: all 7 (finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds).
+- KPI tiles: 8 live, 1 stale, 5 pending. RW subs and MRR updated to 11/23 bot posts; OJ subs and MRR to 11/24.
+- Forecast scan: no file newer than (33) (v33 unchanged). md5 compare hit EDEADLK on the vault mount, so mtime/size only (292953 bytes, 11/13). No change to Revenue Pulse.
+- Creators: new generated_at 2026-11-25T12:33:52Z, scored Tue 11/24: 72 pts, 1 of 13 on target. midTier follows the 1 to 7 pts rule, so four creators at 8 to 9 pts (EVBettors, Erik, Alex, Clark) are not in the fallback lists; the live 7D/30D views cover them.
+- Encryption OK (✓ Encrypted), leak probe clean, auto-push confirmed (1e2db93).
