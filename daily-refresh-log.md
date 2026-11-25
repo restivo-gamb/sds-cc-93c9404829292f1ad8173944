@@ -3450,3 +3450,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: no file newer than (33) (v33 unchanged). md5 compare hit EDEADLK on the vault mount, so mtime/size only (292953 bytes, 11/13). No change to Revenue Pulse.
 - Creators: new generated_at 2026-11-25T12:33:52Z, scored Tue 11/24: 72 pts, 1 of 13 on target. midTier follows the 1 to 7 pts rule, so four creators at 8 to 9 pts (EVBettors, Erik, Alex, Clark) are not in the fallback lists; the live 7D/30D views cover them.
 - Encryption OK (✓ Encrypted), leak probe clean, auto-push confirmed (1e2db93).
+
+## 2026-11-25 (manual, ~21:25Z — v34 forecast on Matt's direct upload)
+
+- **Forecast v34 ingested.** Matt attached `2026 SDS Revenue & Forecasting (16).xlsx`. "(16)" is a download suffix. md5 `c32270e3…` (293,476 B); docProps modified 2026-11-25T21:12:36Z. Filed as `gamb/finance/2026 SDS Revenue & Forecasting (34).xlsx`. (Vault mount threw EDEADLK reading (33); diff ran against an identical local copy, md5 02551fd0.)
+- **−$317,144 (−0.46%) → $67,973,257.10.** −$396,090 / −0.58% vs target (🟡); +$1,223,535 / +1.83% vs budget. −$576,359 since v30.
+- Movers: OpticOdds −$233,144 (Rev Share −$123,000: Oct 200K→177K, Nov/Dec 200K→150K; Fixed −$110,144: Oct 2,190,714→2,100,000, Nov −17,715, Dec −1,715). Roto Affiliate Nov −$50,000. RotoWire −$34,000, all Nov (Ads −24K, B2C Subs −5K, B2B Content −5K). OddsJam unchanged. No notes on the Optic cuts.
+- RotoWire $10,056,621: −9.75% vs budget (🟡, 0.25 pts from 🔴). RW Ads now −0.3% vs target. Optic Rev Share −36.8% vs budget. Q4 −$1,230,674 vs budget.
+- Updated: `data/forecast.json` (versions.v34, latest, _meta), `DATA.forecast/yoyGrowth/forecastMeta/rw`, `#snap-wowForecast`, total card, OpticOdds + RotoWire + Affiliate cards, footnote, `.rw-floor`, strategic question "Which RW number do we stand behind?" forecast mention.
+- Validation: JS parses, `<div>` 221/221, 1 `<script>`.
