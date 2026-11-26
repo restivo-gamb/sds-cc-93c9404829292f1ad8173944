@@ -3459,3 +3459,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - RotoWire $10,056,621: −9.75% vs budget (🟡, 0.25 pts from 🔴). RW Ads now −0.3% vs target. Optic Rev Share −36.8% vs budget. Q4 −$1,230,674 vs budget.
 - Updated: `data/forecast.json` (versions.v34, latest, _meta), `DATA.forecast/yoyGrowth/forecastMeta/rw`, `#snap-wowForecast`, total card, OpticOdds + RotoWire + Affiliate cards, footnote, `.rw-floor`, strategic question "Which RW number do we stand behind?" forecast mention.
 - Validation: JS parses, `<div>` 221/221, 1 `<script>`.
+
+## 2026-11-26
+- Decisions merged: 0 new (Chrome localStorage read OK, 17 found, all already filed). Google Form not set up.
+- Queue: 7 open, 0 added, 0 dropped, 2 overflow (RotoWire C7 PODS Theo talent, RotoWire features pod). Same 7 cards carried, nights shown +1.
+- Proposals: no agents/proposals/2026-11-26 folder, so lead agents did not run. Used 2026-11-25 (all 7 files present). Flagged in QUEUE_META.writtenBy.
+- KPI tiles: 7 live / 1 stale / 6 pending (no new lead data; no tile crossed 14 days).
+- Forecast scan: newest file is (34), already ingested 11/25. v34 unchanged, no ingest.
+- Creators: refreshed, generated_at 2026-11-26T15:10:59Z. Run fired at 8:10 AM MT, so the feed is a partial Thanksgiving morning (only Dustin posted today). 72 pts, 1 of 13 on target. Web fetch was blocked by the proxy, used Chrome. Creators with 8-9 pts and not on target went into midTier so none are hidden.
+- Encryption OK, leak probe clean, auto-push log shows push 2863875.
+- Note: run fired about 2.5 hours late (scheduled 05:32 MT).
