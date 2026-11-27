@@ -3469,3 +3469,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-11-26T15:10:59Z. Run fired at 8:10 AM MT, so the feed is a partial Thanksgiving morning (only Dustin posted today). 72 pts, 1 of 13 on target. Web fetch was blocked by the proxy, used Chrome. Creators with 8-9 pts and not on target went into midTier so none are hidden.
 - Encryption OK, leak probe clean, auto-push log shows push 2863875.
 - Note: run fired about 2.5 hours late (scheduled 05:32 MT).
+
+## 2026-11-27
+- Run fired about 4.5 hours late (scheduled 05:32 MT, fired about 09:57 MT; the day after Thanksgiving).
+- Decisions merged: 0 new (Chrome localStorage read OK, 24 found, all already in decisions.json; Google Form not set up).
+- Queue: 2 open, 2 added, 7 dropped, 2 overflow. Dropped the 7 carried cards (six marked done and the Vincenzo Sportrix card redirected 11/26). Added the Kalshi/Gannett legal introduction (P1, approve) and the $60k/month rev-share support ticket (P2, unblock). Overflow: RotoWire C7 PODS Theo talent and RotoWire features pod (RotoWire lead recommends closing both).
+- Proposals: no agents/proposals/2026-11-27 folder, so lead agents did not run. Used 2026-11-26 (all 7 files present). Flagged in QUEUE_META.writtenBy.
+- KPI tiles: 7 live / 1 stale / 6 pending. OddsJam subs and MRR to 11/26, RotoWire subs and MRR to 11/25, OpticOdds pipeline to the 11/26 GTM weekly. Mission Control still treated as illustrative.
+- Forecast scan: newest file is (34), already ingested 11/25. No ingest, Revenue Pulse unchanged.
+- Creators: refreshed, generated_at 2026-11-27T16:58:33Z (fetched via Chrome). The feed holds Thu 11/26 (Thanksgiving) scores: 32 pts, 0 of 13 on target. Nobody has posted Fri 11/27 yet. Creators with 1 to 8 pts went into midTier.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push.log shows push 949b008 after the write.
