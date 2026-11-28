@@ -3488,3 +3488,4 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: v34 file (34) unchanged since 11/25 ingest, no newer file in finance/ or __inbox. forecast.json untouched.
 - Creators: refreshed (generated_at 2026-11-28T12:33Z, scored Fri 11/27: 49 pts, 0 of 13 on target, 2 laggards). midTier includes 8-pt not-on-target creators, as in prior runs.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push result: see next line.
+- Auto-push confirmed: 78dbfb3 pushed after the write.
