@@ -3479,3 +3479,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest file is (34), already ingested 11/25. No ingest, Revenue Pulse unchanged.
 - Creators: refreshed, generated_at 2026-11-27T16:58:33Z (fetched via Chrome). The feed holds Thu 11/26 (Thanksgiving) scores: 32 pts, 0 of 13 on target. Nobody has posted Fri 11/27 yet. Creators with 1 to 8 pts went into midTier.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push.log shows push 949b008 after the write.
+
+## 2026-11-28
+- Decisions merged: 0 new (Chrome read OK, 25 found, none newer than the 11/27 merge; Google Form not set up).
+- Queue: 2 open / 2 added (optic-dk-sgp-blocked-weekend-owner P2 carried from 11/27 proposals, optic-kalshi-stuck-markets-no-owner P2 new) / 2 dropped (Kalshi/Gannett legal done by Matt, $60k rev-share ticket resolved) / 0 overflow (RW Theo pods and features pod closed).
+- Lead proposals present: finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds (all 7, 2026-11-28).
+- KPI tiles: 7 live / 1 stale / 6 pending. B2C Subs uses the OddsJam lead's 6,684 (11/27 bot) instead of finance's 6,717 carried from 11/23; Blended CAC falls back to the OddsJam lead's $162 (asOf 11/15, goes stale 11/30).
+- Forecast scan: v34 file (34) unchanged since 11/25 ingest, no newer file in finance/ or __inbox. forecast.json untouched.
+- Creators: refreshed (generated_at 2026-11-28T12:33Z, scored Fri 11/27: 49 pts, 0 of 13 on target, 2 laggards). midTier includes 8-pt not-on-target creators, as in prior runs.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push result: see next line.
