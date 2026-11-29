@@ -3489,3 +3489,14 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed (generated_at 2026-11-28T12:33Z, scored Fri 11/27: 49 pts, 0 of 13 on target, 2 laggards). midTier includes 8-pt not-on-target creators, as in prior runs.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push result: see next line.
 - Auto-push confirmed: 78dbfb3 pushed after the write.
+
+## 2026-11-29
+- Decisions merged: 0 new (Chrome read OK, 25 found, latest is the 11/27 Kalshi/Gannett done; Google Form not set up). decisions.json unchanged.
+- Queue: 2 open / 0 added / 0 dropped / 0 overflow. No proposals folder for 11/29 (lead agents did not run), so the 11/28 proposals were reused and had already been applied; both cards (optic-dk-sgp-blocked-weekend-owner, optic-kalshi-stuck-markets-no-owner) carried unchanged. poly-90k defer ends Mon 11/30.
+- Lead proposal files present: none for 11/29. 11/28 had all seven (finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds).
+- KPI tiles: 7 live / 1 stale / 6 pending, unchanged (Blended CAC asOf 11/15 and Trial to Paid asOf 11/16 go stale 11/30). Only updatedAt bumped.
+- Forecast scan: newest is (34), mtime 11/25, already ingested. No ingest, Revenue Pulse unchanged.
+- Creators: refreshed, generated_at 2026-11-29T16:30:01Z (via Chrome; device and cloud shells cannot reach the host). Scored Sat 11/28: 27 pts, 0 of 13 on target, 3 laggards. Sun 11/29 is mostly unscored. Reasons are minimal because the feed only gave today's reason.
+- The Sunday task had already set the header date and combine callout earlier today.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits).
+- AUTO-PUSH FAILING: auto-push.log shows commits at 08:10, 08:11 and 09:32 MT but each push fails with "fatal: could not read Username for 'https://github.com': Device not configured". The Pages site is NOT updated since 11/28 (78dbfb3). Matt must fix GitHub credentials for the launchd agent host-side.
