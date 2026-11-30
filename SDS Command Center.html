@@ -1028,7 +1028,7 @@
             <span>|</span>
             <span>17 pods &middot; 113 people</span>
             <span>|</span>
-            <span id="lastUpdated">Updated: Nov 29, 2026</span>
+            <span id="lastUpdated">Updated: Nov 30, 2026</span>
         </div>
     </div>
 
@@ -1804,114 +1804,103 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-    "writtenAt": "2026-11-29T09:45:00-07:00",
-    "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run for 11/29, reused 11/28 proposals)",
-    "sources": "No proposals folder for 2026-11-29, so the 2026-11-28 proposals (all seven leads) were reused; they were already applied on 11/28 and nothing new has landed since. Decisions: Chrome localStorage read OK, 25 found, 0 new since the 11/27 merge; Google Form not set up. Both cards carried unchanged."
+    "writtenAt": "2026-11-30T06:16:00-07:00",
+    "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run for 11/30, reused 11/29 proposals)",
+    "sources": "No proposals folder for 2026-11-30, so the 2026-11-29 proposals (all seven leads) were used. Decisions: Chrome localStorage read OK, 26 found, 1 new (optic-support-60k-rev-share-prioritize, done); Google Form not set up. Kalshi card carried from Optic Product. Polymarket follow-up with Liam returns because Matt's deferral date (Mon 11/30) has passed. DK SGP card dropped: Matt and Ryan are handling it, Rohan owns it."
 };
 const QUEUE = [
-    {
-        "id": "optic-dk-sgp-blocked-weekend-owner",
-        "lead": "optic",
-        "loop": "unblock",
-        "priority": 2,
-        "title": "DraftKings SGP fix is in review but not live, no weekend owner named, clients still waiting (Rohan, Javier, Abe, Ryan)",
-        "problem": "Rohan said Fri 11/27 9:56 AM MT that DraftKings same game parlay pricing was completely blocked and he would not try again until Monday. Javier then opened PR 1236 at 11:46 AM and said at 1:50 PM he had a fix working locally and in GCP. It prices DK through a Bright Data scraping browser, capped at 10 warm Chromes with a $50 a day spend breaker and an on/off flag. Javier estimates about $50 a day with keepalive (quotes in 0.5 to 1.5 seconds) or $5 to $20 a day without it (cold quotes 15 to 30 seconds). Rohan said at 2:05 PM they could put it out and watch it, but worried a connection storm would slow requests for other books. Vincenzo said at 6:26 PM that browser based fixes tend to be flaky and slow. As of 3:15 AM Sat 11/28 there is no merge or deploy message for PR 1236, no weekend owner and no client message. Abe and Ryan's clients are still waiting. You are in NC Sun 11/29 to Tue 12/1.",
-        "recommendation": "Ask Rohan or Javier to decide today whether PR 1236 ships behind the flag, who watches it this weekend, and confirm you accept the $50 a day cap. Ask Ryan or Abe to tell clients a fix is in testing and the other books are fine. Check you are fine with the $50 a day before posting the draft.",
-        "where": [
-            {
-                "label": "Rohan: 'completely blocked... won't be trying again until at least Monday', Fri 11/27 9:56 AM MT (#sds-oo-support)",
-                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795798571094539?thread_ts=1795797592.280129&cid=C0AK7KA3URE"
-            },
-            {
-                "label": "Abe Granoff: 'Any update here? I have clients reaching out', Fri 11/27 9:39 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795797592280129?thread_ts=1795797592.280129&cid=C0AK7KA3URE"
-            },
-            {
-                "label": "Vincenzo: 'We have the DK sip down for few days. What is the ETA', Thu 11/26 8:21 PM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795749696700559"
-            },
-            {
-                "label": "Javier: DK SGP still blocked, tried different proxies and geos, Thu 11/26 3:28 PM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1795732080778189?thread_ts=1795723211.124469&cid=C0AK7KA3URE"
-            },
-            {
-                "label": "Vincenzo in #vrr about Rohan's client reply on the outage, Fri 11/27 9:58 AM MT (image)",
-                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1795798689242259"
-            }
-        ],
-        "evidence": [
-            "Javier 11/27 1:50 PM MT: 'I got a potential fix, I've tested it locally and in GCP and seems to be working as expected.' PR 1236 prices DK through a Bright Data scraping browser; warm path about 1s, cold path 5 to 40s.",
-            "PR 1236 body: capped at 10 warm Chromes, $50/day estimated spend breaker, on/off via Redis flag with DK_CDP_ENABLED fallback; Javier says a flag change needs a pod restart.",
-            "Rohan 11/27 2:05 PM MT: 'We could put it out and see if you're feeling good, my only worry is if we get a connection storm and all the pods are warming up, it will slow down requests for all other books.' He had said at 9:56 AM he would not try again until Monday, so the fix came from Javier, not Rohan.",
-            "Javier's estimate: about $50/day with 120s keepalive (0.5 to 1.5s quotes), or $5 to $20/day with no keepalive (cold quotes 15 to 30s).",
-            "Vincenzo 11/27 5:40 PM MT: 'if you can use a browser then the problem is mostly headers' and 6:26 PM: 'web browser based solution tend to be flaky and slow. Want to avoid... we communicate it is fixed but then it is not usable for customers like it was before.'",
-            "Prady 11/27 10:19 PM MT: 'the cdp browser is expensive. they block using akamai.'"
-        ],
-        "alternatives": [
-            "Leave it with Rohan until Monday. Risk: clients keep asking over the weekend with no owner and no message.",
-            "Ask Ahti to coordinate as product owner, since he already runs the MTS standups."
-        ],
-        "risk": "medium",
-        "reversible": true,
-        "authorizes": "Nothing is sent for you. Agents may prepare a draft for you to post yourself.",
-        "owner": "Rohan Challa",
-        "due": "2026-11-27",
-        "firstSeen": "2026-11-27",
-        "draft": {
-            "channel": "#sds-oo-support (reply in Abe's thread)",
-            "text": "javier nice work on dk sgp. rohan can you decide today if 1236 ships behind the flag, and who watches it over the weekend, the 50/day cap is fine with me. ryan or abe can you tell clients a fix is in testing and other books are fine."
-        }
-    },
     {
         "id": "optic-kalshi-stuck-markets-no-owner",
         "lead": "optic",
         "loop": "unblock",
-        "priority": 2,
-        "title": "Kalshi stuck markets alert has grown from 30 to 64 closed markets over 16 hours with no human reply, Matt leaves Sun",
-        "problem": "The Grafana alert 'Prediction settlement stuck markets' has fired continuously in #sds-optic-alerts since Fri 11/27 10:40 AM MT. At 10:40 AM it showed 30 Kalshi markets in status closed and 86 in status resolving past their one hour SLA. By 2:45 PM it was 63 closed and 86 resolving, and at 3:00 AM Sat it was 64 closed and 86 resolving. The same channel also shows 'metrics not scraped' for predictionsdata-admin and predictionsdata-resolutions-api (blind monitoring, fired 1:50 PM, 5:55 PM, 10:00 PM and 2:05 AM), 25 rejected Kalshi observations in one hour at 1:55 AM (a closed market received an undocumented platform status 'active'), and a failed sync_membership_task at 3:02 AM. Push server trim-gap alerts on the prediction-markets stream fired twice on 11/27 (4:19 PM and 7:57 PM) and cleared. Nobody has replied in the channel and I found no thread about it in #sds-oo-support or #sds-oo-eng (search empty, channel reads empty, so a reply elsewhere is possible but unseen). Kalshi is a named SDS partner, Saturday is a heavy college and NFL weekend, and Matt is in NC Sun to Tue. This is the same Kalshi settlement alert I flagged on 11/27 as 'could not confirm status'; it is now confirmed as firing.",
-        "recommendation": "Ask Vincenzo (or whoever owns prediction settlement on the platform team) to confirm in the alerts thread whether the 86 resolving and 64 closed Kalshi markets are a real settlement backlog or an alert threshold problem, and name one weekend owner. If it is real, ask Ryan whether Kalshi has noticed.",
+        "priority": 1,
+        "title": "Kalshi stuck markets backlog has grown from 64 to 618 closed markets since Friday, still no human reply, Matt is travelling",
+        "problem": "The Grafana alert 'Prediction settlement stuck markets' has fired in #sds-optic-alerts since Fri 11/27 10:40 AM MT. The closed count was 30 then, 64 as of Sat 11/28 11:10 AM, 584 at 3:15 PM, 612 at 7:20 PM and 618 at 3:30 AM Sun and again at 7:35 AM Sun 11/29. The resolving count has sat at exactly 86 since Friday, about 45 hours, which looks stuck, not draining. The same channel also shows repeated 'metrics not scraped' for predictionsdata-admin and predictionsdata-resolutions-api (blind monitoring, last 6:40 AM Sun), Kalshi observations rejected because a closed market received the undocumented status 'active' (7 and 11 in an hour at 7:00 PM Sat), a Celery queue-early-settlement alert at 1,272 messages (limit 1,000) Sat 8:02 AM, and consumer group lag 136,569 (limit 50,000) Sat 7:31 AM. Nobody has replied in the channel, and I found no thread about it in #sds-oo-support or #sds-oo-eng (channel reads return empty there, so a reply elsewhere is possible but unseen). Kalshi is a named SDS partner, Sunday is a full NFL and college slate, and Matt is in NC Sun to Tue. This is the same item as last night, now about 10 times larger.",
+        "recommendation": "Post the draft in #sds-optic-alerts under the stuck markets alert so Vincenzo or the platform team confirms whether this is a real settlement backlog or alert noise and names an owner today. If it is real, ask Ryan whether Kalshi has noticed.",
         "where": [
             {
-                "label": "Stuck markets alert, 64 closed and 86 resolving, Sat 11/28 3:00 AM MT (#sds-optic-alerts)",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795860049649529"
+                "label": "Stuck markets, 618 closed and 86 resolving, Sun 11/29 7:35 AM MT (#sds-optic-alerts)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795962949905119"
             },
             {
-                "label": "Stuck markets alert, 63 closed and 86 resolving, Fri 11/27 2:45 PM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795815949562139"
+                "label": "Stuck markets, 584 closed and 86 resolving, Sat 11/28 3:15 PM MT",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795904149758229"
             },
             {
-                "label": "Stuck markets alert, first in window: 30 closed and 86 resolving, Fri 11/27 10:40 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795801249530339"
+                "label": "Stuck markets, 64 closed and 86 resolving, Sat 11/28 11:10 AM MT",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795889449725489"
             },
             {
-                "label": "Observations rejected, 25 closed plus 11 resolving, Sat 11/28 1:55 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795856149688899"
+                "label": "Observations rejected, 7 closed plus 11 resolving, Sat 11/28 7:00 PM MT",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795917649831039"
             },
             {
-                "label": "sync_membership_task failed, Sat 11/28 3:02 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795860157688649"
+                "label": "Metrics not scraped, predictionsdata-admin and resolutions-api, Sun 11/29 6:40 AM MT",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795959649965169"
+            },
+            {
+                "label": "Celery queue-early-settlement 1,272 over limit, Sat 11/28 8:02 AM MT",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795878138631529"
             }
         ],
         "evidence": [
-            "Grafana 11/27 10:40 AM MT: '30 kalshi market(s) in status closed have been past their SLA for an hour... 86 kalshi market(s) in status resolving have been past their SLA for an hour'.",
-            "Grafana 11/28 3:00 AM MT: '64 kalshi market(s) in status closed... 86 kalshi market(s) in status resolving' still past SLA.",
-            "Grafana 11/28 1:55 AM MT: '25 kalshi observation(s) were rejected in the last hour: a closed market received the undocumented platform status active.'",
-            "Grafana 11/28 2:05 AM MT: 'predictionsdata-admin has not been scraped for 5 min: the metrics it exports are blind.'",
-            "No human message in #sds-optic-alerts from 11/27 10:15 AM MT to 11/28 3:15 AM MT (bot posts only)."
+            "Grafana 11/29 7:35 AM MT: '618 kalshi market(s) in status closed have been past their SLA for an hour... 86 kalshi market(s) in status resolving have been past their SLA for an hour'.",
+            "Trend of closed count: 30 (11/27 10:40 AM), 64 (11/28 11:10 AM), 584 (11/28 3:15 PM), 612 (11/28 7:20 PM), 618 (11/29 3:30 AM and 7:35 AM). Resolving flat at 86 throughout.",
+            "Grafana 11/28 7:00 PM MT: '7 kalshi observation(s) were rejected in the last hour: a closed market received the undocumented platform status active.'",
+            "Grafana 11/29 6:40 AM MT: 'predictionsdata-admin has not been scraped for 5 min: the metrics it exports are blind.' Fires about every 4 hours.",
+            "Celery 11/28 8:02 AM MT: 'queue-early-settlement: 1,272 messages (limit: 1,000, consumers: 19)'.",
+            "No human message in #sds-optic-alerts from 11/28 3:15 AM MT to 11/29 9:30 AM MT (bot posts only)."
         ],
         "alternatives": [
             "Leave it to the platform team and check Monday. Risk: if settlement is really stuck, Kalshi sees unsettled markets all weekend.",
-            "Treat as an alert tuning issue and note it only. Possible, since the resolving count has sat flat at 86 for 16 hours, but nobody has said so."
+            "Treat it as alert noise. Less likely now: the count jumped about 10 times in four hours on Saturday afternoon and never recovered."
         ],
         "risk": "medium",
         "reversible": true,
         "authorizes": "Nothing is sent for you. Agents may prepare a draft for you to post yourself.",
         "owner": "Vincenzo Ampolo (platform team owner unconfirmed)",
-        "due": "2026-11-28",
+        "due": "2026-11-29",
         "firstSeen": "2026-11-28",
         "draft": {
             "channel": "#sds-optic-alerts (reply under the stuck markets alert)",
-            "text": "stuck markets has been firing since fri morning, 64 closed and 86 resolving kalshi markets past sla and no replies here. is this real or just the alert? someone please name a weekend owner, i'm out sun to tue. if it's real let ryan know so kalshi isn't surprised."
+            "text": "stuck markets has been firing since fri. closed kalshi markets went from 64 to 618 sat afternoon and resolving has sat at 86 for ~45 hrs. no replies here. is this real? someone please name an owner today, i'm traveling sun to tue. if it's real let ryan know so kalshi isn't surprised."
+        }
+    },
+    {
+        "id": "sds-poly-90k-followup-liam",
+        "lead": "sds",
+        "loop": "reply",
+        "priority": 2,
+        "title": "You told Liam Roth (Polymarket) you'd follow up on why we invoiced 90k instead of 95,833",
+        "problem": "Fri 11/20 Liam Roth at Polymarket said $95,833.00 is the correct monthly amount and asked why our invoices show $90,000. You told him 'idk why we sent 90 i'll follow up' (9:11 PM). Liam is setting up auto payment. You deferred this to Mon 11/30, which is today. The Liam DM has had no new messages since Sat 11/21, and Partnerships saw no Polymarket activity on 11/28 or 11/29. No finance answer on the 90k is visible. Gary Malone planned a NetSuite AR saved search the week of 11/23, with Nicola Iddon covering while he is on leave. You are in NC until Tue 12/1.",
+        "recommendation": "Ask Gary or Nicola to confirm the right Polymarket amount as part of Monday's AR pull, then send Liam the one-liner below so the auto payment is set at the right number.",
+        "where": [
+            {
+                "label": "Liam DM, your promise 11/20 9:11 PM",
+                "url": "https://gdcgroup.slack.com/archives/D0CLHCEUUSU/p1795234303134639"
+            },
+            {
+                "label": "Finance group DM, Gary's Monday plan 11/22",
+                "url": "https://gdcgroup.slack.com/archives/C0CLN1B1Z1N/p1795372426067089"
+            }
+        ],
+        "evidence": [
+            "Liam 11/20 12:57 PM: '$95,833.00 is the correct amount.'",
+            "Matt 11/20 9:11 PM: 'yea idk why we sent 90 i'll follow up'",
+            "Liam DM: no messages since 11/21 1:50 PM MT",
+            "Gary 11/22 11:33 AM: 'I'll be at my laptop tomorrow and can create a saved search in Netsuite'",
+            "Partnerships lead 11/29: Polymarket brand search DM and backfill had zero messages in the window.",
+            "You deferred this card on 11/22 (to Mon 11/30)."
+        ],
+        "risk": "low",
+        "reversible": true,
+        "authorizes": "Drafts a short reply to Liam for you. Nothing is sent for you.",
+        "owner": "Matt Restivo",
+        "due": "2026-11-30",
+        "firstSeen": "2026-11-21",
+        "draft": {
+            "channel": "DM Liam Roth",
+            "text": "hey liam, confirmed with finance. 95,833 is the right monthly number, the 90 was [reason]. go ahead and set the auto payment at 95,833. thanks again for pushing it through"
         }
     }
 ];
@@ -1928,7 +1917,7 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-    "updatedAt": "2026-11-29T09:45:00-07:00",
+    "updatedAt": "2026-11-30T06:16:00-07:00",
     "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
     "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so MBR tiles stay pending until its actuals and FY26 budget land. Live tiles come from the #oj-b2c and #sds-subscription-performance bots. RotoWire tiles are on the restated ChartMogul basis."
 };
@@ -1968,19 +1957,19 @@ const SDS_KPIS = [
     {
         "group": "OddsJam",
         "label": "B2C Subs",
-        "value": "6,684",
-        "meta": "Latest bot post is 11/27 03:46; the 11/28 post had not landed by 03:15. Customers 4,833, paying 4,432.",
-        "asOf": "2026-11-27",
-        "source": "#oj-b2c MRR Report bot, 2026-11-27 03:46 MST",
+        "value": "6,635",
+        "meta": "Bot 'Subs counted'. -47 (-0.70%) d/d. Same count as the earlier 6,717 (11/23) and 6,682 (11/28), so the definition question from last run is resolved: the tile uses Subs counted, not Customers (4,797) or Paying customers (4,393).",
+        "asOf": "2026-11-29",
+        "source": "#oj-b2c MRR bot 2026-11-29 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795949181162589)",
         "status": "live"
     },
     {
         "group": "OddsJam",
         "label": "B2C MRR",
-        "value": "$1,090,197",
-        "meta": "11/27: -0.72% d/d after -0.46% on 11/26. Brian Stephens attributes about $5k to 19 Platinum monthly to annual conversions (Black Friday). Figure taken from daily ingest quoting the bot; bot body not readable in search.",
-        "asOf": "2026-11-27",
-        "source": "#oj-b2c MRR bot 2026-11-27 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795776381557999)",
+        "value": "$1,075,957",
+        "meta": "-$5,890 (-0.54%) d/d. Third straight decline: $1,090,197 (11/27) to $1,081,846 (11/28) to $1,075,957 (11/29), about -$14.2K (-1.3%) in two days. Platinum -0.53%, Sharp Money -2.79%. Jeremy Tran 11/28 7:37 PM: declining MRR suggests the limit of expansion revenue is near; Momentum steady at about $60K. Bot excludes customer-level discounts (fast mode).",
+        "asOf": "2026-11-29",
+        "source": "#oj-b2c MRR bot 2026-11-29 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795949181162589); Jeremy Tran (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795919876636979)",
         "status": "live"
     },
     {
@@ -1996,27 +1985,27 @@ const SDS_KPIS = [
         "group": "OddsJam",
         "label": "Blended CAC",
         "value": "$162",
-        "meta": "Carried from 11/16: paid media only, last 30 days to 11/15. Not refreshed.",
+        "meta": "Paid media only, last 30 days to 11/15. Not refreshed; the new-subscriber definition is still unresolved in Pedro's MBR doc.",
         "asOf": "2026-11-15",
         "source": "#sds-paid, Nigel Carreiro, 2026-11-16",
-        "status": "live"
+        "status": "stale"
     },
     {
         "group": "RotoWire",
         "label": "Paid Subs",
-        "value": "48,952",
-        "meta": "11/27 tracker: DoD -32, 7-day -206 (-0.4%), YoY +2,231 (+4.8%).",
-        "asOf": "2026-11-26",
-        "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 2026-11-27 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795788008657379)",
+        "value": "48,894",
+        "meta": "DoD -17, 7-day -181 (-0.4%), YoY +2,351 (+5.1%).",
+        "asOf": "2026-11-28",
+        "source": "#sds-subscription-performance RotoWire Subscriber Tracker, 2026-11-29 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795960808670849)",
         "status": "live"
     },
     {
         "group": "RotoWire",
         "label": "MRR",
-        "value": "$507K",
-        "meta": "11/27 tracker: DoD -$730, 7-day -$3,688 (-0.7%), YoY +$5,537 (+1.1%).",
-        "asOf": "2026-11-26",
-        "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 2026-11-27",
+        "value": "$506K",
+        "meta": "DoD -$735, 7-day -$3,586 (-0.7%), YoY +$6,387 (+1.3%).",
+        "asOf": "2026-11-28",
+        "source": "#sds-subscription-performance RotoWire Subscriber Tracker, 2026-11-29 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795960808670849)",
         "status": "live"
     },
     {
@@ -2048,7 +2037,7 @@ const SDS_KPIS = [
         "group": "OpticOdds",
         "label": "Pipeline",
         "value": "Leo's w/c 11/23 list: Parallel AI $60k, TempoBet $40k, Sandbxx $15-20k, Apuesta24 $8.5k/mo + $3k onboarding, DAZN Bet 5% rev share with $7k MRG",
-        "meta": "Unchanged since 11/27 run. Parallel AI call w/c 11/30 with intent to close this year; Sandbxx trial call Wed 12/02; Podium call Tue 12/01; Entain testimonial approved. Matt replied 'hell yeah leo' Fri 11/27 14:19 MT.",
+        "meta": "Unchanged since 11/28 run; no new #optic-sales posts over the weekend. Parallel AI call w/c 11/30; Podium call Tue 12/01; Sandbxx trial call Wed 12/02.",
         "asOf": "2026-11-27",
         "source": "#optic-sales GTM post (https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1795706211261149)",
         "status": "live"
