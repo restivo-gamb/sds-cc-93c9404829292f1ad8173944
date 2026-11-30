@@ -3500,3 +3500,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - The Sunday task had already set the header date and combine callout earlier today.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits).
 - AUTO-PUSH FAILING: auto-push.log shows commits at 08:10, 08:11 and 09:32 MT but each push fails with "fatal: could not read Username for 'https://github.com': Device not configured". The Pages site is NOT updated since 11/28 (78dbfb3). Matt must fix GitHub credentials for the launchd agent host-side.
+
+## 2026-11-30
+- Decisions merged: 1 new (chrome: optic-support-60k-rev-share-prioritize = done); 26 found in localStorage, 0 from form (QUEUE_SINK.formAction empty).
+- Queue: 2 open / 1 added back (sds-poly-90k-followup-liam, defer date 11/30 passed) / 1 dropped (optic-dk-sgp-blocked-weekend-owner, Matt and Ryan handling, Rohan owns) / 0 overflow. Kalshi stuck-markets card carried (overdue 11/29).
+- Proposals: no 2026-11-30 folder, so lead agents did not run; used 2026-11-29 (finance-mbr, oddsjam, optic-product, optic, partnerships, rotowire, sds all present). finance-mbr.json hit EDEADLK on the mount, read via filesystem MCP.
+- KPI tiles: 6 live / 2 stale (Blended CAC now >14 days, B2B Customers) / 6 pending. Conflict noted: finance lead Trial to Paid ~22% (Momentum, 11/16) vs OddsJam lead ~9% (11/19); finance used as the full list. Mission Control still illustrative.
+- Forecast scan: no newer file; (34).xlsx md5 matches v34. No change.
+- Creators: API generated_at 2026-11-30T13:16Z is new but today is unscored (all analysis:false) and fetch summary lacked per-day tweet/like fields; DATA.creators carried forward, ingestedAt not bumped.
+- Encryption OK, leak probe clean. Local commit 7ac609e made, PUSH FAILED again (GitHub credentials, "could not read Username", Device not configured). Repo is 7 commits ahead of origin; Pages copy is stale since the last successful push. Matt must fix the git credential host-side.
