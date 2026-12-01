@@ -1028,7 +1028,7 @@
             <span>|</span>
             <span>17 pods &middot; 113 people</span>
             <span>|</span>
-            <span id="lastUpdated">Updated: Nov 30, 2026</span>
+            <span id="lastUpdated">Updated: Dec 01, 2026</span>
         </div>
     </div>
 
@@ -1804,103 +1804,293 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-    "writtenAt": "2026-11-30T06:16:00-07:00",
-    "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run for 11/30, reused 11/29 proposals)",
-    "sources": "No proposals folder for 2026-11-30, so the 2026-11-29 proposals (all seven leads) were used. Decisions: Chrome localStorage read OK, 26 found, 1 new (optic-support-60k-rev-share-prioritize, done); Google Form not set up. Kalshi card carried from Optic Product. Polymarket follow-up with Liam returns because Matt's deferral date (Mon 11/30) has passed. DK SGP card dropped: Matt and Ryan are handling it, Rohan owns it."
+    "writtenAt": "2026-12-01T05:30:00-07:00",
+    "writtenBy": "Chief of staff 5:30 refresh",
+    "sources": "Proposals 2026-12-01: finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds (all seven present; oddsjam, partnerships and sds had no new cards). Decisions: Chrome localStorage read OK, 26 found, 0 new; Google Form not set up. Poly 90k follow-up dropped (resolved by sds lead 11/30). DK SGP card returns because DK SGP was still failing past Tue 12/1."
 };
 const QUEUE = [
+    {
+        "id": "optic-marketing-events-pr-decisions",
+        "lead": "optic",
+        "loop": "decide",
+        "priority": 1,
+        "title": "NEXT Spring lanyard: Sam Hill's call with Rhys Jones is today (Tue 12/01) and Sam still has no ceiling from you",
+        "problem": "Your deferral has run out and the Sam/Rhys call was set for today, Tue 12/01. Nothing in Slack since Fri 11/27 shows that Sam got a number from you, and there is no Slack trace of the call yet (it is early morning). Facts: in your 11/25 call Rhys quoted a $54K rate card for the exclusive lanyard (four-day April event in NYC, about 2,000 attendees) and said it has room to move. He is reserving it for OddsJam and wants an answer before he moves to the UK on Mon 12/08. Ryan is on leave, so Sam is the only one on this. Sam's 2027 budget estimate is $91,710 and does not include the lanyard. There has been no post in #optic-marketing since Sam's 11/27 'Got a call with Rhys Tuesday to discuss', and still no written marketing plan, goals or campaign attribution. Matt's standing ask (11/19) is more push on Optic marketing and visibility into Sam's work; this is the one concrete deliverable Sam has this week.",
+        "recommendation": "Give Sam a ceiling and a yes or no on the bundle (cups, nourish bar, stage slot) before or right after the call, and ask him to report the outcome in #optic-marketing plus the marketing plan with goals and attribution by Fri 12/04. If the call already happened, ask Sam what Rhys said and set the Mon 12/08 answer date.",
+        "where": [
+            {
+                "label": "Sam: 'Got a call with Rhys Tuesday to discuss' (#optic-marketing, 11/27)",
+                "url": "https://gdcgroup.slack.com/archives/C08FG21GFDW/p1795826325895439?thread_ts=1795630918.851279&cid=C08FG21GFDW"
+            },
+            {
+                "label": "Meeting note: Rhys Jones and Matt Restivo (11/25)",
+                "url": "obsidian://open?vault=Obsidian%20Vault&file=gamb%2Fmeeting-notes%2F2026-11-25_Rhys%20Jones%20and%20Matt%20Restivo"
+            },
+            {
+                "label": "Sam's budget thread (#optic-sales)",
+                "url": "https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1795704913943309"
+            }
+        ],
+        "evidence": [
+            "Rhys, 11/25 call note: 'Rate card: $54K, but Rhys flagged it has spiked from last year and has room to move'",
+            "11/25 call note: 'Rhys is reserving it for OddsJam while Matt checks internally' and he is moving on 8th December, so respond before then",
+            "Sam, #optic-marketing 11/27: 'Got a call with Rhys Tuesday to discuss' (last post from Sam in the channel)",
+            "Zero posts in #optic-marketing and #optic-general from Fri 11/27 evening through Tue 12/01 06:30 MT (channel reads and search backfill)",
+            "Sam budget estimate $91,710 for 2027 vs $66,829 2026 continuing spend; lanyard is separate (Sam's budget sheet, 11/23)"
+        ],
+        "alternatives": [
+            "Pass on the lanyard and take the cheaper cups plus nourish bar bundle",
+            "Ask for a split lanyard (half and half) with category exclusivity protected",
+            "Let Sam propose a number on the call and approve it after"
+        ],
+        "risk": "medium",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you. An Approve lets the agents draft a short note to Sam with your ceiling, for you to send yourself.",
+        "owner": "Matt Restivo",
+        "due": "2026-12-01",
+        "firstSeen": "2026-11-19"
+    },
+    {
+        "id": "finance-stripe-closed-lost-open-invoices-notify",
+        "lead": "finance",
+        "loop": "approve",
+        "priority": 1,
+        "title": "Tell Ryan to hand finance the closed-lost Stripe customers that still have open invoices before the November books close",
+        "problem": "On Mon 11/30 Matt gave Ryan a Stripe cleanup list: 14 closed-lost customers to cancel (about $81K MRR), 6 duplicate subscriptions to cancel (about $58.5K), and 6 already-paid customers whose open invoices need closing (about $55K). Matt added 'lets let finance know about any closed lost with open invoices.' Ryan said he will have the books organized by EOD Tue 12/1 and clean up MRR sources before month close. Nobody has yet been asked to send finance the closed-lost names that still carry open invoices, so those invoices could sit in AR or inflate the Nov close. At 12:40 AM ET Tue Matt also noted about $184K and 24 customers still to chase, and a possible $360K outstanding that Ryan thinks is small.",
+        "recommendation": "Send Ryan the short note in the draft: once the Stripe cleanup is done, list the closed-lost customers that still have open invoices and give the list to finance (and Anastasia on AR) before the close today.",
+        "where": [
+            {
+                "label": "Matt to Ryan, Stripe cleanup list (11/30 6:06 PM ET)",
+                "url": "https://gdcgroup.slack.com/archives/D086SMXAR0X/p1796080001829569"
+            },
+            {
+                "label": "Ryan: books organized by EOD on the first (11/30)",
+                "url": "https://gdcgroup.slack.com/archives/D086SMXAR0X/p1796015940807269"
+            },
+            {
+                "label": "Ryan on Optic AR with Anastasia (11/30 8:22 PM ET)",
+                "url": "https://gdcgroup.slack.com/archives/D086SMXAR0X/p1796088179261279"
+            }
+        ],
+        "evidence": [
+            "Matt 11/30 6:06 PM ET: 'lets let finance know about any closed lost with open invoices.' (Ryan DM)",
+            "Ryan 11/30 (Sun night thread): 'ill have it organized by eod on the first' and 'will close the books and clean this up'.",
+            "Matt 12/1 12:40 AM ET: '184k / 24 customers to chase tho'. Ryan 11/30 8:23 PM ET: 'we dont have much outstanding tbh'. The two views differ."
+        ],
+        "alternatives": [
+            "Leave it with Ryan and check the close package Wed 12/2.",
+            "Ask K.J. Giles to own the reconciliation of the cleanup list against open invoices."
+        ],
+        "risk": "low",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you. The agents only keep the draft ready for you to send yourself.",
+        "owner": "Matt Restivo",
+        "due": "2026-12-01",
+        "firstSeen": "2026-12-01",
+        "draft": {
+            "channel": "Ryan Weinstock DM D086SMXAR0X",
+            "text": "Once the Stripe cleanup is done, can you send finance (and Anastasia for AR) the list of closed lost customers that still have open invoices? I want it in before the Nov close so AR and MRR are clean. Also, I think we are looking at about 184k across 24 customers to chase, can you sanity check that against what Anastasia has?"
+        }
+    },
+    {
+        "id": "rw-baseball-hire-tim-reply",
+        "lead": "rotowire",
+        "loop": "reply",
+        "priority": 1,
+        "title": "Tim asked Matt about John L as a baseball hire option and is waiting; Tim is in Madison 12/1 to 12/2 for the MLB meeting",
+        "problem": "Mon 11/30 late night Matt told Tim in a DM that he is struggling with the baseball hire and that two of the named candidates look too pricey. At 1:44 AM ET Tue Tim replied 'How about John L?' with no answer yet. Matt's own Granola note from Mon says Derek is the clear number one target with a goal to close him next week (pitch a Jan 1 or Feb 1 start), Dustin is unlikely to move, Welsh is a fine but unexciting fallback with a low-base plus subs structure, and McKechnie could be replaced cheaply. Tim's Madison agenda for Wed 12/2 lists a decision on who owns the second set of Yahoo baseball rankings and a backup if the new hire starts late. Tim will have the baseball group in a room Wed with no view of where Matt landed.",
+        "recommendation": "Answer Tim's John L question and tell him the plan (Derek first, fallback order, target start date) before Wed 12/2, so the Madison decisions on rankings ownership and a late-start backup match it.",
+        "where": [
+            {
+                "label": "Tim DM: 'How about John L?' (Tue 12/1 1:44 AM ET)",
+                "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1796107446652389"
+            },
+            {
+                "label": "Matt DM to Tim: 'i'm struggling w baseball hire'",
+                "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1796106709459969"
+            },
+            {
+                "label": "Madison MLB Meeting agenda (Wed 12/2), linked in Tim's 11/30 DM",
+                "url": "https://docs.google.com/document/d/1yOa-425uD8mQoM9ysJhycjhLeezwSgj8xYOLrPXtQ_0/edit"
+            },
+            {
+                "label": "Granola note: Dustin Thoughts with Theo (Mon 11/30)",
+                "url": "https://notes.granola.ai/d/f66dab6a-2a02-4378-b6f1-5f97cb65ea6b"
+            }
+        ],
+        "evidence": [
+            "Tim DM, Tue 12/1 1:44 AM ET: 'How about John L?' (no reply from Matt as of read)",
+            "Matt DM to Tim, Tue 12/1 1:31 AM ET: 'i'm struggling w baseball hire'",
+            "Granola 11/30: 'Derek is the clear number one target, not even close. Goal: close Derek next week' (start options Jan 1 or Feb 1)",
+            "Granola 11/30: Dustin is 'unlikely to move'; Welsh 'fine, not exciting', plan to email him for a casual conversation",
+            "Madison agenda 12/2: decision on owner of the second Yahoo baseball rankings set and a backup if the new hire starts late (per last run's read of the doc)"
+        ],
+        "alternatives": [
+            "Tell Tim to hold the Madison hire decisions until Matt closes or loses Derek next week",
+            "Take the call with Tim Wednesday after the meeting instead of answering in the DM"
+        ],
+        "risk": "medium",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you. Agents may prepare a short DM draft for Matt to send himself.",
+        "owner": "Matt Restivo",
+        "due": "2026-12-02",
+        "firstSeen": "2026-12-01"
+    },
     {
         "id": "optic-kalshi-stuck-markets-no-owner",
         "lead": "optic",
         "loop": "unblock",
-        "priority": 1,
-        "title": "Kalshi stuck markets backlog has grown from 64 to 618 closed markets since Friday, still no human reply, Matt is travelling",
-        "problem": "The Grafana alert 'Prediction settlement stuck markets' has fired in #sds-optic-alerts since Fri 11/27 10:40 AM MT. The closed count was 30 then, 64 as of Sat 11/28 11:10 AM, 584 at 3:15 PM, 612 at 7:20 PM and 618 at 3:30 AM Sun and again at 7:35 AM Sun 11/29. The resolving count has sat at exactly 86 since Friday, about 45 hours, which looks stuck, not draining. The same channel also shows repeated 'metrics not scraped' for predictionsdata-admin and predictionsdata-resolutions-api (blind monitoring, last 6:40 AM Sun), Kalshi observations rejected because a closed market received the undocumented status 'active' (7 and 11 in an hour at 7:00 PM Sat), a Celery queue-early-settlement alert at 1,272 messages (limit 1,000) Sat 8:02 AM, and consumer group lag 136,569 (limit 50,000) Sat 7:31 AM. Nobody has replied in the channel, and I found no thread about it in #sds-oo-support or #sds-oo-eng (channel reads return empty there, so a reply elsewhere is possible but unseen). Kalshi is a named SDS partner, Sunday is a full NFL and college slate, and Matt is in NC Sun to Tue. This is the same item as last night, now about 10 times larger.",
-        "recommendation": "Post the draft in #sds-optic-alerts under the stuck markets alert so Vincenzo or the platform team confirms whether this is a real settlement backlog or alert noise and names an owner today. If it is real, ask Ryan whether Kalshi has noticed.",
+        "priority": 2,
+        "title": "Kalshi stuck markets: closed backlog fell to 117 Monday then rebounded to 320, resolving still 86 after five days, no human reply in #sds-optic-alerts",
+        "problem": "The Grafana alert 'Prediction settlement stuck markets' has fired since Fri 11/27. Closed Kalshi markets past SLA peaked at 744 (Sun 11/29 to Mon 11/30 4:00 AM MT), then drained: 635 at Mon 7:40 AM MT, 138 at 11:45 AM, 117 at 3:50 PM and 7:54 PM, then jumped back to 320 at Mon 11:59 PM MT (Tue 12/1 1:59 AM ET shown in Slack). Resolving has been exactly 86 on every post since Fri 11/27, about five days, so those markets are truly stuck. Kalshi 'active' status rejections continue (7 closed, 11 resolving at Tue 1:15 AM ET). The metrics-not-scraped alert for predictionsdata-admin and resolutions-api fires about every 4 hours (latest Tue 1:29 AM ET), so monitoring is blind to those services. Nobody has replied in the channel in the whole window; every post is Grafana. The drain suggests someone changed something or it self-healed, but no thread explains it. Vincenzo, who was stuck in Dubai, is posting again as of Tue 12:55 AM MT in #sds-oo-eng, #sds-oo-support and #vrr, so he is reachable. Priority lowered from 1 to 2 because the closed count is well off the peak; the 86 resolving and the rebound are why it stays open.",
+        "recommendation": "Ask Vincenzo or Biagio in the alert channel to name an owner today and say whether the 86 resolving and the rebound to 320 are real. If real, ask Ryan whether Kalshi has noticed. Use the draft below, posted by you.",
         "where": [
             {
-                "label": "Stuck markets, 618 closed and 86 resolving, Sun 11/29 7:35 AM MT (#sds-optic-alerts)",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795962949905119"
+                "label": "Stuck markets 320 closed, 86 resolving, Tue 12/1 1:59 AM ET (#sds-optic-alerts)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796108396751779"
             },
             {
-                "label": "Stuck markets, 584 closed and 86 resolving, Sat 11/28 3:15 PM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795904149758229"
+                "label": "Stuck markets 138 closed, 86 resolving, Mon 11/30 1:45 PM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796064350159949"
             },
             {
-                "label": "Stuck markets, 64 closed and 86 resolving, Sat 11/28 11:10 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795889449725489"
+                "label": "Stuck markets 635 closed, Mon 11/30 9:40 AM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796049650132309"
             },
             {
-                "label": "Observations rejected, 7 closed plus 11 resolving, Sat 11/28 7:00 PM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795917649831039"
+                "label": "Stuck markets 117 closed, Mon 11/30 9:54 PM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796093696715539"
             },
             {
-                "label": "Metrics not scraped, predictionsdata-admin and resolutions-api, Sun 11/29 6:40 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795959649965169"
+                "label": "Metrics not scraped, admin and resolutions-api, Tue 12/1 1:29 AM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796106596747669"
             },
             {
-                "label": "Celery queue-early-settlement 1,272 over limit, Sat 11/28 8:02 AM MT",
-                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1795878138631529"
+                "label": "Observations rejected, 7 closed and 11 resolving, Tue 12/1 1:14 AM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796105696752479"
             }
         ],
         "evidence": [
-            "Grafana 11/29 7:35 AM MT: '618 kalshi market(s) in status closed have been past their SLA for an hour... 86 kalshi market(s) in status resolving have been past their SLA for an hour'.",
-            "Trend of closed count: 30 (11/27 10:40 AM), 64 (11/28 11:10 AM), 584 (11/28 3:15 PM), 612 (11/28 7:20 PM), 618 (11/29 3:30 AM and 7:35 AM). Resolving flat at 86 throughout.",
-            "Grafana 11/28 7:00 PM MT: '7 kalshi observation(s) were rejected in the last hour: a closed market received the undocumented platform status active.'",
-            "Grafana 11/29 6:40 AM MT: 'predictionsdata-admin has not been scraped for 5 min: the metrics it exports are blind.' Fires about every 4 hours.",
-            "Celery 11/28 8:02 AM MT: 'queue-early-settlement: 1,272 messages (limit: 1,000, consumers: 19)'.",
-            "No human message in #sds-optic-alerts from 11/28 3:15 AM MT to 11/29 9:30 AM MT (bot posts only)."
+            "Grafana Tue 12/1 1:59 AM ET: '320 kalshi market(s) in status closed have been past their SLA for an hour' and '86 kalshi market(s) in status resolving have been past their SLA for an hour'.",
+            "Closed count trend: 744 (Mon 11/30 6:00 AM ET), 635 (9:40 AM ET), 138 (1:45 PM ET), 117 (5:50 PM and 9:54 PM ET), 320 (Tue 1:59 AM ET). Resolving flat at 86 on every post since 11/27.",
+            "Grafana Tue 12/1 1:29 AM ET: 'predictionsdata-admin has not been scraped for 5 min: the metrics it exports are blind.' Same alert at 9:10 AM, 1:15 PM, 5:20 PM and 9:24 PM ET Mon.",
+            "Grafana Tue 12/1 1:14 AM ET: '7 kalshi observation(s) were rejected in the last hour: a closed market received the undocumented platform status active.'",
+            "No human message in #sds-optic-alerts from Mon 11/30 6:30 AM MT through Tue 12/1 3:10 AM MT (bot posts only).",
+            "Vincenzo posted in #sds-oo-eng, #sds-oo-support and #vrr between 12:55 and 1:02 AM MT Tue 12/1, so he is back online."
         ],
         "alternatives": [
-            "Leave it to the platform team and check Monday. Risk: if settlement is really stuck, Kalshi sees unsettled markets all weekend.",
-            "Treat it as alert noise. Less likely now: the count jumped about 10 times in four hours on Saturday afternoon and never recovered."
+            "Ask Ryan or Rohan to ping Vincenzo or Biagio in DM instead of the public channel.",
+            "Treat as alert noise: less likely, since resolving has not moved in five days and the closed count rebounded."
         ],
         "risk": "medium",
         "reversible": true,
         "authorizes": "Nothing is sent for you. Agents may prepare a draft for you to post yourself.",
         "owner": "Vincenzo Ampolo (platform team owner unconfirmed)",
-        "due": "2026-11-29",
+        "due": "2026-12-01",
         "firstSeen": "2026-11-28",
         "draft": {
             "channel": "#sds-optic-alerts (reply under the stuck markets alert)",
-            "text": "stuck markets has been firing since fri. closed kalshi markets went from 64 to 618 sat afternoon and resolving has sat at 86 for ~45 hrs. no replies here. is this real? someone please name an owner today, i'm traveling sun to tue. if it's real let ryan know so kalshi isn't surprised."
+            "text": "stuck markets has been firing since fri. closed kalshi went 744 mon am, down to 117 mon night, back to 320 tonight. resolving has been 86 for 5 days. nobody has replied here. @vincenzo @biagio is this real or alert noise? need an owner today. if it's real let ryan know so kalshi isn't surprised."
         }
     },
     {
-        "id": "sds-poly-90k-followup-liam",
-        "lead": "sds",
-        "loop": "reply",
+        "id": "optic-dk-sgp-blocked-weekend-owner",
+        "lead": "optic",
+        "loop": "decide",
         "priority": 2,
-        "title": "You told Liam Roth (Polymarket) you'd follow up on why we invoiced 90k instead of 95,833",
-        "problem": "Fri 11/20 Liam Roth at Polymarket said $95,833.00 is the correct monthly amount and asked why our invoices show $90,000. You told him 'idk why we sent 90 i'll follow up' (9:11 PM). Liam is setting up auto payment. You deferred this to Mon 11/30, which is today. The Liam DM has had no new messages since Sat 11/21, and Partnerships saw no Polymarket activity on 11/28 or 11/29. No finance answer on the 90k is visible. Gary Malone planned a NetSuite AR saved search the week of 11/23, with Nicola Iddon covering while he is on leave. You are in NC until Tue 12/1.",
-        "recommendation": "Ask Gary or Nicola to confirm the right Polymarket amount as part of Monday's AR pull, then send Liam the one-liner below so the auto payment is set at the right number.",
+        "title": "DK and FD parlay pricing still failing Tuesday; Vincenzo moving engineering to Optic's own parlay algo, Rohan says DK is blocked at every turn",
+        "problem": "Reopened because DK SGP is still down past Tue 12/1, the reopen trigger you set. DraftKings SGP failure alerts fired again Mon 11/30 4:58 PM MT (57 percent) and 9:35 PM MT (65 percent), and Tue 12/1 1:40 AM MT (69 percent); novig and prophet_x SGP alerts also fire repeatedly. Monday 3:17 PM MT Alex Gerson said all FD SGPs are down as well and that Onyx is struggling with parlays on Monday Night Football; he asked what could be done temporarily. Rohan said he is 'not making any progress on DK, getting blocked at every turn', pushed an FD fix at 3:34 PM MT (proxies getting blocked was the main FD issue), and asked whether the data team has capacity. Steven Gorfman said the data team is doing discovery on a new FD implementation this week and wants SGP split to a new proxy. Vincenzo (12:55 AM MT Tue) assigned DK to Prady and Ono using a token-generator approach, said he does not expect it to be stable, and said Optic should roll out its own parlay algo as a basic estimator that always works. I did not find Ryan's promised Mon 11/30 EOD update in the channels I could read, so whether it landed is unconfirmed. Alex cc'd Ryan on the customer risk.",
+        "recommendation": "Confirm with Ryan that his Mon EOD DK SGP update landed, and ask Vincenzo and Ahti for the validation status and date for Optic's own parlay algo, since it is the only fallback that does not depend on DK or FD. Keep Rohan as owner. No ask of Matt beyond a nudge unless Ryan's update is missing.",
         "where": [
             {
-                "label": "Liam DM, your promise 11/20 9:11 PM",
-                "url": "https://gdcgroup.slack.com/archives/D0CLHCEUUSU/p1795234303134639"
+                "label": "Alex Gerson: all FD SGPs down too, Onyx struggling on MNF, Mon 11/30 5:17 PM ET (#sds-oo-support)",
+                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1796077053477249?thread_ts=1796077053.477249&cid=C0AK7KA3URE"
             },
             {
-                "label": "Finance group DM, Gary's Monday plan 11/22",
-                "url": "https://gdcgroup.slack.com/archives/C0CLN1B1Z1N/p1795372426067089"
+                "label": "Rohan: not making any progress on DK, Mon 11/30 5:19 PM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1796077184291619?thread_ts=1796077053.477249&cid=C0AK7KA3URE"
+            },
+            {
+                "label": "Vincenzo: DK uses a token generator, roll out our SGP, Tue 12/1 2:55 AM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AK7KA3URE/p1796111742227379?thread_ts=1796077053.477249&cid=C0AK7KA3URE"
+            },
+            {
+                "label": "DK SGP calls failing 69 percent, Tue 12/1 3:40 AM ET (#sds-optic-alerts)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796114401485529"
             }
         ],
         "evidence": [
-            "Liam 11/20 12:57 PM: '$95,833.00 is the correct amount.'",
-            "Matt 11/20 9:11 PM: 'yea idk why we sent 90 i'll follow up'",
-            "Liam DM: no messages since 11/21 1:50 PM MT",
-            "Gary 11/22 11:33 AM: 'I'll be at my laptop tomorrow and can create a saved search in Netsuite'",
-            "Partnerships lead 11/29: Polymarket brand search DM and backfill had zero messages in the window.",
-            "You deferred this card on 11/22 (to Mon 11/30)."
+            "Alex Gerson Mon 11/30 5:29 PM ET: 'Onyx is using us for their parlays and with MNF they are struggling to get anything to work well'.",
+            "Rohan Mon 11/30 5:19 PM ET: 'im working on FD now, but im not making any progress on DK, getting blocked at every turn'. Steven 5:28 PM ET: 'We are doing discovery on new FD implementation this wk'.",
+            "Vincenzo Tue 12/1 2:59 AM ET: 'Fix FD and DK parlay pricing... DK is harder and Prady and Ono will work on it. But I don't expect to be stable.'",
+            "Grafana Tue 12/1 3:40 AM ET: 'draftkings: 69% of SGP calls failed (timeout, exception or error) over the last 15 min'; resolved 5:10 AM ET at 46 percent.",
+            "Last known commitment: Ryan 11/28 3:42 PM MT 'I'll have an update for us mon eod'. No such update found in readable channels."
+        ],
+        "alternatives": [
+            "Leave it with Rohan and Vincenzo and only watch alerts. Reasonable if Ryan confirms his update.",
+            "Ask Ryan to tell affected clients (Onyx and others) a firm timing for the own-algo fallback."
+        ],
+        "risk": "medium",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you. Agents may prepare a draft for you to send yourself.",
+        "owner": "Rohan Challa",
+        "due": "2026-12-02",
+        "firstSeen": "2026-11-28",
+        "draft": {
+            "channel": "Matt+Ryan DM",
+            "text": "did your dk sgp update from mon eod go out? fd is down too now and onyx is feeling it on mnf. vincenzo wants to ship our own parlay algo as the fallback, can you ask him and ahti when it's validated so we can tell clients a date."
+        }
+    },
+    {
+        "id": "optic-mts-sync-slipped-again",
+        "lead": "optic",
+        "loop": "decide",
+        "priority": 2,
+        "title": "MTS team sync with Ahti, Biagio and Vincenzo still set for Wed 12/2, and Vincenzo now says FD and DK parlay changes will hit MTS",
+        "problem": "The MTS sync moved three times (Fri 11/27, Mon 11/30, Tue 12/1) and is now Wed 12/2 because Vincenzo was stuck in Dubai, Ahti has eye surgery Tue 12/1 and Biagio will not meet without Vincenzo. Nothing in Slack since changes that date. New since last night: at 12:01 AM MT Tue Vincenzo wrote in #vrr 'Everything is on fire BTW... Both FD and DK moving to close parlay pricing availability... MTS will take a hit because of this.' At 12:59 AM MT he posted new engineering priorities in #sds-oo-eng: (1) fix FD and DK parlay pricing, DK 'I don't expect to be stable', (2) roll out Optic's own parlay pricing algo that Ahti built, slotting right after Biagio's Switcher. Ahti's 11/30 standup shows him on MTS segments logic and manual settlements; Biagio says Switcher phase 1 with a hardcoded chain in dev by mid week. So Ahti's time is about to be pulled between MTS scope, the parlay algo and surgery recovery. Still open with no visible answer: launch markets (Matt asked Ahti 11/27), one target date (Ryan end of year, Vincenzo mid-February, Ahti January or February), and a named day-to-day engineering lead while Vincenzo is advisory. Matt's standing ask is more push on MTS.",
+        "recommendation": "Ask Ahti and Biagio, before the Wed 12/2 sync, for a one-page MTS status that answers launch markets, one target date and who leads engineering day to day, plus what the FD and DK parlay changes and the new parlay algo priority do to the MTS date. Use the draft below, sent by you. Ahti is out Tue, so send it today or Wed morning.",
+        "where": [
+            {
+                "label": "Vincenzo: Everything is on fire, MTS will take a hit, Tue 12/1 3:01 AM ET (#vrr)",
+                "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1796112070123889"
+            },
+            {
+                "label": "Vincenzo: new priorities, FD and DK parlay pricing then own parlay algo, Tue 12/1 2:59 AM ET (#sds-oo-eng)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKP96BX/p1796111943626679"
+            },
+            {
+                "label": "MTS sync reschedule thread, Ahti: Lets aim for Wed, Mon 11/30 3:47 AM ET (#sds-oo-eng)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKP96BX/p1796028479193879?thread_ts=1795769491.593489&cid=C0AKYKP96BX"
+            },
+            {
+                "label": "Biagio: let's not do it without V, Mon 11/30 3:20 AM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKP96BX/p1796026848998499?thread_ts=1795769491.593489&cid=C0AKYKP96BX"
+            },
+            {
+                "label": "Ahti standup: segments logic to MTS, manual settlements, Mon 11/30 12:14 PM ET",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKP96BX/p1796058891443459?thread_ts=1796048716.281229&cid=C0AKYKP96BX"
+            }
+        ],
+        "evidence": [
+            "Vincenzo #vrr Tue 12/1 3:01 AM ET: 'Both FD and DK moving to close parlay pricing availability. Working with the team to roll out our own solution. MTS will take a hit because of this.'",
+            "Vincenzo #sds-oo-eng Tue 12/1 2:59 AM ET: 'Roll out our Parlay pricing algo. Ahti Lepanurm worked on it. I wonder what validation has been done... If it's validated will slot in right after the Switcher Biagio is working on.'",
+            "Ahti #sds-oo-eng Mon 11/30 12:14 PM ET: 'Working on segments logic to MTS. Adding manual settlements to the events pages.' Biagio 11:29 AM ET: 'finalising the switcher phase 1. aiming at having the computation with hardcoded chain in dev by mid week'.",
+            "Ahti Mon 11/30 3:12 AM ET: 'I have eye surgery tomorrow morning and will be unavailable all day.' Biagio 3:20 AM ET: 'let's not do it without V'. Ahti 3:47 AM ET: 'Okay. Lets aim for Wed?'",
+            "Target dates on record: Ryan end of year (11/5), Vincenzo mid-February (11/20), Ahti January or February (11/23). No new date in the window."
+        ],
+        "alternatives": [
+            "Let the team run Wednesday as scheduled and ask for the status only after. Risk: another slip with no forcing deadline, and the parlay priority change reshuffles MTS work unseen.",
+            "Join Wednesday's sync yourself. Heavier, but it is the fastest path to one date and one engineering lead."
         ],
         "risk": "low",
         "reversible": true,
-        "authorizes": "Drafts a short reply to Liam for you. Nothing is sent for you.",
-        "owner": "Matt Restivo",
-        "due": "2026-11-30",
-        "firstSeen": "2026-11-21",
+        "authorizes": "Nothing is sent for you. Agents may prepare a draft for you to send yourself.",
+        "owner": "Ahti Lepanurm",
+        "due": "2026-12-02",
+        "firstSeen": "2026-11-30",
         "draft": {
-            "channel": "DM Liam Roth",
-            "text": "hey liam, confirmed with finance. 95,833 is the right monthly number, the 90 was [reason]. go ahead and set the auto payment at 95,833. thanks again for pushing it through"
+            "channel": "Ryan+Ahti MTS group DM (or #sds-oo-eng thread)",
+            "text": "ahti, biagio, vincenzo: fine to keep wed. before then can you drop a one pager so we use the time to decide: 1) launch markets for lite, 2) one target date i can repeat to clients, 3) who leads eng day to day while vincenzo is advisory, 4) what the fd/dk parlay changes and the own-parlay-algo priority do to the mts date. ahti, hope the surgery goes well."
         }
     }
 ];
@@ -1917,7 +2107,7 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-    "updatedAt": "2026-11-30T06:16:00-07:00",
+    "updatedAt": "2026-12-01T05:30:00-07:00",
     "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
     "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so MBR tiles stay pending until its actuals and FY26 budget land. Live tiles come from the #oj-b2c and #sds-subscription-performance bots. RotoWire tiles are on the restated ChartMogul basis."
 };
@@ -1957,35 +2147,35 @@ const SDS_KPIS = [
     {
         "group": "OddsJam",
         "label": "B2C Subs",
-        "value": "6,635",
-        "meta": "Bot 'Subs counted'. -47 (-0.70%) d/d. Same count as the earlier 6,717 (11/23) and 6,682 (11/28), so the definition question from last run is resolved: the tile uses Subs counted, not Customers (4,797) or Paying customers (4,393).",
-        "asOf": "2026-11-29",
-        "source": "#oj-b2c MRR bot 2026-11-29 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795949181162589)",
+        "value": "6,575",
+        "meta": "Bot Subs counted, -60 (-0.90%) d/d. No newer bot post in window; 12/1 post not yet seen. Matt told Brian Stephens subs growth is +5% this Sep and +3% this Oct vs +8% and +11% last year.",
+        "asOf": "2026-11-30",
+        "source": "#oj-b2c MRR bot 2026-11-30 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1796035582084019)",
         "status": "live"
     },
     {
         "group": "OddsJam",
         "label": "B2C MRR",
-        "value": "$1,075,957",
-        "meta": "-$5,890 (-0.54%) d/d. Third straight decline: $1,090,197 (11/27) to $1,081,846 (11/28) to $1,075,957 (11/29), about -$14.2K (-1.3%) in two days. Platinum -0.53%, Sharp Money -2.79%. Jeremy Tran 11/28 7:37 PM: declining MRR suggests the limit of expansion revenue is near; Momentum steady at about $60K. Bot excludes customer-level discounts (fast mode).",
-        "asOf": "2026-11-29",
-        "source": "#oj-b2c MRR bot 2026-11-29 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795949181162589); Jeremy Tran (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1795919876636979)",
+        "value": "$1,061,930",
+        "meta": "Fourth straight bot decline, about -2.6% since 11/27. Jeremy Tran 11/30: MRR down over $40K and asked Randall Knaak for a Black Friday comparison. Randall noted OpenPay and Stripe both feed it, so the bot figure may not match processed payments.",
+        "asOf": "2026-11-30",
+        "source": "#oj-b2c MRR bot 2026-11-30 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1796035582084019)",
         "status": "live"
     },
     {
         "group": "OddsJam",
         "label": "Trial→Paid",
         "value": "~22%",
-        "meta": "Momentum plan only (Jeremy Tran 11/16), not blended. Goes stale 11/30 if no newer figure.",
+        "meta": "Momentum plan only (Jeremy Tran 11/16), not blended. Now 15 days old, so stale. Brian Stephens 11/30 said weaker trial-to-paid conversion is the main driver of slower growth. OddsJam lead has Matt's own ~10% (blended, 11/30 DM to Brian Stephens), a different definition.",
         "asOf": "2026-11-16",
-        "source": "#oj-b2c, Jeremy Tran 2026-11-16 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1794865282030529)",
-        "status": "live"
+        "source": "#oj-b2c Jeremy Tran 2026-11-16 (https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1794865282030529)",
+        "status": "stale"
     },
     {
         "group": "OddsJam",
         "label": "Blended CAC",
         "value": "$162",
-        "meta": "Paid media only, last 30 days to 11/15. Not refreshed; the new-subscriber definition is still unresolved in Pedro's MBR doc.",
+        "meta": "Carried from 11/16: paid media only, 30 days to 11/15. Not refreshed.",
         "asOf": "2026-11-15",
         "source": "#sds-paid, Nigel Carreiro, 2026-11-16",
         "status": "stale"
@@ -1993,19 +2183,19 @@ const SDS_KPIS = [
     {
         "group": "RotoWire",
         "label": "Paid Subs",
-        "value": "48,894",
-        "meta": "DoD -17, 7-day -181 (-0.4%), YoY +2,351 (+5.1%).",
-        "asOf": "2026-11-28",
-        "source": "#sds-subscription-performance RotoWire Subscriber Tracker, 2026-11-29 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795960808670849)",
+        "value": "48,851",
+        "meta": "DoD -32, 7-day -190 (-0.4%), YoY +2,345 (+5.0%). Data as of EOD Sun 11/29.",
+        "asOf": "2026-11-29",
+        "source": "#sds-subscription-performance RotoWire Subscriber Tracker 2026-11-30 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1796047208694469)",
         "status": "live"
     },
     {
         "group": "RotoWire",
         "label": "MRR",
-        "value": "$506K",
-        "meta": "DoD -$735, 7-day -$3,586 (-0.7%), YoY +$6,387 (+1.3%).",
-        "asOf": "2026-11-28",
-        "source": "#sds-subscription-performance RotoWire Subscriber Tracker, 2026-11-29 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1795960808670849)",
+        "value": "$504K",
+        "meta": "DoD -$848, 7-day -$4,173 (-0.8%), YoY +$5,889 (+1.2%).",
+        "asOf": "2026-11-29",
+        "source": "#sds-subscription-performance RotoWire Subscriber Tracker 2026-11-30 (https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1796047208694469)",
         "status": "live"
     },
     {
@@ -2037,9 +2227,9 @@ const SDS_KPIS = [
         "group": "OpticOdds",
         "label": "Pipeline",
         "value": "Leo's w/c 11/23 list: Parallel AI $60k, TempoBet $40k, Sandbxx $15-20k, Apuesta24 $8.5k/mo + $3k onboarding, DAZN Bet 5% rev share with $7k MRG",
-        "meta": "Unchanged since 11/28 run; no new #optic-sales posts over the weekend. Parallel AI call w/c 11/30; Podium call Tue 12/01; Sandbxx trial call Wed 12/02.",
-        "asOf": "2026-11-27",
-        "source": "#optic-sales GTM post (https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1795706211261149)",
+        "meta": "New: Leo asked #optic-sales Tue 12/01 02:45 ET for a Rotowire historical data sample for a customer wanting about $70k. Podium call today, Sandbxx trial call Wed 12/02. GTM bot reminded the team Mon 11/30 to update HubSpot close dates and amounts.",
+        "asOf": "2026-12-01",
+        "source": "#optic-sales (https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1796111121805589)",
         "status": "live"
     }
 ];
