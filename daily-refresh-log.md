@@ -3509,3 +3509,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: no newer file; (34).xlsx md5 matches v34. No change.
 - Creators: API generated_at 2026-11-30T13:16Z is new but today is unscored (all analysis:false) and fetch summary lacked per-day tweet/like fields; DATA.creators carried forward, ingestedAt not bumped.
 - Encryption OK, leak probe clean. Local commit 7ac609e made, PUSH FAILED again (GitHub credentials, "could not read Username", Device not configured). Repo is 7 commits ahead of origin; Pages copy is stale since the last successful push. Matt must fix the git credential host-side.
+
+## 2026-12-01
+- Decisions merged: 0 new (Chrome read OK, 26 found, latest is the 11/30 optic-support-60k done; Google Form not set up). decisions.json unchanged.
+- Queue: 6 open / 5 added (optic-marketing-events-pr-decisions, finance-stripe-closed-lost-open-invoices-notify, rw-baseball-hire-tim-reply, optic-dk-sgp-blocked-weekend-owner, optic-mts-sync-slipped-again) / 1 dropped (sds-poly-90k-followup-liam, resolved by sds lead 11/30) / 0 overflow. Kalshi stuck-markets card carried (now P2). DK SGP returns because it was still failing past Tue 12/1.
+- Proposals: 2026-12-01 had all seven (finance-mbr, oddsjam, optic, optic-product, partnerships, rotowire, sds). oddsjam, partnerships and sds had no new cards.
+- KPI tiles: 5 live / 3 stale (Trial to Paid, Blended CAC, B2B Customers) / 6 pending. Trial to Paid kept at finance's ~22% (Momentum only, 11/16, now stale); OddsJam lead's ~10% (blended, Matt's DM 11/30) noted in the meta. Pipeline taken from the Optic lead. Mission Control still illustrative.
+- Forecast scan: newest file is (34), mtime 11/25, already ingested. No change to forecast.json or Revenue Pulse. Some vault files hit EDEADLK on md5, skipped.
+- Creators: refreshed via Chrome, generated_at 2026-12-01T12:34:46Z, scored Mon 11/30: 75 pts, 2 of 13 on target (Clark Gary, Dustin), 0 laggards.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: commit 55b89d1 made by launchd agent, but PUSH FAILED again ("could not read Username", Device not configured). Pages site still stale. Matt must fix the git credential host-side.
