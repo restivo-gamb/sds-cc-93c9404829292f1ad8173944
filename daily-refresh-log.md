@@ -3518,3 +3518,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest file is (34), mtime 11/25, already ingested. No change to forecast.json or Revenue Pulse. Some vault files hit EDEADLK on md5, skipped.
 - Creators: refreshed via Chrome, generated_at 2026-12-01T12:34:46Z, scored Mon 11/30: 75 pts, 2 of 13 on target (Clark Gary, Dustin), 0 laggards.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: commit 55b89d1 made by launchd agent, but PUSH FAILED again ("could not read Username", Device not configured). Pages site still stale. Matt must fix the git credential host-side.
+
+## 2026-12-01 (manual, ~23:15Z — v35 forecast on Matt's direct upload)
+
+- **Forecast v35 ingested.** Matt attached `2026 SDS Revenue & Forecasting (17).xlsx`. "(17)" is a download suffix. md5 `9ce7168d…` (293,564 B); docProps modified 2026-12-01T23:02:42Z. Filed as `gamb/finance/2026 SDS Revenue & Forecasting (35).xlsx`.
+- **+$274,000 (+0.40%) → $68,247,257.10.** −$122,090 / −0.18% vs target (🟡); +$1,497,535 / +2.24% vs budget. −$302,359 vs v30.
+- Movers: OpticOdds Rev Share +$299,000 (Nov 150K→344K, Dec 150K→255K). Partnerships (GAN Affiliate) +$200,000 (Nov +50K, Dec +150K). Roto Affiliate Dec −$100,000. OddsJam B2C Subs −$125,000 (Nov −25K, Dec −100K). RotoWire unchanged. No notes on these changes. No status flips. Q4 −$956,674 vs budget.
+- Updated: `data/forecast.json` (versions.v35, latest, _meta), `DATA.forecast/yoyGrowth/forecastMeta`, `#snap-wowForecast`, total card, OpticOdds + OddsJam + Affiliate cards, footnote, strategic question forecast mention.
+- Validation: JS parses, `<div>` 221/221, 1 `<script>`.
+- ⚠️ **auto-push is failing since 2026-11-28 ~07:34 ET: `fatal: could not read Username for 'https://github.com': Device not configured`.** Last successful push 78dbfb3 (2026-11-28 05:36). Commits keep landing locally; live Pages frozen at the 11/28 build until GitHub credentials are fixed. Matt is fixing.
