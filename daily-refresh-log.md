@@ -3527,3 +3527,14 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Updated: `data/forecast.json` (versions.v35, latest, _meta), `DATA.forecast/yoyGrowth/forecastMeta`, `#snap-wowForecast`, total card, OpticOdds + OddsJam + Affiliate cards, footnote, strategic question forecast mention.
 - Validation: JS parses, `<div>` 221/221, 1 `<script>`.
 - ⚠️ **auto-push is failing since the 2026-11-28 06:00 (host-local) run: `fatal: could not read Username for 'https://github.com': Device not configured`.** Last successful push 78dbfb3 (2026-11-28 05:36). Commits keep landing locally; live Pages frozen at the 11/28 build until GitHub credentials are fixed. Matt is fixing.
+
+## 2026-12-02
+- Run fired about 07:19 MT, late for the 5:30 slot. Mac write from the nightly was partial, so optic.json and optic-product.json were copied in from the project (trimmed pods and notes, full copies stay in the project folder claude/agents-pending/2026-12-02).
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found; Google Form not set up).
+- Queue: 5 open, 3 added (sds-kalshi-call-poly-rebate-prep, oj-mrr-drop-black-friday, optic-sam-budget-recap-overdue), 4 dropped (optic-marketing-events-pr-decisions, finance-stripe-closed-lost-open-invoices-notify, rw-baseball-hire-tim-reply, optic-dk-sgp-blocked-weekend-owner), 0 overflow. optic-mts-sync-slipped-again kept with a new evidence line.
+- Proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (from the project for the two optic files). finance-mbr was not produced.
+- KPI tiles: 5 live, 3 stale, 6 pending. Updated OJ subs, OJ MRR and Optic pipeline from 12/1 readings. finance-mbr 12/1 kpis unreadable (EDEADLK).
+- Forecast scan: v35 (file "(35)", mtime 12/1) already ingested, nothing newer. No change.
+- Creators: refreshed, generated_at 2026-12-02T14:20:03Z, scored Tue 12/1: 66 pts, 3 of 13 on target. 12/2 is unscored.
+- Encryption OK, leak probe clean, auto-push log shows commit and push (6d0a7b7).
+- state/queue-state.json returned EDEADLK on every read, so not overwritten. Per-id state saved in state/queue-state.2026-12-02.json.
