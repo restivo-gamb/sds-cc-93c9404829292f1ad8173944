@@ -3538,3 +3538,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-02T14:20:03Z, scored Tue 12/1: 66 pts, 3 of 13 on target. 12/2 is unscored.
 - Encryption OK, leak probe clean, auto-push log shows commit and push (6d0a7b7).
 - state/queue-state.json returned EDEADLK on every read, so not overwritten. Per-id state saved in state/queue-state.2026-12-02.json.
+
+## 2026-12-03
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found; Google Form not set up). decisions.json unchanged.
+- Queue: 6 open / 2 added (sds-kevin-oj-cost-allocation-dig, rw-optic-conversions-followup) / 1 dropped (sds-kalshi-call-poly-rebate-prep, resolved by sds lead) / 0 overflow. Kalshi stuck markets, Sam budget and OJ MRR cards refreshed from tonight's proposals. MTS sync card carried with a 12/3 update (optic lead: still open, unconfirmed; no re-proposal).
+- Proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (7/7). finance-mbr not produced. All proposals flagged partial.
+- KPI tiles: 5 live / 3 stale / 6 pending. Updated OJ subs and MRR (12/2), RotoWire subs and MRR (12/1), Optic pipeline note.
+- Forecast scan: newest file (35), mtime 12/1 23:03, size 293564, same as ingested v35. md5 hit EDEADLK so comparison was by size and mtime. No change.
+- Creators: refreshed via Chrome (WebFetch and shell cannot read the API), generated_at 2026-12-03T12:34:07Z, scored Wed 12/2: 74 pts, 2 of 13 on target (Dustin, Clark Gary), 2 laggards.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: commit 4a1bf37 pushed to origin.
+- state/queue-state.json still the 12/1 snapshot; per-id state in state/queue-state.2026-12-03.json.
