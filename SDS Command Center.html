@@ -1802,7 +1802,7 @@ const DATA = {
 const QUEUE_META = {
     "writtenAt": "2026-12-04T05:35:00-07:00",
     "writtenBy": "Chief of staff 5:30 refresh",
-    "sources": "Proposals 2026-12-04: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (all seven present; finance-mbr not produced). Decisions: Chrome localStorage read OK, 26 found, 0 new; Google Form not set up. Added: sds-nick-piovano-call-missed, oj-direct-trade-app-misfill, partnerships-px-cftc-joint-letter-dec, oj-trial-growth-weekly-stale. Dropped from the page: optic-mts-sync-slipped-again (folded into optic-mts-plan-scope-and-hiring) and rw-optic-conversions-followup (P3, due 12/8, held in overflow). Overflow held off the page: partnerships-kalshi-poly-email-thread-dec, rw-optic-conversions-followup."
+    "sources": "Proposals 2026-12-04: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (all seven present; finance-mbr not produced). Decisions: Chrome localStorage read OK, 26 found, 0 new; Google Form not set up. Added: sds-nick-piovano-call-missed, oj-direct-trade-app-misfill, partnerships-px-cftc-joint-letter-dec. Dropped from the page: optic-mts-sync-slipped-again (folded into optic-mts-plan-scope-and-hiring) and rw-optic-conversions-followup (P3, due 12/8, held in overflow). Overflow held off the page: oj-trial-growth-weekly-stale, optic-mts-plan-scope-and-hiring, optic-internal-sgp-lead-and-packaging, partnerships-kalshi-poly-email-thread-dec, rw-optic-conversions-followup."
 };
 const QUEUE = [
     {
@@ -1957,6 +1957,50 @@ const QUEUE = [
         }
     },
     {
+        "id": "optic-kalshi-stuck-markets-no-owner",
+        "lead": "optic",
+        "loop": "unblock",
+        "priority": 2,
+        "title": "Kalshi stuck-markets alert is down to 148 closed, but 86 markets have sat in resolving for days and nobody has said who owns settlement",
+        "problem": "The Grafana alert 'Prediction settlement stuck markets' read 299 closed at 05:04 and 09:09 on Thu 12/03, then 148 closed from 13:14 and unchanged through 01:29 Fri 12/04. The 86 markets in resolving have not moved at any reading since 12/01. Related alerts keep firing: predictionsdata-admin not scraped (every 4 hours, last 00:59 12/04), the Polymarket no-resolution canary flapping all day (firing again 03:06 12/04), Kalshi observations rejected for the undocumented 'active' status (14 an hour), and push-server stream trim gaps on the crypto and politics prediction streams. No human has posted in #sds-optic-alerts or #sds-oo-eng about it. Polymarket's own notice says fair value settlement for postponed soccer, tennis and esports markets starts Mon 12/14, which will change what settlement must handle. Settlement and monitoring is a C7 PODS priority for the Fixture Data pod, and the pod shows no visible settlement work in Slack.",
+        "recommendation": "Ask Vincenzo (or Scott Goodell as Fixture Data lead) in #sds-oo-eng who owns prediction settlement this week, whether the 86 resolving markets and the 'active' status rejection have tickets, and whether the Dec 14 Polymarket change is planned for.",
+        "where": [
+            {
+                "label": "Stuck markets alert 12/04 01:29 (148 closed / 86 resolving)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796372997450939"
+            },
+            {
+                "label": "Stuck markets alert 12/03 13:14 (148 closed, down from 299)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796328897223279"
+            },
+            {
+                "label": "Stuck markets alert 12/03 05:04 (299 closed)",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796299497273999"
+            },
+            {
+                "label": "Polymarket canary firing 12/04 03:06",
+                "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1796378792799899"
+            }
+        ],
+        "evidence": [
+            "#sds-optic-alerts 12/03 13:14 MT: '148 kalshi market(s) in status closed have been past their SLA for an hour'; same count 17:19, 21:24 and 12/04 01:29",
+            "Same alert 12/03 05:04 and 09:09 MT: '299 kalshi market(s) in status closed'",
+            "86 kalshi markets in status resolving at all six 12/03 to 12/04 readings, identical to 12/02",
+            "12/03 22:39 MT: '14 kalshi observation(s) were rejected in the last hour: a closed market received the undocumented platform status active'",
+            "#oj-ext-polymarket-oddsdjam 12/03 15:38 MT: 'On December 14, we will introduce fair value settlement to markets listed on DeFi, beginning with soccer, tennis, and esports'",
+            "No human message in #sds-optic-alerts or #sds-oo-eng in the window (#sds-oo-eng returned zero messages)"
+        ],
+        "alternatives": [
+            "Raise it in the weekly engineering update instead of a direct ask"
+        ],
+        "risk": "medium",
+        "reversible": true,
+        "authorizes": "Nothing is sent for you.",
+        "owner": "Vincenzo Ampolo",
+        "due": "2026-12-04",
+        "firstSeen": "2026-11-28"
+    },
+    {
         "id": "sds-nick-piovano-call-missed",
         "lead": "sds",
         "loop": "reply",
@@ -2074,54 +2118,6 @@ const QUEUE = [
         "draft": {
             "channel": "#proj-oj-direct-bet",
             "text": "stein, rasile: let's hold the cftc filing until px has signed off on the joint letter. can you get me the draft and a target filing date today?"
-        }
-    },
-    {
-        "id": "oj-trial-growth-weekly-stale",
-        "lead": "oddsjam",
-        "loop": "unblock",
-        "priority": 2,
-        "title": "Brian's Growth Priorities weekly has not been updated since 11/25, has no trials number, and 40 of 86 SendBlue leads have no owner",
-        "problem": "Trial Growth - OJ is led by Brian Stephens on the C7 PODS sheet with a Trials target of 2,100 per week. His Growth Priorities doc was last edited Wed 11/25 and its latest section (11/23-11/29) has a KPI line that reads '...?'. There is no section for the week of 11/30 and no trials count in any source I read. Randall's 12/1 read says BF-week trials were about half of 2025's. The SendBlue follow-up bot on 12/3 at 2pm listed 86 leads needing attention, 40 with no owner (Tyler 27, Clark 15, Brian 3). Paying customers are down 15 on 12/3. Trial to paid is the mid-funnel focus Matt set on 11/9, and the weekly is how Matt runs this.",
-        "recommendation": "Ask Brian to post the week of 11/30 with the actual trials number against the 2,100 target and name owners for the 40 unowned SendBlue leads.",
-        "where": [
-            {
-                "label": "Brian Growth Priorities doc",
-                "url": "https://docs.google.com/document/d/1P1wYHPpdoNunfdUU3vUuw8-6-oXPlYjGIhuTim31oAk/edit?tab=t.0"
-            },
-            {
-                "label": "SendBlue follow-ups bot 12/3, #send-blue-follow-ups",
-                "url": "https://gdcgroup.slack.com/archives/C0CKG5BLF2Q/p1796331614692269"
-            },
-            {
-                "label": "Randall BF read (trials about half of 2025)",
-                "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1796134177595719?thread_ts=1796134177.595719&cid=C08AJL9V0V7"
-            },
-            {
-                "label": "Weekly Ops Sheet, C7 PODS",
-                "url": "https://docs.google.com/spreadsheets/d/1jlWSvSU1iOW16OuEKd9DVUUp41x6RG3ewSt9Jw6G5g4"
-            }
-        ],
-        "evidence": [
-            "Drive metadata: Growth Priorities doc modifiedTime 2026-11-25T21:37Z; newest section 11/23-11/29 with 'KPI's ... ...?'",
-            "C7 PODS: Trial Growth - OJ, lead Brian S, KPI 'Trials (2100/wk)'",
-            "Randall 12/1: BF-week trials look about half of 2025's, if the trial definitions match",
-            "SendBlue bot 12/3 14:00: Needs attention (86), No owner yet (40), Tyler (27), Clark (15), Brian (3)",
-            "OJ bot 12/3: paying customers 4,313 (-15)"
-        ],
-        "alternatives": [
-            "Raise it in the next SDS leads meeting instead of a DM",
-            "Ask Randall for the trials number since he already pulled BF data"
-        ],
-        "risk": "low",
-        "reversible": true,
-        "authorizes": "Nothing is sent for you. A draft DM to Brian is prepared.",
-        "owner": "Brian Stephens",
-        "due": "2026-12-08",
-        "firstSeen": "2026-12-04",
-        "draft": {
-            "channel": "DM to Brian Stephens",
-            "text": "brian, growth priorities doc hasn't moved since 11/25 and the kpi line is blank. can you post this week with the real trials number vs the 2100 target. also sendblue shows 40 leads with no owner, please assign them today"
         }
     }
 ];
