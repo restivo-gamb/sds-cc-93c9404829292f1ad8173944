@@ -3548,3 +3548,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed via Chrome (WebFetch and shell cannot read the API), generated_at 2026-12-03T12:34:07Z, scored Wed 12/2: 74 pts, 2 of 13 on target (Dustin, Clark Gary), 2 laggards.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: commit 4a1bf37 pushed to origin.
 - state/queue-state.json still the 12/1 snapshot; per-id state in state/queue-state.2026-12-03.json.
+
+## 2026-12-04
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open / 3 added (sds-nick-piovano-call-missed, oj-direct-trade-app-misfill, partnerships-px-cftc-joint-letter-dec) / 2 dropped (optic-mts-sync-slipped-again, folded into optic-mts-plan-scope-and-hiring; rw-optic-conversions-followup to overflow) / 5 overflow (oj-trial-growth-weekly-stale, optic-mts-plan-scope-and-hiring, optic-internal-sgp-lead-and-packaging, partnerships-kalshi-poly-email-thread-dec, rw-optic-conversions-followup). Overflow cards are saved in full in queue-state.json. Cap of 7 pushed the two new Optic product cards (MTS plan, internal SGP lead) and the OJ trials card off the page by due date; Matt may want those weighed above the Nick Piovano reply.
+- Proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (7/7). finance-mbr not produced. All flagged partial.
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ subs and MRR now 12/3, RotoWire subs and MRR now 12/2.
+- Forecast scan: newest file still (35), mtime 12/1 23:03, size 293564; nothing newer. v35 unchanged, no Revenue Pulse change.
+- Creators: refreshed via Chrome, generated_at 2026-12-04T12:33:06Z, scored Thu 12/3: 75 pts, 1 of 13 on target (Dustin), 1 laggard (OddsJam handle, no posts). midTier kept at any scored non-target (1-9 pts) to match prior runs.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push log shows 0c9c7e9..854e6b1 pushed.
+- Notes: queue-state 12/2 and 12/3 sidecars hit EDEADLK on read, so nightsShown was estimated from the 12/1 snapshot (+3). queue-state.json write succeeded and sidecar queue-state.2026-12-04.json written. state/pods.json not re-merged.
