@@ -3558,3 +3558,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed via Chrome, generated_at 2026-12-04T12:33:06Z, scored Thu 12/3: 75 pts, 1 of 13 on target (Dustin), 1 laggard (OddsJam handle, no posts). midTier kept at any scored non-target (1-9 pts) to match prior runs.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push log shows 0c9c7e9..854e6b1 pushed.
 - Notes: queue-state 12/2 and 12/3 sidecars hit EDEADLK on read, so nightsShown was estimated from the 12/1 snapshot (+3). queue-state.json write succeeded and sidecar queue-state.2026-12-04.json written. state/pods.json not re-merged.
+
+## 2026-12-05
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open / 1 added (partnerships-underdog-q1-proposal-dec, Matt's own "before the weekend" promise to Underdog) / 1 dropped (optic-sam-budget-recap-overdue: Matt told Gavin and KJ Fri 12/4 18:24 to add the 40k buffer himself, optic lead recommends drop) / 5 overflow (optic-internal-sgp-lead-and-packaging moved there tonight with the MTS plan, OJ trials, Kalshi/Poly email and RW conversions cards). Cap of 7 pushed the Biagio SGP card (due Tue 12/8) off the page by nights shown; Matt may want it weighed above the Nick Piovano reply.
+- Proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (7/7). finance-mbr not produced. All flagged partial; state/pods.json still not re-merged (last 11/30).
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ subs and MRR now 12/4, RotoWire subs and MRR now 12/3. Mission Control still treated as illustrative.
+- Forecast scan: newest file still (35), mtime 12/1 23:03, size 293564. Nothing newer, no Revenue Pulse change.
+- Creators: refreshed, generated_at 2026-12-05T12:34:06Z, scored Fri 12/4: 61 pts, 2 of 13 on target (Dustin, +EV Bettors), 4 laggards. Shell curl cannot reach the API; fetched via WebFetch, whose summary is paraphrased, so per-creator reason text uses the standard template and counts come from its table.
+- Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits).
