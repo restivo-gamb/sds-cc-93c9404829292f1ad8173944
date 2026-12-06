@@ -3568,3 +3568,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-05T12:34:06Z, scored Fri 12/4: 61 pts, 2 of 13 on target (Dustin, +EV Bettors), 4 laggards. Shell curl cannot reach the API; fetched via WebFetch, whose summary is paraphrased, so per-creator reason text uses the standard template and counts come from its table.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits).
 - Auto-push: 426ec8d..bb47734 pushed to origin after the write.
+
+## 2026-12-06
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open / 0 added / 0 dropped / 5 overflow (optic-internal-sgp-lead-and-packaging, optic-mts-plan-scope-and-hiring, oj-trial-growth-weekly-stale, partnerships-kalshi-poly-email-thread-dec, rw-optic-conversions-followup). Kalshi stuck markets card refreshed and kept at P1 (closed count 147 to 771 on Sat 12/5). Direct Trade card updated (Zach will check Monday). Matt may want the SGP and MTS cards (both due Tue 12/8) weighed above the Nick Piovano reply on Monday.
+- Proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (7/7). finance-mbr not produced. All flagged partial; state/pods.json not re-merged.
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ subs and MRR now 12/5, RotoWire subs and MRR now 12/4. Mission Control still treated as illustrative.
+- Forecast scan: newest file still (35), mtime 12/1 23:03, size 293564. md5 hit EDEADLK so comparison was by size and mtime. Nothing newer, no Revenue Pulse change.
+- Creators: refreshed via Chrome (WebFetch returned a stale 12/5 copy), generated_at 2026-12-06T12:33:49.068Z, scored Sat 12/5: 50 pts, 1 of 13 on target (Jim Coventry), 3 laggards. Reason text uses the standard template.
+- Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits on const DATA, const QUEUE, names, figures).
