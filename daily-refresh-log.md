@@ -3577,3 +3577,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest file still (35), mtime 12/1 23:03, size 293564. md5 hit EDEADLK so comparison was by size and mtime. Nothing newer, no Revenue Pulse change.
 - Creators: refreshed via Chrome (WebFetch returned a stale 12/5 copy), generated_at 2026-12-06T12:33:49.068Z, scored Sat 12/5: 50 pts, 1 of 13 on target (Jim Coventry), 3 laggards. Reason text uses the standard template.
 - Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits on const DATA, const QUEUE, names, figures).
+
+## 2026-12-07
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found, latest 11/30; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open, +1 added (oj-product-parity-war-room), -1 dropped (sds-nick-piovano-call-missed, resolved by lead), 5 overflow (trial-growth weekly, optic SGP, optic MTS, kalshi-poly email, rw conversions). Kalshi stuck markets refreshed (644 closed, 86 resolving flat).
+- Lead proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (7/7 for 12/7; finance-mbr not produced).
+- KPI tiles: 5 live, 3 stale, 6 pending. OJ updated to 12/6 ($1,046,384 MRR, 6,552 subs), RotoWire to 12/5 (48,532 subs, $497K MRR). Mission Control still treated as illustrative.
+- Forecast scan: v35 (local file mtime 12/1) still the newest; no change, Revenue Pulse untouched.
+- Creators: generated 2026-12-07T12:33:41Z, scored Sun 12/6: 63 pts, 2 of 13 on target (OJ 19, RW 37). Read raw JSON in Chrome because the web fetch returned a stale cached copy. Clark (11) and Jim Coventry (9) are not on target and above 7 pts, so they sit in midTier by judgment.
+- Encryption: validated OK, encrypted OK, leak probe clean (no const DATA / const QUEUE / names / figures in index.html). auto-push.log shows a push after the write (295ea2e..1d72da1).
+- Note: agents/state/queue-state.json hit EDEADLK (errno 35) on read and write; read from queue-state.2026-12-06.json and wrote queue-state.2026-12-07.json. queue-state.json is stale at 12/6 until the lock clears.
