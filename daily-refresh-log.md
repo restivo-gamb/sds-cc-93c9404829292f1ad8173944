@@ -3587,3 +3587,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: generated 2026-12-07T12:33:41Z, scored Sun 12/6: 63 pts, 2 of 13 on target (OJ 19, RW 37). Read raw JSON in Chrome because the web fetch returned a stale cached copy. Clark (11) and Jim Coventry (9) are not on target and above 7 pts, so they sit in midTier by judgment.
 - Encryption: validated OK, encrypted OK, leak probe clean (no const DATA / const QUEUE / names / figures in index.html). auto-push.log shows a push after the write (295ea2e..1d72da1).
 - Note: agents/state/queue-state.json hit EDEADLK (errno 35) on read and write; read from queue-state.2026-12-06.json and wrote queue-state.2026-12-07.json. queue-state.json is stale at 12/6 until the lock clears.
+
+## 2026-12-08
+- Decisions merged: 0 new (Chrome localStorage read OK, 26 found, latest 11/30; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open / 0 added / 0 dropped / 7 overflow. Order by priority, due date, nights shown: Kalshi stuck markets, OJ war room, OJ MRR drop (P1), then Direct Trade mis-fill, PX CFTC letter, Underdog proposal, Kevin/KJ cost dig (P2). Overflow now holds two new cards that the cap pushed off: finance-nov-close (Nov close 7 days past due, AR overdue about $300K, Betr about $237.6K not received) and oj-free-app-scope-question (reply, Jeremy), plus trial-growth weekly, optic SGP, optic MTS, kalshi-poly email and rw conversions. Matt may want finance-nov-close weighed above the Direct Trade card.
+- Proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (7/7). finance-mbr not produced. All flagged partial; state/pods.json not re-merged (EDEADLK on read).
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ now 12/7 (MRR $1,032,721, subs 6,495), RotoWire 12/6 (48,455 subs, $497K). Mission Control still treated as illustrative.
+- Forecast scan: newest file still (35), mtime 12/1 23:03, size 293564. Nothing newer, no Revenue Pulse change.
+- Creators: refreshed, generated_at 2026-12-08T12:34:27Z, scored Mon 12/7: 67 pts, 2 of 13 on target (Dustin 13, Clark 11), 2 laggards (James Anderson, Erik Halterman). Raw JSON read in Chrome, table counts from WebFetch; reason text uses the standard template.
+- Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: 9242676..ca053ba pushed after the write.
+- Note: queue-state.json and pods.json hit EDEADLK; state read from queue-state.2026-12-07.json and written to queue-state.2026-12-08.json.
