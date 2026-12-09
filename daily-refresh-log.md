@@ -3607,3 +3607,4 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-09T12:33:34Z (new), scored Tue 12/8: 62 pts, 2 of 13 on target (Dustin 13, Clark 12), 4 at zero (OddsJam, James Anderson, Erik Halterman, Nick Whalen). Raw JSON read in Chrome (WebFetch returned a stale cached copy with different numbers, ignored).
 - Validation ok. Encryption OK (✓ Encrypted, re-run once after a timestamp fix), leak probe on index.html clean (0 hits). Auto-push: see next line.
 - Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-09.json. state/pods.json not re-merged (no pods blocks in tonight's files).
+- Auto-push: pushed 2c5cecf..42d80eb after the write.
