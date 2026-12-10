@@ -3608,3 +3608,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Validation ok. Encryption OK (✓ Encrypted, re-run once after a timestamp fix), leak probe on index.html clean (0 hits). Auto-push: see next line.
 - Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-09.json. state/pods.json not re-merged (no pods blocks in tonight's files).
 - Auto-push: pushed 2c5cecf..42d80eb after the write.
+
+## 2026-12-10
+- Decisions merged: 0 new (Chrome localStorage read OK, 36 found, latest Wed 12/9 21:42Z; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open / 4 new added (partnerships-ohio-letter-response-dec P1, optic-switcher-go-live-at-risk, optic-marketing-sponsorship-owner, optic-draftkings-parlay-restore-missed) plus 2 back from overflow with fresh evidence (partnerships-kalshi-poly-email-thread-dec P1, rw-optic-conversions-followup) / 6 dropped (3 done: kalshi stuck markets, SGP lead, MTS plan; 3 deferred to Wed 12/16: Underdog Q1, PX CFTC letter, Nov Optic P&L lock risk) / 1 overflow (oj-free-app-scope-question, not re-proposed). oj-trial-growth-weekly-stale carried and refreshed. RotoWire draft reworded to drop "at novig" because the sds lead flagged Shayne's company as uncertain.
+- Proposals present: finance (0 cards), oddsjam, optic, optic-product, partnerships, rotowire, sds (0 cards), all in agents/proposals/2026-12-10/ on the Mac. finance-mbr not produced.
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ now 12/9 (MRR $1,026,615, subs 6,458), RotoWire 12/8 (48,356 subs, $494K), Optic pipeline replaced with Shay's 12/9 GTM update. Mission Control still treated as illustrative.
+- Forecast scan: newest file still (35), mtime 12/1 23:03 UTC; nothing newer found anywhere under gamb. md5 of v35 hit EDEADLK (errno 35), skipped. Revenue Pulse untouched.
+- Creators: refreshed, generated_at 2026-12-10T12:33:22Z (new), scored Wed 12/9: 66 pts, 2 of 13 on target (Jeff Erickson 13, Clark 12), 3 at zero (OddsJam, Erik Halterman, John McKechnie). Dustin (9) and +EV Bettors (9) sit in midTier by judgment. Raw JSON read in Chrome.
+- Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: c2dde0d..50e5ff4 pushed after the write.
+- Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-10.json. state/pods.json not re-merged (no pods blocks in tonight's files).
