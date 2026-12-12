@@ -3628,3 +3628,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-11T12:33:46Z (new), scored Thu 12/10: 71 pts, 1 of 13 on target (Dustin 13), 2 at zero (OddsJam, Nick Whalen). Clark, +EV Bettors and Billy at 9, Jim Coventry 8 sit in midTier by judgment. Raw JSON read in Chrome.
 - Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits). Auto-push: c029b54 pushed after the write (492aa46..c029b54).
 - Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-11.json. Read QUEUE-SCHEMA.md and feedback.md via device_stage_files because direct reads hit EDEADLK. state/pods.json not re-merged (no pods blocks in tonight's files).
+
+## 2026-12-12
+- Decisions merged: 0 new (Chrome localStorage read OK, 38 found, latest Fri 12/11 19:30Z, already merged; Google Form not set up). decisions.json unchanged.
+- Queue: 4 open / 1 added (rw-derek-sunday-session-and-reporting-line P1) / 1 dropped (optic-switcher-go-live-at-risk, done Fri 12/11) / 1 overflow (oj-free-app-scope-question) plus oj-trial-growth-weekly-stale held to Mon 12/14 (Brian out). Open order: Derek session (P1, due 12/12), Kalshi call prep (P1, due Sun 12/13, call moved up from Mon), rw-optic-conversions-followup (P3), optic-marketing-sponsorship-owner (P3). Held to Wed 12/16: Underdog Q1, PX/CFTC letter, Nov Optic P&L lock.
+- Proposals present: finance (0 cards), oddsjam (0), optic (0), optic-product (0), partnerships (1), rotowire (2), sds (0), all in agents/proposals/2026-12-12/ on the Mac. finance-mbr not produced.
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ 12/11 (MRR $1,019,597, 6,437 subs), RotoWire 12/10 (48,264 subs, $492K). Mission Control still illustrative; K.J. is rebuilding it. ChartMogul not used: connector reads one account at a time.
+- Forecast scan: newest file still (35), mtime 12/1 23:03 UTC; nothing newer under gamb or in __inbox. Revenue Pulse untouched.
+- Creators: refreshed, generated_at 2026-12-12T12:34:06Z (new), scored Fri 12/11: 71 pts, 1 of 13 on target (Jim Coventry 13), 2 at zero (OddsJam, James Anderson). Raw JSON read in Chrome.
+- Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Derek, Coventry, MRR figure).
+- Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-12.json. QUEUE-SCHEMA.md and feedback.md read via the filesystem MCP after the device shell hit EDEADLK. state/pods.json not re-merged.
