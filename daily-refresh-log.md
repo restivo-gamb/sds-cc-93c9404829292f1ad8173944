@@ -3638,3 +3638,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-12T12:34:06Z (new), scored Fri 12/11: 71 pts, 1 of 13 on target (Jim Coventry 13), 2 at zero (OddsJam, James Anderson). Raw JSON read in Chrome.
 - Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Derek, Coventry, MRR figure).
 - Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-12.json. QUEUE-SCHEMA.md and feedback.md read via the filesystem MCP after the device shell hit EDEADLK. state/pods.json not re-merged.
+
+## 2026-12-13
+- Decisions merged: 0 new (Chrome localStorage read OK, 38 found, latest Fri 12/11 19:30Z, already merged; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open / 3 added (optic-fanduel-parlay-failing-weekend P1, sds-oo-heavy-user-tuck-cutoff P2, partnerships-bet365-parlay-deal-dec P2) / 0 dropped / 2 overflow-or-held (oj-free-app-scope-question overflow, not re-proposed; oj-trial-growth-weekly-stale held to Mon 12/14). Carried with fresh evidence: Kalshi call prep (P1, call is tonight), rw-derek reporting-line (P2, due Wed 12/16), rw-optic-conversions-followup, optic-marketing-sponsorship-owner. Held to Wed 12/16: Underdog Q1, PX/CFTC letter, Nov Optic P&L lock. At the 7-card cap.
+- Proposals present: finance (0 cards), oddsjam (0), optic (0), optic-product (1), partnerships (2), rotowire (2), sds (1), all in agents/proposals/2026-12-13/ on the Mac. finance-mbr not produced.
+- KPI tiles: 5 live / 3 stale / 6 pending. OJ 12/12 (MRR $1,019,879, 6,438 subs), RotoWire 12/11 (48,190 subs, $491K). Mission Control still illustrative. ChartMogul not used (GDC Group account, tracks RotoWire, $490,583).
+- Forecast scan: newest file still (35), mtime 12/1 23:03 UTC, size 293564; nothing newer under gamb. Revenue Pulse untouched.
+- Creators: refreshed, generated_at 2026-12-13T12:33:20Z (new), scored Sat 12/12: 31 pts, 1 of 13 on target (Jim Coventry 12), 5 at zero posts (OddsJam, Jeff Erickson, James Anderson, Erik Halterman, Nick Whalen). Raw JSON read in Chrome (web fetch returned a stale cached copy).
+- Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Derek, Coventry, FanDuel, Tuck, MRR figure). Auto-push: add225c..9bb003f pushed after the write (index.html), 6139354 followed.
+- Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-13.json. state/pods.json not re-merged.
