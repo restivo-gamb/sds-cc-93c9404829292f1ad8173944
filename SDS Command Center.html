@@ -1028,7 +1028,7 @@
             <span>|</span>
             <span>17 pods &middot; 113 people</span>
             <span>|</span>
-            <span id="lastUpdated">Updated: Dec 14, 2026</span>
+            <span id="lastUpdated">Updated: Dec 15, 2026</span>
         </div>
     </div>
 
@@ -1664,8 +1664,8 @@ const DATA = {
     },
     "creators": {
         "date": "2026-12-14",
-        "ingestedAt": "2026-12-14T19:40:00-07:00",
-        "generatedAt": "2026-12-15T02:39:06.264Z",
+        "ingestedAt": "2026-12-15T05:40:00-07:00",
+        "generatedAt": "2026-12-15T12:33:33.631Z",
         "totals": {
             "allPoints": 66,
             "allHit": 3,
@@ -1683,7 +1683,7 @@ const DATA = {
                 "pts": 13,
                 "tweets": 8,
                 "replies": 16,
-                "likes": 63,
+                "likes": 60,
                 "rts": 2,
                 "onTarget": true,
                 "reason": "Scored 13 of 10 pts on Mon 12/14, on target."
@@ -1695,8 +1695,8 @@ const DATA = {
                 "pts": 13,
                 "tweets": 12,
                 "replies": 1,
-                "likes": 174,
-                "rts": 14,
+                "likes": 155,
+                "rts": 12,
                 "onTarget": true,
                 "reason": "Scored 13 of 10 pts on Mon 12/14, on target."
             },
@@ -1815,104 +1815,177 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-    "writtenAt": "2026-12-14T19:40:00-07:00",
-    "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run 12/14, used 12/13 proposals)",
-    "sources": "Proposals: 2026-12-14 folder was created empty at 7:38 PM MT Mon 12/14 and held no lead files, so the lead agents did not run; used 2026-12-13 (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds). finance-mbr not produced. Decisions: Chrome localStorage read OK, 44 found, 7 new since the last merge, already in decisions.json (latest Mon 12/14 02:26Z); Google Form not set up. Dropped (5): partnerships-kalshi-poly-email-thread-dec (done), rw-derek-sunday-session-and-reporting-line (done), optic-marketing-sponsorship-owner (approved, draft to Sam prepared in agents/drafts/2026-12-14), optic-fanduel-parlay-failing-weekend (redirect: discussed offline), sds-oo-heavy-user-tuck-cutoff (you asked Brian to talk to him, closed as delegated). Held for evidence (1): partnerships-bet365-parlay-deal-dec (you asked Ryan to push; comes back only if the Partnerships lead re-proposes with new evidence). Back from hold (1): oj-trial-growth-weekly-stale (hold ended Mon 12/14). Carried (1): rw-optic-conversions-followup. Overflow (1): oj-free-app-scope-question, not re-proposed. Held to Wed 12/16: Underdog Q1, PX/CFTC letter, Nov Optic P&L lock."
+    "writtenAt": "2026-12-15T05:40:00-07:00",
+    "writtenBy": "Chief of staff 5:30 refresh",
+    "sources": "Proposals: 2026-12-15 (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds; finance-mbr not produced). Decisions: Chrome localStorage read OK, 44 found, 0 new since the last merge (latest Mon 12/14 02:26Z); Google Form not set up. Merged (1): sds-kj-brian-2027-oj-plan-time and oj-paid-roas-reconcile-brian-chat, same Tuesday midday call. Dropped (2): optic-marketing-sponsorship-owner (Matt approved 12/14, draft sits in agents/drafts/2026-12-14, not yet sent), rw-optic-conversions-followup (RotoWire lead resolved it after 9+ nights with no Matt action). Overflow: none."
 };
 const QUEUE = [
  {
-  "id": "oj-trial-growth-weekly-stale",
-  "lead": "oddsjam",
-  "loop": "unblock",
-  "priority": 3,
-  "title": "Brian's Growth Priorities weekly still has no trials number and stops at 11/29 (Brian was out last week)",
-  "problem": "Trial Growth - OJ is led by Brian Stephens on the C7 PODS sheet with a Trials target of 2,100 per week. His Growth Priorities doc was last edited Wed 11/25 and its latest section (11/23-11/29) has a KPI line that reads '...?'. There is no section for 11/30 or 12/7 and no trials count in any source read through Sun 12/13. Brian was out Fri 12/11 and Sat 12/12, so you held this to Mon 12/14. The SendBlue no-owner question was answered by Nigel on 12/11, so the remaining ask is the weekly itself and the trials number. Trial to paid is the mid-funnel focus you set on 11/9, and the weekly is how you run this.",
-  "recommendation": "Now that Brian is back, ask him to post the weeks of 11/30 and 12/7 with the actual trials number against the 2,100 target. No rush on the SendBlue owners.",
+  "id": "sds-kj-brian-2027-oj-plan-time",
+  "lead": "sds",
+  "loop": "reply",
+  "priority": 1,
+  "title": "Reply to K.J. Giles on 11 or 12 ET today, and settle OddsJam paid ROAS (0.8x vs 1.7x) with Brian on the same call",
+  "problem": "Mon 12/14 19:57 MST K.J. asked in the K.J./Brian/Matt group DM: 'Want to do tomorrow at 11 or 12 eastern?' The goal is to lock what to track for OddsJam in 2027, set the target and start weekly progress updates. Earlier that evening you told Brian 'lets chat tomorrow around mid day' and asked for the driving KPIs so the team can swarm weak areas. No reply from you or Brian is visible through 03:30 MST Tue 12/15. Brian also told you paid ads are running about 0.8x ROAS since the budget increase, while the 12/10 growth meeting cited 1.7x in month 1 on X at $1,250/day. Nobody has reconciled the two, and your question 'aren't we getting killed on x?' was not directly answered. Kenneth Giles's bottoms-up 2027 OddsJam subscriber model is with Brian for alignment. Your Polymarket call is 4:30 ET today.",
+  "recommendation": "Reply to K.J. with a time (12 ET fits your midday chat with Brian) and make it one call. Ask Brian to bring one table: spend, trials, cost per trial, trial-to-paid and first-month cash ROAS, X vs other paid, last 30 days vs month 1, and a direct answer on X.",
   "where": [
    {
-    "label": "Brian Growth Priorities doc",
-    "url": "https://docs.google.com/document/d/1P1wYHPpdoNunfdUU3vUuw8-6-oXPlYjGIhuTim31oAk/edit?tab=t.0"
+    "label": "K.J. asks for 11 or 12 ET Tue (12/14 19:57 MST)",
+    "url": "https://gdcgroup.slack.com/archives/C0CQX3JEBDZ"
    },
    {
-    "label": "SendBlue follow-ups bot 12/3, #send-blue-follow-ups",
-    "url": "https://gdcgroup.slack.com/archives/C0CKG5BLF2Q/p1796331614692269"
+    "label": "Matt to Brian: 'i put kj up to this' (12/14 19:55 MST)",
+    "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1797303354919949"
    },
    {
-    "label": "Randall BF read (trials about half of 2025)",
-    "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1796134177595719?thread_ts=1796134177.595719&cid=C08AJL9V0V7"
+    "label": "Matt to Brian: driving kpis, swarm where we're behind (12/14 19:56 MST)",
+    "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1797303370497399"
    },
    {
-    "label": "Weekly Ops Sheet, C7 PODS",
-    "url": "https://docs.google.com/spreadsheets/d/1jlWSvSU1iOW16OuEKd9DVUUp41x6RG3ewSt9Jw6G5g4"
+    "label": "Brian: running at .8X ROAS since the switch (12/14 19:41 MST)",
+    "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1797302511675249"
+   },
+   {
+    "label": "Brian DM, 'aren't we getting killed on x?'",
+    "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1797302378340019"
    }
   ],
   "evidence": [
-   "Drive metadata: Growth Priorities doc modifiedTime 2026-11-25T21:37Z; newest section 11/23-11/29 with 'KPI's ... ...?'",
-   "C7 PODS: Trial Growth - OJ, lead Brian S, KPI 'Trials (2100/wk)'",
-   "Randall 12/1: BF-week trials look about half of 2025's, if the trial definitions match",
-   "SendBlue bot 12/3 14:00: Needs attention (86), No owner yet (40), Tyler (27), Clark (15), Brian (3)",
-   "OJ bot 12/3: paying customers 4,313 (-15)",
-   "Update 12/8: Growth Priorities doc still last modified 2026-11-25, no week of 11/30 or 12/7 entry. Due 12/8.",
-   "Update 12/8: Trials still has no weekly count against the 2,100 target. Jeremy's dashboard gives desktop web trials of 653 last week (-11% w/w) and converted trials of 201, which are different measures. https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1796698695187939",
-   "Update 12/13: Growth Priorities doc still ends at the 11/23-11/29 section with a blank KPI line; no 11/30 or 12/7 section (read Sun 12/13).",
-   "Update 12/13: no new messages in Brian's DM; Brian out Fri 12/11 and Sat 12/12, hold ended Mon 12/14."
+   "K.J. 12/14 19:57 MST: 'Want to do tomorrow at 11 or 12 eastern? Basically the goal is to lock in the structure of what we want to track, set the 2027 target and then start updating weekly with progress'",
+   "Matt 12/14 19:55 MST to Brian: 'i put kj up to this'",
+   "Brian 12/14 19:41 MST: 'atm we're running at a .8X ROAS since the switch'",
+   "No later message in C0CQX3JEBDZ through 12/15 03:30 MST",
+   "Brian DM 12/14 7:41 PM: 'atm we're running at a .8X ROAS since the switch which is ultimately still profitable, just looks scarier due to it essentially halving since increasing'.",
+   "Brian DM 12/14 7:39 PM: 'if I had to only pick 3 it's for sure X, paid ads, send blue'; Matt 7:39 PM: 'x kinda paid no? also aren't we getting killed on x?'. No direct answer on X.",
+   "Prior ledger (12/10 New Growth Meeting): X ads $1,250/day, 1.7 ROAS month 1."
   ],
   "alternatives": [
-   "Raise it in the next SDS leads meeting instead of a DM",
-   "Ask Randall for the trials number since he already pulled BF data"
+   "Let Brian pick the time with K.J. and join if you can",
+   "Push to Wed and keep today's midday chat with Brian separate",
+   "Ask Nigel for the daily paid-media report (first-month cash and ROAS) directly."
   ],
   "risk": "low",
   "reversible": true,
-  "authorizes": "Nothing is sent for you. A draft DM to Brian is prepared.",
-  "owner": "Brian Stephens",
-  "due": "2026-12-14",
-  "firstSeen": "2026-12-04",
+  "authorizes": "Nothing is sent for you. The draft is for you to send.",
+  "owner": "Matt Restivo",
+  "due": "2026-12-15",
+  "firstSeen": "2026-12-15",
   "draft": {
-   "channel": "DM to Brian Stephens",
-   "text": "brian, growth priorities doc still ends at 11/29. when you can, need 11/30 and 12/7 up with the real trials number vs the 2100 target. no rush on the sendblue owners"
+   "channel": "Group DM: K.J., Brian, Matt",
+   "text": "12et works. brian lets fold our midday chat into this one. bring paid by channel too, want to understand the 0.8x"
   }
  },
  {
-  "id": "rw-optic-conversions-followup",
+  "id": "rw-theo-draftkings-early-bestball-ask",
   "lead": "rotowire",
   "loop": "reply",
-  "priority": 3,
-  "title": "Your promise to follow up with Tim/Theo on the ~6,000 July RotoWire conversions still has no visible follow-up (12 days)",
-  "problem": "On the 12/1 call with Shayne from Polymarket you noted OddsJam drove about 6,000 conversions in July via RotoWire and that you needed to follow up with that team to maximize it. Still no message from you to Tim, Theo or Nick on it through 12/13 03:30 MT. The group is very active on DFS pricing, Derek and packaging, and RW paid subs are still slipping (48,190, 7-day -224), so it could ride on the Wednesday 12/16 team intro or the pricing brainstorm. Low urgency, but it is your own commitment and it is aging.",
-  "recommendation": "Send the short note below to the Tim/Nick/Theo group (or just Theo), or add it to the pricing brainstorm agenda so someone owns pulling what is live and what could be re-run before football ends.",
+  "priority": 2,
+  "title": "Theo asked you for an early DraftKings best ball deal and help locking FFPC; still no reply",
+  "problem": "Sunday night 12/13 at 8:03pm Theo DM'd you a status: he hopes RW YouTube hits 46K subs, is linking up with the baseball hire Monday or Tuesday, needs to lock down FFPC (he will reach out), and asked 'can we get an early DraftKings deal? We can do early best ball for them hard on multiple channels and on the website.' You told him 12/13 you would talk 'tomorrow about derek + in general.' The Theo DM shows nothing from you since (checked through 03:15 MT Tue 12/15). The DraftKings relationship sits with you, so the DK ask is the one item in the thread that waits on you. Nick is prototyping an internal best ball sidekick for the playoffs, so there is something real to pitch around.",
+  "recommendation": "Reply to Theo Tuesday 12/15: yes or no on pitching DK for an early best ball placement, and who makes the intro. Pair it with the Derek and general catch-up. Derek's team intro is Wed 12/16, so Theo has a natural reason to talk this week.",
   "where": [
    {
-    "label": "Granola note, 12/2 Shayne call (next steps)",
-    "url": "file:///Users/Matt/Documents/Obsidian%20Vault/gamb/meeting-notes/2026-12-02_shayne.md"
+    "label": "Theo DM 12/13 8:03pm: FFPC, baseball hire, early DraftKings deal",
+    "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797220980136239"
    },
    {
-    "label": "RW subscriber tracker 12/12 post (paid subs still falling)",
-    "url": "https://gdcgroup.slack.com/archives/C0B0WB2ACNS/p1797084008833439"
+    "label": "You in Theo DM 12/13 5:59pm: tomorrow about derek + in general",
+    "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797213590408929"
    },
    {
-    "label": "Tim/Nick/Theo/K.J. group DM",
-    "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1797107211400289"
+    "label": "Nick DM 12/14 8:33am: internal best ball prototype plan",
+    "url": "https://gdcgroup.slack.com/archives/D0AJFU4DAJ0/p1797266030375329"
    }
   ],
   "evidence": [
-   "Granola 12/2: 'Drove ~6,000 conversions in July via Rotowire; Matt noted need to follow up with that team to maximize'",
-   "Granola 12/2 next steps: 'Follow up with Rotowire team on Optic Odds conversions (Matt)'",
-   "Slack read of Tim, Nick, Theo DMs and the group DMs 12/12 03:30 to 12/13 03:30 MT: no mention of the conversions follow-up; search for 'conversions' returns only bot posts",
-   "Tracker 12/12: paid subs 48,190, 7-day -224 (-0.5%); MRR $491K, 7-day -1.0%"
+   "Theo 12/13 8:03pm: 'need to lock down ffpc (I'll reach out) and can we get an early DraftKings deal ? We can do early best ball for them hard on multiple channels and on the website'",
+   "Matt 12/13 5:59pm to Theo: 'tomorrow about derek+in general'; Theo: 'Sure'",
+   "Theo DM read 03:15 MT 12/15: the only message after 12/13 5:59pm is Theo's 8:03pm one; no Matt reply",
+   "Nick 12/14 8:33am: 'my plan is to have internal only prototype to use for playoffs ... could prob just release my vibe coded sidekick v1.00 then build up for full bestball season w devs'"
   ],
   "alternatives": [
-   "Defer to the next Matt/Nick/Theo/Tim biweekly and add it to the agenda",
-   "Drop it if the July volume was a one-off promo that is no longer repeatable"
+   "Ask Theo to write a one-paragraph pitch (placement, dates, what RW offers DK) first, then decide whether to open it with DK",
+   "Hold until Tim, Nick and K.J. deliver the pricing and packaging plan Friday 12/18 so the pitch matches the new plans"
   ],
   "risk": "low",
   "reversible": true,
   "authorizes": "Nothing is sent for you. Agents only keep the draft ready.",
   "owner": "Matt Restivo",
-  "due": "2026-12-14",
-  "firstSeen": "2026-12-03",
+  "due": "2026-12-15",
+  "firstSeen": "2026-12-14",
   "draft": {
-   "channel": "Group DM: Tim, Nick, Theo (or Theo DM D0BDQHUJQ0J)",
-   "text": "quick one. shayne from poly said we drove about 6k conversions in july through rotowire. can someone pull what's still live there and what it'd take to run it again while football is still on? want to make sure we're getting everything out of it"
+   "channel": "Theo DM (D0BDQHUJQ0J)",
+   "text": "on dk: [yes lets pitch them / hold for now]. send me a quick paragraph on what we'd offer (placement, dates, channels) and i'll [reach out / loop in X]. ffpc yes lock it down. lets talk derek + this today"
+  }
+ },
+ {
+  "id": "sds-adria-az-license-signature",
+  "lead": "sds",
+  "loop": "unblock",
+  "priority": 2,
+  "title": "Adria Hutchison still needs your wet signature on page 2 of the Arizona business license renewal for OddsJam",
+  "problem": "Mon 12/14 16:24 MST Adria Hutchison DM'd you a form and asked you to manually sign page 2 and return it. She says she only has limited access for OJ and this gives full access with Arizona. Still no reply from you as of 12/15 03:30 MST. Only you can sign it.",
+  "recommendation": "Sign page 2 of Adria's attachment and send it back to her by Wed 12/16.",
+  "where": [
+   {
+    "label": "Adria DM: please manually sign page 2 (12/14 16:24 MST)",
+    "url": "https://gdcgroup.slack.com/archives/D08P4KVAZUY/p1797290682299929"
+   }
+  ],
+  "evidence": [
+   "Adria 12/14 16:24 MST: 'please manually sign page 2 of the attached and return. somehow I have limited access for oj but this will allow full access with az'",
+   "No reply from Matt in the Adria DM through 12/15 03:30 MST"
+  ],
+  "alternatives": [
+   "Ask Adria whether someone else at Grandstand can sign for OJ"
+  ],
+  "risk": "low",
+  "reversible": true,
+  "authorizes": "Nothing is sent for you.",
+  "owner": "Matt Restivo",
+  "due": "2026-12-16",
+  "firstSeen": "2026-12-14"
+ },
+ {
+  "id": "oj-trial-growth-weekly-stale",
+  "lead": "oddsjam",
+  "loop": "approve",
+  "priority": 3,
+  "title": "Brian's Growth Priorities doc still stops at 11/23, no trials number against 2,100/wk",
+  "problem": "Re-read Tue 12/15: the doc still ends at the 11/23-11/29 section with a blank KPI line ('...?'). There is no 11/30, 12/7 or 12/14 week and no trials number against the 2,100/wk pod KPI. Brian is back and active and talks to you midday today, so the nudge can ride the same chat as the ROAS table. The 2027 deck is not a substitute for the weekly, which is how the growth pod is run.",
+  "recommendation": "Raise it in the midday chat with Brian (or send the short nudge below). Ask for 11/30, 12/7 and 12/14 plus a trials number, and fold the trials figure into the ROAS table.",
+  "where": [
+   {
+    "label": "Growth Priorities doc (ends 11/23-11/29)",
+    "url": "https://docs.google.com/document/d/1P1wYHPpdoNunfdUU3vUuw8-6-oXPlYjGIhuTim31oAk/edit?tab=t.0"
+   },
+   {
+    "label": "Brian DM, mid day chat set",
+    "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1797301751258799"
+   },
+   {
+    "label": "Weekly Ops Sheet C7 PODS (Trial Growth KPI 2,100/wk)",
+    "url": "https://docs.google.com/spreadsheets/d/1jlWSvSU1iOW16OuEKd9DVUUp41x6RG3ewSt9Jw6G5g4"
+   }
+  ],
+  "evidence": [
+   "Growth Priorities doc read 12/15 03:30 MT: last section '11/23-11/29', KPI line '...?'; no later week.",
+   "Matt 12/14 7:29 PM: 'lets chat tomorrow around mid day'; Brian: 'sounds good that works'.",
+   "C7 PODS Trial Growth - OJ KPI: 'Trials (2100/wk)'; no weekly trials figure found in anything read."
+  ],
+  "alternatives": [
+   "Skip the DM and fold it into the midday chat.",
+   "Wait until the 2027 plan lands."
+  ],
+  "risk": "low",
+  "reversible": true,
+  "authorizes": "Nothing is sent for you.",
+  "owner": "Matt Restivo",
+  "due": "2026-12-15",
+  "firstSeen": "2026-12-04",
+  "draft": {
+   "channel": "Brian Stephens DM (D08G6FT5MC2)",
+   "text": "brian, growth priorities doc still ends at 11/23. when you get a sec, need 11/30, 12/7 and 12/14 up with a trials number vs the 2100/wk. can talk thru it at mid day"
   }
  }
 ];
@@ -1929,9 +2002,9 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-    "updatedAt": "2026-12-14T19:40:00-07:00",
+    "updatedAt": "2026-12-15T05:40:00-07:00",
     "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
-    "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro, so watch for the switch to actuals. finance-mbr produced no kpis this run and no lead files exist for 12/14, so tiles carry from the OddsJam lead (12/12 bot reading), the RotoWire lead (12/11 tracker reading) and the Optic lead (Shay's 12/9 GTM update), then the prior page. The Finance lead has no MBR tile values because the Nov close is still unconfirmed. ChartMogul is not used for any tile: the connector reads the GDC Group account (about $490.6K MRR on 12/12), which tracks RotoWire, not OddsJam or SDS totals."
+    "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro, so watch for the switch to actuals. finance-mbr produced no kpis this run, so tiles carry from the OddsJam lead (12/14 bot reading), the RotoWire lead (12/13 tracker reading) and the Optic lead (Shay's 12/9 GTM update), then the prior page. The Finance lead has no MBR tile values because the Nov close is still unconfirmed. ChartMogul is not used for any tile: the connector reads the GDC Group account (about $489K MRR), not the OddsJam or RotoWire books."
 };const SDS_KPIS = [
  {
   "group": "SDS",
@@ -1977,10 +2050,10 @@ const SDS_KPIS_META = {
  {
   "group": "OddsJam",
   "label": "B2C MRR",
-  "value": "$1,019,879",
-  "meta": "+$282 (+0.03%) d/d, first uptick after three straight daily declines. Bot basis, static FX, no discounts. The ChartMogul connector points at one account at a time (K.J. 12/11), so ChartMogul readings are not comparable.",
-  "asOf": "2026-12-12",
-  "source": "#oj-b2c OJ Notifications bot 12/12 (oddsjam and finance leads 12/13 proposals)",
+  "value": "$1,017,930",
+  "meta": "-$4,856 (-0.47%) d/d; 12/13 was $1,022,786. Paying customers 4,143 (-22), total customers 4,554. Bot basis, static FX, no discounts. The ChartMogul connector points at one account at a time (K.J. 12/11), so ChartMogul readings are not comparable.",
+  "asOf": "2026-12-14",
+  "source": "#oj-b2c OJ Notifications bot 12/14 (oddsjam and finance leads 12/15 proposals)",
   "status": "live"
  },
  {
@@ -2004,19 +2077,19 @@ const SDS_KPIS_META = {
  {
   "group": "RotoWire",
   "label": "Paid Subs",
-  "value": "48,190",
-  "meta": "DoD -16 (-0.03%), 7-day -224 (-0.5%), YoY +2,202 (+4.8%).",
-  "asOf": "2026-12-11",
-  "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 12/12 post (rotowire lead 12/13 proposal)",
+  "value": "48,137",
+  "meta": "Latest weekly post (12/7 to 12/13): 7-day -155 (-0.3%), YoY +4.8%. Down 54 straight days.",
+  "asOf": "2026-12-13",
+  "source": "RotoWire Subscriber Tracker bot via rotowire lead 12/15 proposal",
   "status": "live"
  },
  {
   "group": "RotoWire",
   "label": "MRR",
-  "value": "$491K",
-  "meta": "DoD -$393 (-0.08%), 7-day -$4,962 (-1.0%), YoY +$333 (+0.1%). YoY gain keeps shrinking (+$1,500 on 12/10, +$2,743 before that).",
-  "asOf": "2026-12-11",
-  "source": "#sds-subscription-performance RotoWire Subscriber Tracker bot, 12/12 post (rotowire lead 12/13 proposal)",
+  "value": "$490K",
+  "meta": "7-day -$4,155 (-0.8%), YoY +$139 (+0.03%). Revenue per sub is falling while subs are up YoY.",
+  "asOf": "2026-12-13",
+  "source": "RotoWire Subscriber Tracker bot via rotowire and finance leads 12/15 proposals",
   "status": "live"
  },
  {
