@@ -3648,3 +3648,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-13T12:33:20Z (new), scored Sat 12/12: 31 pts, 1 of 13 on target (Jim Coventry 12), 5 at zero posts (OddsJam, Jeff Erickson, James Anderson, Erik Halterman, Nick Whalen). Raw JSON read in Chrome (web fetch returned a stale cached copy).
 - Validation ok. Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Derek, Coventry, FanDuel, Tuck, MRR figure). Auto-push: add225c..9bb003f pushed after the write (index.html), 6139354 followed.
 - Note: queue-state.json not written (EDEADLK history); wrote queue-state.2026-12-13.json. state/pods.json not re-merged.
+
+## 2026-12-14
+- Decisions merged: 7 found new in Chrome localStorage (44 total, latest Mon 12/14 02:26Z, source chrome): kalshi done, fanduel redirect, tuck evidence, bet365 evidence, derek done, sponsorship approve, switcher done (older). All were already present in decisions.json when I merged (an earlier process had written them), so 0 appended by this run. Google Form not set up.
+- Queue: 2 open / 1 added back (oj-trial-growth-weekly-stale, hold ended 12/14) / 5 dropped (kalshi, derek, sponsorship, fanduel, tuck) / 1 held for evidence (bet365, Matt asked Ryan to push) / 1 overflow (oj-free-app-scope-question). Carried: rw-optic-conversions-followup. Held to Wed 12/16: Underdog Q1, PX/CFTC letter, Nov Optic P&L lock.
+- FLAG: lead agents did not run 12/14. agents/proposals/2026-12-14/ was empty (created 02:38Z 12/15), so I used the 12/13 proposals. Finance-mbr not produced either. Cards for Monday's news (e.g. Kalshi call outcome, Tuesday dues) are not on the page.
+- Note: this run fired at 02:37Z 12/15 (7:37 PM MT Mon 12/14), not 5:30 AM.
+- KPI tiles: 5 live / 3 stale / 6 pending, unchanged (no new lead kpis). Mission Control still illustrative.
+- Forecast scan: newest file still (35), mtime 12/1 23:03 UTC; nothing newer. Revenue Pulse untouched.
+- Creators: refreshed, generated_at 2026-12-15T02:39:06Z (new), scored Mon 12/14: 66 pts, 3 of 13 on target (Clark Gary 13, Dustin 13, +EV Bettors 11), 2 at zero (OddsJam, James Anderson). Raw JSON read in Chrome (WebFetch gives summary only).
+- Validation ok. Encryption OK (Encrypted). Leak probe on index.html: see below.
