@@ -3658,3 +3658,4 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest file still (35), mtime 12/1 23:03 UTC; nothing newer. Revenue Pulse untouched.
 - Creators: refreshed, generated_at 2026-12-15T02:39:06Z (new), scored Mon 12/14: 66 pts, 3 of 13 on target (Clark Gary 13, Dustin 13, +EV Bettors 11), 2 at zero (OddsJam, James Anderson). Raw JSON read in Chrome (WebFetch gives summary only).
 - Validation ok. Encryption OK (Encrypted). Leak probe on index.html: see below.
+- Encryption + leak probe clean (0 hits); auto-push: see auto-push.log tail (push c4a9a73 observed 02:41Z, check below).
