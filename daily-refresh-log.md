@@ -3659,3 +3659,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed, generated_at 2026-12-15T02:39:06Z (new), scored Mon 12/14: 66 pts, 3 of 13 on target (Clark Gary 13, Dustin 13, +EV Bettors 11), 2 at zero (OddsJam, James Anderson). Raw JSON read in Chrome (WebFetch gives summary only).
 - Validation ok. Encryption OK (Encrypted). Leak probe on index.html: see below.
 - Encryption + leak probe clean (0 hits); auto-push: see auto-push.log tail (push c4a9a73 observed 02:41Z, check below).
+
+## 2026-12-15
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z, source chrome). Google Form not set up (QUEUE_SINK.formAction empty).
+- Queue: 4 open, 1 added (merged K.J. reply and OddsJam paid ROAS cards into one P1 call card), 2 dropped (optic-marketing-sponsorship-owner: approved 12/14, draft still unsent, Sam silent; rw-optic-conversions-followup: lead resolved), 0 overflow. Open: sds-kj-brian-2027-oj-plan-time P1, rw-theo-draftkings-early-bestball-ask P2, sds-adria-az-license-signature P2, oj-trial-growth-weekly-stale P3.
+- Lead proposals present for 12/15: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent).
+- KPI tiles: 5 live, 3 stale, 6 pending. Updated OJ MRR ($1,017,930, 12/14), RW subs 48,137 and MRR $490K (12/13).
+- Forecast scan: no newer file than (35) in gamb/finance (mtime 2026-12-01), forecast unchanged at v35. md5 compare hit EDEADLK on the vault mount, skipped.
+- Creators: new generated_at 2026-12-15T12:33:33Z (fetched via Chrome; WebFetch returned a stale cached copy), data day Mon 12/14, 3 of 13 on target, refreshed.
+- Encryption: ✓ Encrypted. Leak probe clean (no const DATA, const QUEUE, names or figures in index.html). Auto-push: pushed 1e9e80f at 05:35 MT.
