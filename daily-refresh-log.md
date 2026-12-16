@@ -3668,3 +3668,14 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: no newer file than (35) in gamb/finance (mtime 2026-12-01), forecast unchanged at v35. md5 compare hit EDEADLK on the vault mount, skipped.
 - Creators: new generated_at 2026-12-15T12:33:33Z (fetched via Chrome; WebFetch returned a stale cached copy), data day Mon 12/14, 3 of 13 on target, refreshed.
 - Encryption: ✓ Encrypted. Leak probe clean (no const DATA, const QUEUE, names or figures in index.html). Auto-push: pushed 1e9e80f at 05:35 MT.
+
+## 2026-12-16
+- Run fired 18:16 UTC (11:16 AM MT), not 5:30 AM; scheduled 12:32 UTC.
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z, source chrome). Google Form not set up (QUEUE_SINK.formAction empty).
+- Queue: 7 open / 3 added back (underdog-q1, nov-optic-pnl-lock, px-cftc-letter; defers ended 12/16) / 0 dropped / 0 overflow. FLAG: lead agents did not run 12/16 (proposals/2026-12-16 empty), so 12/15 proposals reused. Tue 12/15 and Wed 12/16 news is not on the page; the K.J./Brian call and Theo cards carry 12/15 wording. The three returning cards were rebuilt from the 12/15 lead notes, not a fresh lead pass.
+- Lead proposal files present for 12/16: none. 12/15 files used: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent).
+- KPI tiles: 5 live / 3 stale / 6 pending, unchanged (no new lead kpis). Mission Control still illustrative.
+- Forecast scan: newest still (35), mtime 12/1 23:03 UTC, size 293564; nothing newer under gamb. Revenue Pulse untouched.
+- Creators: new generated_at 2026-12-16T18:16:49Z (fetched in Chrome). days=1 window holds 12/15 and a partial 12/16, so I used the per-day history for Tue 12/15: 75 pts, 4 of 13 on target (Clark Gary 12, Dustin 11, +EV Bettors 11, Jim Coventry 10), 2 at zero (OddsJam, James Anderson). Tweet, reply and like counts are window totals and include a few early 12/16 posts. Billy C (9 pts, off target) is shown in mid tier.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, MRR figure).
+- queue-state.json not written (EDEADLK); wrote queue-state.2026-12-16.json. state/pods.json not re-merged.
