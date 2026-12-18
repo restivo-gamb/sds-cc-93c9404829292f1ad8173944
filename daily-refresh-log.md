@@ -3690,3 +3690,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: generated_at 2026-12-17T18:11:06Z (fetched in Chrome). days=1 window holds Wed 12/16 and an empty 12/17, so used 12/16: 82 pts, 4 of 13 on target (Clark Gary 13, Dustin 13, +EV Bettors 13, Jim Coventry 10), 3 at zero (OddsJam, James Anderson, Erik Halterman).
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, Fornek, MRR figure). auto-push.log shows commit 5971238 pushed to main.
 - queue-state.json not written (EDEADLK avoided); wrote queue-state.2026-12-17.json. state/pods.json not re-merged.
+
+## 2026-12-17 (manual, ~01:15Z 12/18 — v36 forecast on Matt's direct upload)
+
+- **Forecast v36 ingested.** Matt attached `2026 SDS Revenue & Forecasting (18).xlsx`. "(18)" is a download suffix. md5 `8e73f160…` (294,436 B); docProps modified 2026-12-18T00:57:28Z. Filed as `gamb/finance/2026 SDS Revenue & Forecasting (36).xlsx`.
+- **October and November are now ACTUALS** across RotoWire, OddsJam and OpticOdds (OJ/OO also restated September and small earlier months). Only December remains a forecast.
+- **−$752,544 (−1.10%) → $67,494,712.67.** −$874,634 / −1.28% vs target (🟡); +$744,991 / +1.12% vs budget. Q4 −$1,662,158 vs budget.
+- Movers: OpticOdds −$410,091 (Fixed −$441,269: Nov actual $1,878,709 vs $2.18M, Oct $1,937,530 vs $2.10M; Rev Share +$31,178). OddsJam −$207,567 (Mktg Fixed Fee −$296,779: Sep $76,211 vs $235K, Oct $51,990 vs $190K; B2C Subs −$77,953; Affiliate +$167,165). Affiliate −$75,000 (GAN Dec −$50K, Bookies UK Dec −$25K). RotoWire −$59,886 (Ads −$80,253, B2C Subs −$23,471, B2B Content +$43,838).
+- Status flip: RotoWire vs budget 🟡 → 🔴 (−10.3%). RW changes noted in workbook; OO/OJ changes not.
+- Updated: `data/forecast.json` (versions.v36, latest, _meta), `DATA.forecast/yoyGrowth/forecastMeta/rw`, `#snap-wowForecast`, total card, all four vertical cards, footnote, `.rw-floor`.
+- Validation: JS parses, `<div>` 221/221, 1 `<script>`.
