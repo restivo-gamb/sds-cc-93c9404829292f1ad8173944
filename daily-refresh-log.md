@@ -3700,3 +3700,14 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Status flip: RotoWire vs budget 🟡 → 🔴 (−10.3%). RW changes noted in workbook; OO/OJ changes not.
 - Updated: `data/forecast.json` (versions.v36, latest, _meta), `DATA.forecast/yoyGrowth/forecastMeta/rw`, `#snap-wowForecast`, total card, all four vertical cards, footnote, `.rw-floor`.
 - Validation: JS parses, `<div>` 221/221, 1 `<script>`.
+
+## 2026-12-18
+- Run fired 12:32 UTC (5:32 AM MT), on time.
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z, source chrome). Google Form not set up (QUEUE_SINK.formAction empty).
+- Queue: 7 open / 3 added (optic-grading-job-failing-no-owner, rw-derek-announce-monday-leads, oj-xmas-free-access-owner) / 2 dropped (partnerships-kalshi-tsv-agreement-dec, rw-theo-dan-fornek-ol-deal, both resolved) / 1 overflow (oj-trial-growth-weekly-stale, P3). Re-surfaced optic-marketing-sponsorship-owner: Matt approved 12/14, the lead says the draft is still unsent and its "by fri" is today, so the card shows the draft for him to send himself.
+- Lead proposal files present for 12/18: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent). All marked partial coverage.
+- KPI tiles: 6 live / 2 stale / 6 pending. Updated OJ MRR ($1,005,509, 12/17), OJ Trial to Paid (12% vs 19% year view, spoken figures), RW subs 48,048 and MRR $488K (12/16). RW Retention left pending (the 94.7% is the GDC Group ChartMogul account). Mission Control still illustrative.
+- Forecast scan: newest is still (36), md5 8e73f160, ingested 12/17. Nothing newer under gamb. Revenue Pulse untouched. The finance lead's "v36 not parsed" is out of date.
+- Creators: generated_at 2026-12-18T12:33:38Z (Chrome fetch; WebFetch returned a stale cached copy). Window holds Thu 12/17: 79 pts, 3 of 13 on target (Dustin 13, +EV Bettors 11, Jim Coventry 10). Clark Gary scored 11 but was off target (no product push). 2 at zero (OddsJam, Nick Whalen).
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, Fornek, DraftKings, Theo, MRR figure). auto-push.log shows b610a6a pushed to main.
+- queue-state.json not written (EDEADLK); wrote queue-state.2026-12-18.json. state/pods.json not re-merged.
