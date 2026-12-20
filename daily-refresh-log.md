@@ -3720,3 +3720,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest is still (36), mtime 12/17 17:58 MST, ingested 12/17. Nothing newer under gamb. Revenue Pulse untouched. md5 not re-run (vault mount returned EDEADLK on md5sum; size and mtime match).
 - Creators: generated_at 2026-12-19T12:33:40Z (Chrome fetch; WebFetch gave only a summary). Window Fri 12/18: 49 pts, 2 of 13 on target (Clark Gary 13, Jim Coventry 10). 4 at zero (Dustin, OddsJam, Jeff Erickson, James Anderson).
 - Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, Fornek, DraftKings, Theo, RollCard, MRR figure, Sam Hill). auto-push.log shows 849098f pushed to main.
+
+## 2026-12-20
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 found, latest still Mon 12/14 02:26Z). Google Form not set up (QUEUE_SINK.formAction empty).
+- Queue: 7 open, 1 added (oj-retention-cancel-strategy, P1), 0 dropped, 2 overflow. partnerships-px-cftc-joint-letter-dec moved to overflow by judgment (now fyi, no ask of Matt, the Monday ProphetX call was cancelled 12/19); oj-trial-growth-weekly-stale (P3) still held. Carried with new detail: rw-theo-draftkings-early-bestball-ask, rw-derek-announce-monday-leads, oj-xmas-free-access-owner. Refreshed from the leads: optic-marketing-sponsorship-owner, sds-theo-probation-timing-reply, sds-jamie-rollcard-margins-monday.
+- Lead proposal files present for 12/20: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent). All partial coverage.
+- KPI tiles: 5 live, 2 stale, 7 pending (14 tiles). Updated OJ B2C Subs (6,336) and MRR ($992,343, third straight down day), RW Paid Subs (48,031) and MRR ($488K). Optic Pipeline (asOf 12/9) goes stale after 12/23. Mission Control still illustrative.
+- Forecast scan: newest is still (36), mtime 12/17 17:58 MST, already ingested. Nothing newer under gamb. Revenue Pulse untouched.
+- Creators: generated_at 2026-12-20T12:33:27Z (Chrome fetch). Window Sat 12/19: 40 pts, 1 of 13 on target (Clark Gary 13). 6 at zero (OddsJam, Jagger May, James Anderson, Erik Halterman, John McKechnie, Nick Whalen).
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, MRR figure, Sam Hill, Jeremy). auto-push.log shows be99435 pushed to main.
