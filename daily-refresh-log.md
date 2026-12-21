@@ -3729,3 +3729,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest is still (36), mtime 12/17 17:58 MST, already ingested. Nothing newer under gamb. Revenue Pulse untouched.
 - Creators: generated_at 2026-12-20T12:33:27Z (Chrome fetch). Window Sat 12/19: 40 pts, 1 of 13 on target (Clark Gary 13). 6 at zero (OddsJam, Jagger May, James Anderson, Erik Halterman, John McKechnie, Nick Whalen).
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, MRR figure, Sam Hill, Jeremy). auto-push.log shows be99435 pushed to main.
+
+## 2026-12-21
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 found, latest still Mon 12/14 02:26Z). Google Form not set up (QUEUE_SINK.formAction empty).
+- Queue: 7 open, 0 added, 1 dropped from the page (optic-grading-job-failing-no-owner moved to overflow: P2 due Tue 12/22, ranked 8th under the 7-card cap), 3 overflow (that one, oj-trial-growth-weekly-stale P3, partnerships-px-cftc-joint-letter-dec fyi). Refreshed from leads: oj-retention-cancel-strategy (MRR down four days), optic-marketing-sponsorship-owner, sds-theo-probation-timing-reply, sds-jamie-rollcard-margins-monday. New detail added to rw-theo-draftkings-early-bestball-ask, rw-derek-announce-monday-leads, oj-xmas-free-access-owner.
+- Lead proposal files present for 12/21: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent). All partial coverage.
+- KPI tiles: 5 live, 2 stale, 7 pending (14 tiles). Updated OJ B2C Subs (6,311) and MRR ($982,373), RW Paid Subs (48,007) and MRR ($488K). Optic Pipeline (asOf 12/9) goes stale after 12/23. Mission Control still illustrative.
+- Forecast scan: newest is still (36), mtime 12/17 17:58 MST, already ingested. Nothing newer under gamb. Revenue Pulse untouched.
+- Creators: generated_at 2026-12-21T12:32:52Z (Chrome fetch). Window Sun 12/20: 38 pts, 1 of 13 on target (Jim Coventry 10). 4 at zero (OddsJam, James Anderson, Erik Halterman, John McKechnie).
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, MRR figure, Sam Hill). auto-push.log shows 1fee26e pushed to main.
