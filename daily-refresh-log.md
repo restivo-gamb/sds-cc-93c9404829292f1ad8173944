@@ -3747,3 +3747,4 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest is still (36), md5 8e73f160... matches the ingested file, mtime 12/17 17:58 MST. Nothing newer under gamb. Revenue Pulse untouched.
 - Creators: generated_at 2026-12-22T12:33:36Z (Chrome fetch; WebFetch gave a summary only). Window Mon 12/21: 44 pts, 1 of 13 on target (Jim Coventry 12). 5 at zero (Dustin, OddsJam, Jeff Erickson, James Anderson, Erik Halterman). EVBettors (9 pts) is shown in midTier.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, Sam Hill, Jeremy). Auto-push: see next line.
+- Auto-push: a16564e (dashboard files) and 8f3fe65 (log) pushed to main, confirmed in auto-push.log.
