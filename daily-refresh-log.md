@@ -3738,3 +3738,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest is still (36), mtime 12/17 17:58 MST, already ingested. Nothing newer under gamb. Revenue Pulse untouched.
 - Creators: generated_at 2026-12-21T12:32:52Z (Chrome fetch). Window Sun 12/20: 38 pts, 1 of 13 on target (Jim Coventry 10). 4 at zero (OddsJam, James Anderson, Erik Halterman, John McKechnie).
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, MRR figure, Sam Hill). auto-push.log shows 1fee26e pushed to main.
+
+## 2026-12-22
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 found, latest still Mon 12/14 02:26Z; by source: 0 form, 0 chrome). Google Form not set up (QUEUE_SINK.formAction empty).
+- Queue: 7 open, 2 added (partnerships-kalshi-tsv-agreement-dec reopened by the partnerships lead; sds-kevin-sync-tuesday new), 0 dropped, 6 overflow (sds-theo-probation-timing-reply, optic-dk-sgp-dead-no-eta NEW, optic-grading-job-failing-no-owner, partnerships-px-cftc-joint-letter-dec fyi, sds-jamie-rollcard-margins-monday P3, oj-trial-growth-weekly-stale P3). Ranked by priority, due date, nights shown. Six P1 cards plus rw-theo-draftkings-early-bestball-ask fill the cap. optic-grading and the new DK SGP card (both due Wed 12/23) are the ones to watch if the cap is lifted.
+- Lead proposal files present for 12/22: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent). All partial coverage.
+- KPI tiles: 6 live, 2 stale, 6 pending (14 tiles). Updated OJ B2C Subs (6,285) and MRR ($976,640, fifth straight down day), RW Paid Subs (47,982) and MRR ($487K). Optic Pipeline (asOf 12/9) goes stale after 12/23. Mission Control still illustrative.
+- Forecast scan: newest is still (36), md5 8e73f160... matches the ingested file, mtime 12/17 17:58 MST. Nothing newer under gamb. Revenue Pulse untouched.
+- Creators: generated_at 2026-12-22T12:33:36Z (Chrome fetch; WebFetch gave a summary only). Window Mon 12/21: 44 pts, 1 of 13 on target (Jim Coventry 12). 5 at zero (Dustin, OddsJam, Jeff Erickson, James Anderson, Erik Halterman). EVBettors (9 pts) is shown in midTier.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, Sam Hill, Jeremy). Auto-push: see next line.
