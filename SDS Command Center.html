@@ -1028,7 +1028,7 @@
             <span>|</span>
             <span>17 pods &middot; 113 people</span>
             <span>|</span>
-            <span id="lastUpdated">Updated: Dec 22, 2026</span>
+            <span id="lastUpdated">Updated: Dec 23, 2026</span>
         </div>
     </div>
 
@@ -1824,66 +1824,19 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-  "writtenAt": "2026-12-22T05:34:00-07:00",
+  "writtenAt": "2026-12-23T05:33:00-07:00",
   "writtenBy": "Chief of staff 5:30 refresh",
-  "sources": "Proposals: 2026-12-22 folder, all seven lead files present (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds; finance-mbr not produced), all partial coverage. Decisions: Chrome localStorage read OK, 44 found, 0 new since the last merge (latest Mon 12/14 02:26Z); Google Form not set up. Added 2 to the page: partnerships-kalshi-tsv-agreement-dec (reopened by the partnerships lead, John O'Shea is out from Wed 12/23) and sds-kevin-sync-tuesday (new). 7 open, 0 dropped for decisions. Refreshed from the leads: oj-retention-cancel-strategy (MRR down a fifth day to $976.6K), oj-xmas-free-access-owner (Aaron owns the build, eligibility still disputed), optic-marketing-sponsorship-owner, rw-derek-announce-monday-leads, rw-theo-draftkings-early-bestball-ask. Moved to overflow (6): sds-theo-probation-timing-reply, optic-dk-sgp-dead-no-eta, optic-grading-job-failing-no-owner, partnerships-px-cftc-joint-letter-dec, sds-jamie-rollcard-margins-monday, oj-trial-growth-weekly-stale. Optic's new DraftKings card (optic-dk-sgp-dead-no-eta, P2, due Wed 12/23) and the grading card wait under the 7-card cap."
+  "sources": "Proposals: 2026-12-23 folder, all seven lead files present (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds; finance-mbr not produced), all partial coverage. Decisions: Chrome localStorage read OK, 44 found, 0 new since the last merge (latest Mon 12/14 02:26Z); Google Form not set up. 7 open, 3 added (partnerships-chainlink-agreement-signoff-dec, rw-tim-b2c-target-16-question, both new), 1 closed with evidence (oj-xmas-free-access-owner: Jeremy set paying or trialing over $49, Dec 23 to Dec 28). Dropped to overflow by the 7-card cap: rw-theo-draftkings-early-bestball-ask. Eight P1 cards were competing for seven slots; optic-grading-job-failing-no-owner (P1, due Wed 12/23, third failed run) lost on nights shown and waits in overflow. Overflow (6): optic-grading-job-failing-no-owner, optic-dk-sgp-dead-no-eta, rw-theo-draftkings-early-bestball-ask, sds-stats-perform-soccer-contingency, sds-theo-probation-timing-reply, oj-trial-growth-weekly-stale."
 };
 const QUEUE = [
-  {
-    "id": "oj-xmas-free-access-owner",
-    "lead": "oddsjam",
-    "loop": "decide",
-    "priority": 1,
-    "title": "Holiday free week goes live Wed 12/23 but Brian and Jeremy disagree on who gets it (all accounts vs paid and trials only)",
-    "problem": "Owner is now named: Jeremy asked Aaron Mon 1:53 PM to build the free week (Dec 23 to Dec 29, every tool, dismissible banner on web and app, ticket ODJ-9938) and Aaron said yes. Eligibility is not settled. Aaron asked if any plans should be excluded; Jeremy said paid plans over $99. Brian replied 'hold' and argued for anyone with an account, paying or not, 'point is to make the site completely free'. Jeremy pushed back at 5:13 PM that free users is 'too obvious of a loophole', they could use it free and still trial after, and there is no payment info on them, so at most trialing or paying users. No resolution is visible and the build must be live Wed. Matt asked on 12/20 whether to give everyone the new products, and Jeremy's 6:21 PM recap now describes it as 'unlocking every tool for a week starting the 23rd, followed by sale'. Brian's 12/21 DM to Matt says 'this free 4 days + sale', a different length than the ticket's seven days.",
-    "recommendation": "Make the call today: paid plus current trialers get the free week (Jeremy's version) so trials are not cannibalized, and the free-account blast waits until the Dec 27 sale has data. Tell both that the ticket dates are Dec 23 to Dec 29 and Aaron builds to that.",
-    "where": [
-      {
-        "label": "Jeremy to Aaron: ODJ-9938 holiday free week thread (#oj-b2c)",
-        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797886418455869"
-      },
-      {
-        "label": "Brian: 'hold', all accounts, 12/21 2:36 PM",
-        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797888988519889?thread_ts=1797886418.455869&cid=C08AJL9V0V7"
-      },
-      {
-        "label": "Jeremy: free users is too obvious of a loophole, 12/21 5:13 PM",
-        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797898409569419?thread_ts=1797886418.455869&cid=C08AJL9V0V7"
-      },
-      {
-        "label": "Brian DM to Matt: free 4 days + sale, 12/21 1:47 PM",
-        "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1797886043246989"
-      }
-    ],
-    "evidence": [
-      "Jeremy 12/21 1:53 PM: 'From Dec 23 through Dec 29, paid users get every tool ... It needs to be live on the 23rd' (Aaron: 'yeah can do')",
-      "Brian 12/21 2:50 PM: 'we should just stick to anyone with an account paying or not'; 2:37 PM: 'point is to make the site completely free'",
-      "Jeremy 12/21 5:13 PM: 'free users is too obvious of a loophole ... at most i would do anyone with a trial or paying as aaron said'",
-      "Brian DM 12/21 1:47 PM lists 'this free 4 days + sale' (ticket says 7 days)"
-    ],
-    "alternatives": [
-      "Brian's version: any account gets it, accepting some trial cannibalization for reach",
-      "Let Jeremy and Brian settle it themselves tonight; risk is Aaron ships the wrong scope Wednesday"
-    ],
-    "risk": "medium",
-    "reversible": true,
-    "authorizes": "Nothing is sent for you.",
-    "owner": "Jeremy Tran (scope), Aaron Ashery (build), Brian Stephens (offer)",
-    "due": "2026-12-22",
-    "firstSeen": "2026-12-20",
-    "draft": {
-      "channel": "#oj-b2c thread on ODJ-9938",
-      "text": "going with letran on this one. paid + anyone on an active trial gets the free week, dec 23 to 29 per the ticket. no free-account blast, we can look at that after the sale numbers. aaron build to that"
-    }
-  },
   {
     "id": "optic-marketing-sponsorship-owner",
     "lead": "optic",
     "loop": "approve",
     "priority": 1,
-    "title": "Sam Hill still has not answered on the sponsorship or 2027 budget; send the DM today, due Wed 12/23",
-    "problem": "Abe flagged a sponsorship offer in #optic-marketing on Tue 12/9 and you said 'we should look at that'. Sam replied Thu 12/11 that he would chase media packs. You approved a nudge on Mon 12/14 (drafting only). The draft has now gone unsent eight nights. In this window (Mon 12/21 03:30 MT to Tue 12/22 03:15 MT) #optic-marketing, #optic-general and your DM with Sam are empty and a search for 'sponsorship' returns nothing. Sam was active Mon 12/21 05:53 MT, but only in #ice-2027 (ICE Barcelona team dinner, meeting requests and calendly routing). I find no sponsorship answer, 2027 marketing budget or 2026 spend recap from Sam anywhere in Slack. You were active in #optic-sales Monday (13:55 and 22:12 MT), so the DM is easy to send. Still open and not moved: the owner and ask are known, only the send is missing. It keeps its slot because the Wed 12/23 date in the draft is tomorrow.",
-    "recommendation": "Send Sam the DM below this morning. Ask for the sponsorship yes or no, the 2027 budget and the 2026 spend recap by Wed 12/23. Sam is deep in ICE logistics, so a direct ask with a date is the way to get it on his list.",
+    "title": "Sam Hill still has not answered on the sponsorship or 2027 budget; send the DM today, Wed 12/23 (due date reached)",
+    "problem": "Abe flagged a sponsorship offer in #optic-marketing on Tue 12/9 and you said 'we should look at that'. Sam replied Thu 12/11 that he would chase media packs. You approved a nudge on Mon 12/14 (drafting only). The draft has now gone unsent nine nights and the Wed 12/23 date in it is today. In this window (Tue 12/22 03:30 MT to Wed 12/23 04:00 MT) there is still no sponsorship answer, 2027 marketing budget or 2026 spend recap from Sam in any channel; the Matt/Sam DM is empty. Sam is active, but on SGP launch chatter in #optic-sales on Tue 12/22 (asked Ahti for a summary of the new SGP features 06:47 MT and whether in-play arrives in the new year 07:44 MT) and he was cc'd on Leo's 12/22 NYCE replacement offer in #optic-marketing, where only Ryan answered ('yes, same price/deal absolutely'). So Sam is reachable and in marketing-adjacent threads, but the owed deliverables are not moving. It is holiday week, so the draft date is moved to Mon 12/28.",
+    "recommendation": "Send Sam the DM below today. One ask with a date: sponsorship cost, audience and yes or no, plus the 2027 budget and 2026 spend recap, by Mon 12/28.",
     "where": [
       {
         "label": "Abe's 12/9 sponsorship post (#optic-marketing)",
@@ -1894,31 +1847,35 @@ const QUEUE = [
         "url": "https://gdcgroup.slack.com/archives/C08FG21GFDW/p1796982842499949"
       },
       {
-        "label": "Sam's latest activity 12/21, ICE dinner and meetings (#ice-2027)",
-        "url": "https://gdcgroup.slack.com/archives/C0C8M7AF22F/p1797857654088029"
+        "label": "Sam's 12/22 SGP features question (#optic-sales)",
+        "url": "https://gdcgroup.slack.com/archives/C08FG1LL28Y/p1797947249665439?thread_ts=1797938563.843969&cid=C08FG1LL28Y"
+      },
+      {
+        "label": "Leo's 12/22 NYCE replacement offer, Ryan reply (#optic-marketing)",
+        "url": "https://gdcgroup.slack.com/archives/C08FG21GFDW/p1797953593319759?thread_ts=1797953337.077349&cid=C08FG21GFDW"
       }
     ],
     "evidence": [
       "Sam, #optic-marketing 12/11: 'Yep I've been in contact with them for media packs, I'll chase them up'",
-      "Channel reads of #optic-marketing, #optic-general and the Matt/Sam DM since 12/21 03:30 MT are empty; search 'sponsorship' after 12/20 returns no Sam or Abe message",
-      "Sam 12/21 05:53 MT, #ice-2027: 'I'll forward any direct responses for meetings to sales email' (ICE work, not marketing budget)",
-      "Matt decision: approve on 2026-12-14 (authorized drafting only); draft at agents/drafts/2026-12-14/optic-marketing-sponsorship-owner.md, unsent. No new Matt decision since.",
-      "Matt posted in #optic-sales 12/21 13:55 and 22:12 MT, so he is reachable"
+      "Channel reads of #optic-general and the Matt/Sam DM since 12/22 03:30 MT are empty; search from Sam after 12/21 returns no results; no sponsorship, budget or recap message found",
+      "Sam, #optic-sales 12/22 06:47 MT: 'do we have a summary of the new sgp features?' and 07:44 MT: 'will in play be arriving in the new year?' (SGP launch work, not budget)",
+      "Leo, #optic-marketing 12/22 08:28 MT: NYCE disbanded, Farzad offers the same agreement via a new project, cc Sam. Ryan 08:33: 'yes, same price/deal absolutley'. Sam no reply seen",
+      "Matt decision: approve on 2026-12-14 (authorized drafting only); draft at agents/drafts/2026-12-14/optic-marketing-sponsorship-owner.md, unsent. No new Matt decision since."
     ],
     "alternatives": [
-      "Send the original thread draft in #optic-marketing with the date changed to Wed 12/23",
-      "Ask Ryan to chase Sam",
-      "Raise it live at the next LEADS instead of messaging"
+      "Send the original thread draft in #optic-marketing with the date changed",
+      "Ask Ryan to chase Sam, since Ryan is already answering marketing threads",
+      "Raise it live at the first LEADS after the holiday instead of messaging"
     ],
     "risk": "low",
     "reversible": true,
     "authorizes": "Nothing is sent for you. Draft ready for you to send.",
     "owner": "Matt Restivo",
-    "due": "2026-12-22",
+    "due": "2026-12-23",
     "firstSeen": "2026-12-10",
     "draft": {
       "channel": "DM to Sam Hill (D08G27A3YG3)",
-      "text": "sam, the sponsorship abe flagged in optic-marketing is yours\n\ncan you send me cost, audience and what we actually get, with a yes or no rec, by wed 12/23\n\nalso need the 2027 marketing budget and the 2026 spend recap. where are those at\n\nlmk"
+      "text": "sam, the sponsorship abe flagged in optic-marketing is yours\n\ncan you send me cost, audience and what we actually get, with a yes or no rec, by mon 12/28\n\nalso need the 2027 marketing budget and the 2026 spend recap. where are those at\n\nlmk"
     }
   },
   {
@@ -1927,31 +1884,27 @@ const QUEUE = [
     "loop": "decide",
     "priority": 1,
     "title": "Say go on announcing Derek Farnsworth as RotoWire DFS lead and on the content-team Zoom (Tim waiting)",
-    "problem": "Derek finished his 2027 DFS slides Sun 12/20 and has been answering doc comments through Mon 12/21. Tim wants a rw-dfs channel and a Zoom between Derek and the content team that works on DFS, but both wait on Matt's go and on Derek being 'official'. The Mon 12/21 LEADS date has passed with no visible announcement and no Matt reply to Tim. Tim's 12/21 priorities row 2 (due Sat 12/26) depends on this. The short holiday week makes each day of delay count.",
-    "recommendation": "Reply to Tim in the plan group with a go (or a date), so Tim can set up rw-dfs and the content-team Zoom this week.",
+    "problem": "Derek is now inside the plan group and his input is in the 2027 deck (Tim 12/22: 'We have all input from Matt, Derek, Tim, Theo'). The Mon 12/21 announcement date passed and still no announcement or Matt reply to Tim on the rw-dfs channel and the content-team Zoom is visible. Tim's priorities row 2 (due Sat 12/26) is gated on it, and Theo leaves for vacation Sun 12/27, so the content-team Zoom has about four working days.",
+    "recommendation": "Reply to Tim in the plan group with a go (or a date), so Tim can set up rw-dfs and the content-team Zoom before Theo leaves 12/27.",
     "where": [
       {
         "label": "Tim 12/19 10:45pm note on Zoom once Matt says go",
         "url": "https://gdcgroup.slack.com/archives/C0CTNP9728J/p1797745500800819"
       },
       {
-        "label": "Tim 12/19 12:53pm rw-dfs channel thread",
-        "url": "https://gdcgroup.slack.com/archives/C0CTNP9728J/p1797709990859459"
+        "label": "Tim 12/22 2:34pm deck status, Derek input in",
+        "url": "https://gdcgroup.slack.com/archives/C0CTNP9728J/p1797975290788019"
       },
       {
-        "label": "Derek 12/21 10:31am doc replies in plan group",
-        "url": "https://gdcgroup.slack.com/archives/C0CTNP9728J/p1797874296149819"
-      },
-      {
-        "label": "Memento daily brief 12/21: intro waiting for your go-ahead",
-        "url": "https://gdcgroup.slack.com/archives/D0AMG6HK6DQ/p1797868819192339"
+        "label": "Theo DM 12/22 12:59pm: out of town from 12/27",
+        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797969592849899"
       }
     ],
     "evidence": [
-      "Tim 12/19 10:45pm: 'Getting you in front of the part of our content team that currently works on DFS. We should probably set up a Zoom as soon as Matt says that's a go.'",
-      "Derek 12/21 10:31am: 'Responded to everyone's thoughts in the RotoWire DFS doc. Will dive into the NBA optimizer and sims tonight, and I'll add those notes tomorrow.'",
-      "Memento brief 12/21 9:00am: 'The introduction between Derek and the fantasy sports content team is waiting for your go-ahead.'",
-      "No Matt message on announcing Derek found in the plan group, Tim DM or any search after 12/20."
+      "Tim 12/19 10:45pm: 'We should probably set up a Zoom as soon as Matt says that's a go.'",
+      "Tim 12/22 2:34pm: 'We have all input from Matt, Derek, Tim, Theo.'",
+      "Theo 12/22 12:59pm: 'headed out of town for a family vacation on 12/27 but ill be accessible if needed on my cell'",
+      "Slack search 'Derek' after 12/21 shows no Matt message announcing him and no reply to Tim on the Zoom."
     ],
     "alternatives": [
       "Announce Derek only after Tim's 2027 deck lands Sat 12/26",
@@ -1961,64 +1914,11 @@ const QUEUE = [
     "reversible": true,
     "authorizes": "Nothing is sent for you. Approve lets the agent finalize the draft only.",
     "owner": "Matt Restivo",
-    "due": "2026-12-22",
+    "due": "2026-12-23",
     "firstSeen": "2026-12-16",
     "draft": {
       "channel": "RotoWire plan group DM (C0CTNP9728J)",
-      "text": "tim, go on announcing derek and setting up the content team zoom. set it up this week and make the rw-dfs channel once he's official. i'll say something to the team when you have a time"
-    }
-  },
-  {
-    "id": "oj-retention-cancel-strategy",
-    "lead": "oddsjam",
-    "loop": "decide",
-    "priority": 1,
-    "title": "OJ MRR down a fifth day to $976.6k: Jeremy posted a six-point plan, Matt liked it, but the legal check on email-to-cancel is still not in writing while eng builds it",
-    "problem": "OJ MRR fell again Mon 12/21 to $976,640 (-$5,734, -0.58%), five straight drops and about -$43k from $1,019,879 on 12/12. Jeremy posted a recap Mon 6:21 PM after a few hours with Brian: (1) about $106k of MRR is set to cancel but still active, Brian is emailing all of them to get on a call with Randall, 'this is #1 by far'; (2) click to cancel: about 45% of Platinum customers are in states where email to cancel looks ok and eng is on it now, everyone else keeps online cancel (CA and NY included) with an optional 'talk to randall first' step; (3) cheaper Gold and Platinum back at $499 apply only, being mocked up; (4) unlock every tool for a week from the 23rd, then a sale; (5) OJ academy, trying to close Reece this week; (6) market-making landing pages. Matt replied 'like 2b a lot, 5 and 6 are obvious too' and asked for ETAs: items 1 and 4 tomorrow (Tue), 2 and 3 Wed, 5 this week, a revision tomorrow and a tighter plan end of week. The diagnosis also moved: K.J. said Dec MRR is mainly a new-subscriber shortfall (Dec 1-21: 703 trials at $41 per trial and 140 subs vs Nov: 1,746 trials at $14.45 and 347 subs; X went from $12 to $60 per trial) with churn relatively flat, and Jeremy agreed. Last night's cohort numbers still show Platinum churn as an issue, so the two fixes (save the $106k vs fix paid acquisition) both stand. Still open: no counsel or Kevin confirmation of the state list in writing (eng is already building the email-cancel path), the state-by-state chart Matt asked for has not been posted as a chart he can read, and the 60-day churn reconciliation was dropped rather than resolved.",
-    "recommendation": "Reply in the group DM today: go on item 1 (the $106k save calls) and item 4, but nothing ships on email-to-cancel until Kevin or counsel confirms the state list in writing. Ask Jeremy to attach that sign-off to his Wednesday revision and name who owns it.",
-    "where": [
-      {
-        "label": "Jeremy's six-point recap, 12/21 6:21 PM (group DM)",
-        "url": "https://gdcgroup.slack.com/archives/C0CV0F42YV6/p1797902460567099"
-      },
-      {
-        "label": "Matt: 'like 2b a lot', 12/21 6:27 PM",
-        "url": "https://gdcgroup.slack.com/archives/C0CV0F42YV6/p1797902848953049"
-      },
-      {
-        "label": "Jeremy ETAs, 12/21 6:38 PM",
-        "url": "https://gdcgroup.slack.com/archives/C0CV0F42YV6/p1797903519362979"
-      },
-      {
-        "label": "K.J.: Dec MRR drop is new subscribers, 12/21 3:02 PM",
-        "url": "https://gdcgroup.slack.com/archives/C0CV0F42YV6/p1797890534666699"
-      },
-      {
-        "label": "OJ MRR bot 12/21 (#oj-b2c)",
-        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797849979297959"
-      }
-    ],
-    "evidence": [
-      "MRR bot 12/21: Total $976,639.76, -$5,733.74 (-0.58%) d/d; paying customers 4,045 (-14); Prediction Traders -3.15%, Sharp Money -1.99%, Platinum $590,593 (-0.31%)",
-      "Jeremy 12/21 6:21 PM: 'set to cancel (~$106k mrr, still active): brian's emailing all of them to get on a call w randall. this is #1 by far'",
-      "Jeremy 12/21 6:21 PM: '~45% of plat customers are in states where email to cancel looks ok ... eng is on this now'",
-      "K.J. 12/21 3:02 PM: 'December: 703 trials and $41 / trial, 140 subscribers. November: 1,746 trials and $14.45 / trial, 347 subscribers'",
-      "Jeremy 12/21 6:15 PM: 'thanks, this aligns with everything i've found too. new subs'",
-      "Jeremy 12/21 6:38 PM ETAs: items 2 and 4 'wed' and 'tmrw', 'revision tmrw, and will have tighter plan eow after some calls w market makers'"
-    ],
-    "alternatives": [
-      "Approve the whole six-point plan as posted and let legal catch up (fastest, regulatory exposure on email-to-cancel and the optional step)",
-      "Pause cancel-flow changes entirely until counsel answers and only run the save calls and the free week"
-    ],
-    "risk": "high",
-    "reversible": false,
-    "authorizes": "Nothing is sent for you. Approve means agents draft a short checklist for Wednesday (legal sign-off, save-call owners, paid X cost per trial) into agents/drafts for you to use yourself.",
-    "owner": "Jeremy Tran (plan), Brian Stephens and Randall Knaak (save calls)",
-    "due": "2026-12-22",
-    "firstSeen": "2026-12-20",
-    "draft": {
-      "channel": "retention group DM (Randall, Jeremy, Brian, K.J.)",
-      "text": "love 1 and 4, go. one hold on 2a: nothing ships on email to cancel until kevin or counsel confirms the state list in writing. letran can you send me the list and who owns the sign off, by wed with the revision. also k.j. is right that new subs is the bigger gap, so lets see the x cost per trial fix next to the save calls"
+      "text": "tim, go on announcing derek and setting up the content team zoom. do it before theo leaves 12/27 and make the rw-dfs channel once he's official. i'll say something to the team when you have a time"
     }
   },
   {
@@ -2026,42 +1926,109 @@ const QUEUE = [
     "lead": "partnerships",
     "loop": "reply",
     "priority": 1,
-    "title": "Kalshi TSV terms: John O'Shea is out Wed 12/23 to Mon 1/4 and still needs your confirmation",
-    "problem": "John has been waiting since Tue 12/15 for you to confirm $25,000 a month for three months plus ongoing user fees before he sends the Kalshi TSV agreement. He says unlimited liability needs Kevin's approval. Memento's 12/21 brief says Ryan has since discussed a shorter-term deal with Kalshi, so the draft may need to change. On Mon 12/21 John posted in #sds-legal that he is on holiday from Wed 12/23 evening Irish time and back Mon 1/4, with slower response times. No Kalshi reply is visible since 12/17. If this is not settled by Tue 12/22 the agreement likely sits until January.",
-    "recommendation": "Confirm the fee terms to John today (or tell him the shorter-term version is the one to send), and ask Kevin for the liability approval so it can go out before John leaves.",
+    "title": "Kalshi TSV agreement: John O'Shea leaves tonight Irish time and still has no yes on $25k x 3 months",
+    "problem": "Primary thread found in #sds-legal. On Mon 12/14 John sent the redlined TSV agreement. On Tue 12/15 4:17 AM he asked you to confirm the commercials: $25,000 a month for the first three months only (Schedule 1) plus ongoing user fees (Section 12), after which it can go to Kalshi. Your replies that day covered redlines only: Kalshi does not take them, you pushed and they are coming back, and John said the one change worth holding is the unlimited third-party IP indemnity (Section 10(f)(iii)), which would need Kevin's approval. You answered 'yea that makes sense' at 6:35 PM. The fee question was never answered in the thread. On Thu 12/17 you told Max Crowley and Eduardo at Kalshi we can live without all changes except that indemnity; Max replied 'we'll work on this'. Nothing from Kalshi is visible since. John is on holiday from Wed 12/23 evening Irish time (about midday MST) to Mon 1/4. The shorter-term deal Ryan supposedly discussed appears only in Memento summaries, so treat it as unverified.",
+    "recommendation": "Reply in the #sds-legal thread before John signs off today: confirm $25k a month for three months plus user fees, or say which version to send. Raise the unlimited IP indemnity with Kevin on your call today (1p or 3p MST), since it only matters if Kalshi insists on it.",
     "where": [
       {
-        "label": "John O'Shea holiday notice, #sds-legal 12/21",
+        "label": "Kalshi TSV thread, #sds-legal (John 12/15: please confirm commercials)",
+        "url": "https://gdcgroup.slack.com/archives/C08T3MP9M28/p1797333479844699?thread_ts=1797270437.963039&cid=C08T3MP9M28"
+      },
+      {
+        "label": "John on liability and Kevin approval, same thread 12/15 6:04 PM",
+        "url": "https://gdcgroup.slack.com/archives/C08T3MP9M28/p1797383065705669?thread_ts=1797270437.963039&cid=C08T3MP9M28"
+      },
+      {
+        "label": "Your note to Kalshi (Max, Eduardo) 12/17 8:45 AM",
+        "url": "https://gdcgroup.slack.com/archives/C0CQVJZ5HC3/p1797522357519119"
+      },
+      {
+        "label": "John holiday notice, #sds-legal 12/21",
         "url": "https://gdcgroup.slack.com/archives/C08T3MP9M28/p1797896539126629"
       },
       {
-        "label": "Memento daily brief 12/21 (Kalshi agreement)",
-        "url": "https://gdcgroup.slack.com/archives/D0AMG6HK6DQ/p1797868819192339"
-      },
-      {
-        "label": "Memento daily brief 12/18",
-        "url": "https://gdcgroup.slack.com/archives/D0AMG6HK6DQ/p1797609603159409"
+        "label": "Memento daily brief 12/22 (Kalshi terms priority)",
+        "url": "https://gdcgroup.slack.com/archives/D0AMG6HK6DQ/p1797955203137589"
       }
     ],
     "evidence": [
-      "John O'Shea 12/21 4:42 PM: \"I will be on holidays from this Wednesday evening Irish time (December 23) and will return on Monday January 4... response time will be slower.\"",
-      "Memento 12/21: \"John is waiting for your confirmation of $25,000 a month for three months, plus ongoing user fees... Ryan has since discussed a shorter-term deal. Unlimited liability would need Kevin's approval.\"",
-      "Memento 12/18: \"John has waited since Tuesday for confirmation... Kalshi was considering your request for changes.\"",
-      "Source caveat: Kalshi status comes from Memento summaries, not the Slack thread itself. If you already confirmed with John in a DM, close this."
+      "John O'Shea 12/15 4:17 AM: \"we get a License Fee of $25,000 per month for the first three (3) months of the initial term only - see Schedule 1... Please confirm you are happy with all of this.\"",
+      "John 12/15 6:04 PM: \"If we agreed to an unlimited liability indemnity here we would need kmccrystle to approve and for all to be aware of the risk given current litigation matters.\" Matt 6:35 PM: \"yea that makes sense\" (no fee confirmation in thread).",
+      "Matt to Kalshi 12/17 8:45 AM: \"we can live without the changes we sent with the exception of one. The unlimited liability indemnity for third party IP breaches.\" Max Crowley 9:12 AM: \"thanks Matt, we'll work on this\". No Kalshi message after.",
+      "John 12/21 4:42 PM: \"I will be on holidays from this Wednesday evening Irish time (December 23) and will return on Monday January 4.\"",
+      "Memento 12/22: \"John is waiting on your approval of $25,000 a month for three months plus ongoing user fees. Check whether the shorter deal changes the approach.\" (summary only, shorter deal unverified)"
     ],
     "alternatives": [
-      "Ask Ryan to confirm the shorter-term deal status first, then confirm one version to John.",
-      "Let it wait until John is back Mon 1/4; Michael Stein and external counsel cover in between at slower speed."
+      "Ask Ryan for a one-line status on the shorter-term deal first, then confirm one version to John.",
+      "Let it wait until Mon 1/4; Michael Stein and outside counsel cover at slower speed and Kalshi may also be slow over the holidays."
     ],
     "risk": "medium",
     "reversible": false,
     "authorizes": "Nothing is sent for you. Agents can prepare a follow-up draft only.",
     "owner": "Matt Restivo",
-    "due": "2026-12-22",
-    "firstSeen": "2026-12-16",
+    "due": "2026-12-23",
+    "firstSeen": "2026-12-12",
     "draft": {
-      "channel": "DM to John O'Shea (or #sds-legal Kalshi thread)",
-      "text": "john, confirming 25k/mo x 3 months plus ongoing user fees. ryan mentioned a shorter-term deal with kalshi, checking with him now. kevin on the liability piece. can we get this out before you're off wed?"
+      "channel": "#sds-legal Kalshi TSV thread (reply to John O'Shea)",
+      "text": "john, confirming 25k/mo for the first 3 months plus the ongoing user fees. ok to send to kalshi as is. kalshi is working on the ip indemnity ask, i'll take the liability piece to kevin on our call today. thanks for turning it before you're off"
+    }
+  },
+  {
+    "id": "oj-retention-cancel-strategy",
+    "lead": "oddsjam",
+    "loop": "decide",
+    "priority": 1,
+    "title": "OJ MRR down a sixth day to $971.3k: Matt's three questions on the $106k, Gold 199 to 99 and affiliate payouts are unanswered, and three changes ship at once Wed 12/23",
+    "problem": "OJ MRR fell again Tue 12/22 to $971,316 (-$5,324, -0.55%), about -$48.6k from $1,019,879 on 12/12. Jeremy posted an update Tue 2:50 PM on yesterday's list: (1) Brian is emailing the set-to-cancel group to get them on calls with Randall, and Jeremy asked Brian for status (no status posted); (2) click-to-cancel is in eng's hands, tickets ODJ-9942 and 9943, Nils took 9942 and wants a noon Wed release or a hold; (3) packaging mock: Gold at $99 is the only plan anyone can trial, Platinum at $499 and the academy are apply only; (4) free week on from noon Wed through Mon 12/28; (5) OJ academy call with Reece done, Jeremy is writing the recap and asking legal what OJ can do on its site given the offshore piece; (6) market-making landing page. Matt replied at 9:26 PM with three questions that have no answer yet: of the $106k set to cancel, how many are upcoming; are we all aligned dropping Gold from $199 to $99; will affiliates make enough money. Gold is $73.7k MRR across 564 subs, so the cut also needs a grandfathering rule for existing subs. On legal: Nils asked for the source showing email-to-cancel is allowed. Jeremy answered that 18 states keep online cancel and the other 33 get email-to-cancel because no state law requires online cancel and federal law only asks for a simple way to stop charges, with sources in a Cancel rules by state doc in Linear. That is Jeremy's own research, not counsel or Kevin sign-off, which Matt's 12/21 hold was about. Aaron's backend release 12/22 also shipped ODJ-9950 (let Platinum set-to-cancel claim the free month), a retention offer not in Jeremy's list. Three changes (free week, Gold cut, click-to-cancel) land in the same Wed to Mon window, so the daily bot will not show which one moved MRR.",
+    "recommendation": "Answer in the group DM today. Confirm the Gold cut only if the affiliate payout math is posted first and existing Gold subs are grandfathered. Ask Jeremy for the breakdown of the $106k by renewal date and Brian's save-call count, and ask who gets the counsel or Kevin written sign-off on the 33-state email-to-cancel list before the noon release (the Linear doc is not sign-off).",
+    "where": [
+      {
+        "label": "Jeremy's update on yesterday's list, 12/22 2:50 PM (group DM)",
+        "url": "https://gdcgroup.slack.com/archives/C0CV0F42YV6/p1797976232657149"
+      },
+      {
+        "label": "Matt's three questions in that thread, 12/22 9:26 PM",
+        "url": "https://gdcgroup.slack.com/archives/C0CV0F42YV6/p1797999965280679?thread_ts=1797976232.657149&cid=C0CV0F42YV6"
+      },
+      {
+        "label": "Jeremy on 18 and 33 states and sources, 12/22 4:21 PM (#oj-b2c)",
+        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797981668588389?thread_ts=1797976504.709719&cid=C08AJL9V0V7"
+      },
+      {
+        "label": "Nils asks for the legal source, 12/22 3:05 PM (#oj-b2c)",
+        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797977153356079?thread_ts=1797976504.709719&cid=C08AJL9V0V7"
+      },
+      {
+        "label": "Aaron backend release incl. ODJ-9950, 12/22 1:33 PM (#oj-b2c)",
+        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797971631332059?thread_ts=1797971622.962789&cid=C08AJL9V0V7"
+      },
+      {
+        "label": "OJ MRR bot 12/22 (#oj-b2c)",
+        "url": "https://gdcgroup.slack.com/archives/C08AJL9V0V7/p1797936384570379"
+      }
+    ],
+    "evidence": [
+      "MRR bot 12/22: Total $971,315.65, -$5,324.12 (-0.55%) d/d; paying customers 4,036 (-9); Platinum $585,064 (-0.94%), Gold $73,714 (-0.09%, 564 subs)",
+      "Jeremy 12/22 2:50 PM: 'gold $99 is the only one u can trial, plat $499 + academy are apply only'",
+      "Matt 12/22 9:26 PM: 'of the 106k set to cancel, how many are upcoming?'; 'we're all aligned dropping gold from 199 to 99?'; 'will our affiliates make enough money?'",
+      "Jeremy 12/22 4:21 PM: 'Email-to-cancel only runs in the other 33 ... Sources for each state are in the Cancel rules by state doc in the Linear project'",
+      "Nils 12/22 3:12 PM: 'Let's target a noon release time. Any after that, and I say let's hold off'",
+      "Aaron release 12/22: 'ODJ-9950: Let Platinum set to cancel claim the free month'",
+      "Jeremy 12/22 2:50 PM item 1: 'brian is emailing these ppl to get on w randall, can u drop status here?' (no status seen)"
+    ],
+    "alternatives": [
+      "Approve the Gold cut now and let the team work out grandfathering and affiliate payouts after (fastest, risks repricing 564 existing subs and under-paying affiliates)",
+      "Hold the Gold cut until after the 12/28 free week so its effect can be read separately from the free week and click-to-cancel"
+    ],
+    "risk": "high",
+    "reversible": false,
+    "authorizes": "Nothing is sent for you. Approve means agents draft a short checklist for the Wed 12/23 1p chat with Brian (Gold cut scope, affiliate math, legal sign-off owner, $106k breakdown) into agents/drafts for you to use yourself.",
+    "owner": "Jeremy Tran (plan), Brian Stephens and Randall Knaak (save calls), Nils Backe (click-to-cancel build)",
+    "due": "2026-12-23",
+    "firstSeen": "2026-12-20",
+    "draft": {
+      "channel": "retention group DM (thread on Jeremy's 12/22 update)",
+      "text": "on gold 199 to 99, i'm good if existing gold subs are grandfathered and we see the affiliate payout math first. letran can you post both today. also need the 106k split by renewal date, and brian a count of save calls booked. on email to cancel, the linear doc is research, not sign off. who is getting kevin or counsel to confirm the 33 states before noon release? if not today, hold 9942"
     }
   },
   {
@@ -2069,79 +2036,123 @@ const QUEUE = [
     "lead": "sds",
     "loop": "join",
     "priority": 1,
-    "title": "Kevin offered time today after 3, you said you're around all day, no time is set and three things need him before Wednesday",
-    "problem": "Mon 12/21 15:44 MST Kevin McCrystle wrote 'free for about 45 min or can chat tomorrow anytime after 3'. You answered at 22:11 MST 'around all day tomorrow' but no time was set. At 22:16 MST you also told McKinzey and Eliana 'i'll talk to kevin' about a contractor offboarding matter (personnel, details left out here). Two other items need Kevin before the holiday: John O'Shea says the Kalshi TSV unlimited liability needs Kevin's approval and John is out from Wed 12/23 to Mon 1/4 (Partnerships card), and the OJ email-to-cancel plan still has no written state legal check (OddsJam card).",
-    "recommendation": "Lock a 30 minute slot with Kevin this afternoon after 3 and cover the contractor matter, the Kalshi liability approval and the OJ cancel-flow state check in one go.",
+    "title": "Kevin call today has no set time (you said 1p, Kevin said 3), and the Kalshi liability yes from Kevin can't wait for it",
+    "problem": "You and Kevin McCrystle talked Tue 12/22 around 13:00 MST, and you sent him your email that night. Tue 21:33 MST you wrote 'prob like, 1p best here' then 'or 3'; Kevin answered '3 prob better but will figure out tomorrow' and said he will be in and out all day. At 21:39 MST you also offered Brian Stephens 1p today. Separately, John O'Shea leaves this evening Irish time (about 11:00 MST) until Mon 1/4 and still needs Kevin's approval on the Kalshi TSV unlimited liability (Partnerships card). A 3p call is after John is gone. The OJ email-to-cancel state check also still needs Kevin or counsel (OddsJam card).",
+    "recommendation": "Lock 3p with Kevin and keep 1p for Brian, and ask Kevin for a written yes or no on the Kalshi liability this morning so John can close it before he leaves.",
     "where": [
       {
-        "label": "Matt to Kevin 12/21 22:11 MST: around all day tomorrow",
-        "url": "https://gdcgroup.slack.com/archives/D08AR70KVQT/p1797916311405419"
+        "label": "Kevin 12/22 21:34 MST: 3 prob better",
+        "url": "https://gdcgroup.slack.com/archives/D08AR70KVQT/p1798000453281149"
       },
       {
-        "label": "Matt 12/21 22:16 MST: i'll talk to kevin (McKinzey, Eliana)",
-        "url": "https://gdcgroup.slack.com/archives/C08H08WEWGY/p1797916564706549"
+        "label": "Matt 12/22 21:33 MST: 1p best here",
+        "url": "https://gdcgroup.slack.com/archives/D08AR70KVQT/p1798000384670939"
       },
       {
-        "label": "John O'Shea holiday notice, #sds-legal 12/21",
-        "url": "https://gdcgroup.slack.com/archives/C08T3MP9M28/p1797896539126629"
+        "label": "Matt to Brian 12/22 21:39 MST: 1p tomorrow",
+        "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1798000779373909"
       }
     ],
     "evidence": [
-      "Kevin 12/21 15:44 MST: 'hey free for about 45 min or can chat tomorrow anytime after 3'",
-      "Matt 12/21 22:11 MST: 'hey sorry', 'but around all day tomorrow'; no time set in the DM since",
-      "Matt 12/21 22:16 MST in McKinzey/Eliana group DM: 'i'll talk to kevin'",
-      "John O'Shea 12/21: on holiday from Wed 12/23 evening Irish time, back Mon 1/4; Memento 12/21: unlimited liability needs Kevin's approval"
+      "Kevin 12/22 21:32 MST: 'I'm going to be in and out, not working normal hour day. so lmk what times may work.'",
+      "Kevin 12/22 21:34 MST: '3 prob better but will figure out tomorrow'",
+      "Matt 12/22 21:39 MST to Brian: 'can chat at like 1p tomorrow if u wanna'",
+      "Kevin 12/22 21:30 MST replied to Matt's email on budget and retention topics (personnel detail left out here)",
+      "Partnerships lead 12/23: John O'Shea out from Wed 12/23 evening Irish time to Mon 1/4; Kalshi unlimited liability needs Kevin"
     ],
     "alternatives": [
-      "Handle the Kalshi liability piece with Kevin in writing and keep the call for the contractor matter"
+      "Take the Kalshi liability to Kevin on the 3p call and accept that John signs after 1/4"
     ],
     "risk": "medium",
     "reversible": true,
     "authorizes": "Nothing is sent for you. The draft below is for you to send.",
     "owner": "Matt Restivo",
-    "due": "2026-12-22",
+    "due": "2026-12-23",
     "firstSeen": "2026-12-22",
     "draft": {
       "channel": "Kevin DM (D08AR70KVQT)",
-      "text": "3:30 work? want to cover the contractor thing, kalshi liability approval before john is out wed, and the oj cancel flow state check"
+      "text": "3 works. can u give me a quick yes or no on the kalshi unlimited liability this am? john is out tonight til jan 4"
     }
   },
   {
-    "id": "rw-theo-draftkings-early-bestball-ask",
-    "lead": "rotowire",
-    "loop": "reply",
-    "priority": 2,
-    "title": "Theo Gremminger asked Matt for an early DraftKings best ball deal and has not heard back",
-    "problem": "On Sun 12/13 Theo wrote: 'need to lock down ffpc (I'll reach out) and can we get an early DraftKings deal ? We can do early best ball for them hard on multiple channels and on the website.' It is now nine days old. Matt and Theo talked in the same DM on Mon 12/21 (Dan Fornek, a contributor who is not on Slack, NBA pivot) but the DraftKings ask was not mentioned, and no RotoWire DraftKings or FFPC thread exists in Slack search. Best ball is an offseason-start product, so the window to line up a sponsor is now.",
-    "recommendation": "Answer Theo: say whether you will open a DraftKings conversation (and who at DraftKings) or that he should go direct, and ask him for a one-line pitch.",
+    "id": "partnerships-chainlink-agreement-signoff-dec",
+    "lead": "partnerships",
+    "loop": "approve",
+    "priority": 1,
+    "title": "Chainlink data agreement needs your and Michael Stein's sign-off on three terms before John O'Shea leaves",
+    "problem": "On Tue 12/22 11:20 AM John said the Chainlink data agreement is nearly there except for approval by you and Michael Stein under the new decision matrix, because Chainlink is not a competitor. Three changes: (1) third-party IP indemnity capped at 3x the prior 12 months of fees; (2) a 12-month mutual non-solicit with standard carve-outs; (3) a 12-month customer non-compete on Service Data and Confidential Information, with Section 3.4 still allowing them to publish derived sports data to prediction markets. John and Ryan are fine with all three. John also admitted his 12/7 response on this fell between the cracks, so it has already slipped two weeks. No reply from you or Stein is visible. John is out from tonight until Mon 1/4, so without a yes today the signing slips into January.",
+    "recommendation": "Read the clean version John attached, then reply yes or push back on specific terms in #sds-legal today, and ask Stein to confirm in the same thread.",
     "where": [
       {
-        "label": "Theo DM 12/13 9:03pm DraftKings early best ball ask",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797220980136239"
+        "label": "John O'Shea Chainlink sign-off request, #sds-legal 12/22 11:20 AM",
+        "url": "https://gdcgroup.slack.com/archives/C08T3MP9M28/p1797963610579879"
       },
       {
-        "label": "Theo DM 12/21 thread where Matt and Theo talked but skipped it",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797865729183579"
+        "label": "John: 12/7 response fell between the cracks, #sds-legal 12/22 10:15 AM",
+        "url": "https://gdcgroup.slack.com/archives/C08T3MP9M28/p1797959725979639"
       }
     ],
     "evidence": [
-      "Theo 12/13: 'can we get an early DraftKings deal ? We can do early best ball for them hard on multiple channels and on the website'",
-      "Theo DM 12/21 7:13am to 8:09am has 12 messages and none mention DraftKings or FFPC.",
-      "Slack search 'DraftKings' since 12/6 shows no RotoWire thread; DraftKings hits are OddsJam and Optic (per-click fee talks via Michael Rasile 12/17, DK SGP pricing back 12/20)."
+      "John O'Shea 12/22 11:20 AM: \"it looks like we are nearly there on this one other than getting Matt Restivo and Michael Stein to approve the changes to the indemnity cap, non-solicitation and non-compete pursuant to the new decision matrix as Chainlink (the counter party) are not a competitor.\"",
+      "John 12/22 11:20 AM: \"Indemnity - third party IP claim indemnity to be capped in aggregate at 3x the fees for the previous 12 months of the claim.\" Non-solicit and non-compete both 12 months after the term.",
+      "John 12/22 11:20 AM: \"Section 3.4 allows them to publish derived sports data to prediction markets.\"",
+      "John 12/22 10:15 AM: \"On Chainlink I responded to that updated version from them above on December 7 - must have fallen between the cracks.\"",
+      "Ryan Weinstock 12/22 11:21 AM: \"chain link deal + usage based^\" (flagging it); no Matt or Stein reply visible by 3:55 AM 12/23."
     ],
     "alternatives": [
-      "Park until Tim's pricing plan and 2027 deck land Sat 12/26",
-      "Hand the DraftKings ask to Michael Rasile who already speaks with DraftKings for OddsJam"
+      "Approve the indemnity cap and non-solicit now and ask for one more day on the non-compete.",
+      "Ask Stein to review first and approve together, accepting it may wait until John is back."
+    ],
+    "risk": "medium",
+    "reversible": false,
+    "authorizes": "Nothing is sent for you. Agents can prepare a follow-up draft only.",
+    "owner": "Matt Restivo",
+    "due": "2026-12-23",
+    "firstSeen": "2026-12-22",
+    "draft": {
+      "channel": "#sds-legal (reply to John O'Shea on the Chainlink agreement)",
+      "text": "john, read the clean version. ok from me on the 3x ip indemnity cap, the 12 month mutual non-solicit and the 12 month non-compete with the 3.4 carve out. stein, pls confirm so this can go out before john's off."
+    }
+  },
+  {
+    "id": "rw-tim-b2c-target-16-question",
+    "lead": "rotowire",
+    "loop": "reply",
+    "priority": 1,
+    "title": "Tim Schuler asked Matt whether the RotoWire B2C target jump from about 8.1 percent to 16 percent came from above",
+    "problem": "Late Tue 12/22 Matt called the deck 'huge' and asked Tim how he felt and whether anything made him nervous. Tim replied at 10:03pm asking if the B2C target moving from about 8.1 percent to 16 percent came from up above. No reply yet. Tim and K.J. are doing a final numbers scrub, and Tim's 2027 deck pass is due Sat 12/26, so the answer sets the number the team builds to. The ingest flags it as a doubled target with no visible owner or derivation.",
+    "recommendation": "Answer Tim: say whether 16 percent is your number or K.J.'s model output, and whether he should treat it as a stretch target or the plan.",
+    "where": [
+      {
+        "label": "Tim DM 12/22 10:03pm B2C target question",
+        "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1798002220126669"
+      },
+      {
+        "label": "Matt 12/22 9:57pm 'this is huge' in the same DM",
+        "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1798001843528959"
+      },
+      {
+        "label": "Plan group: Tim 12/22 2:34pm deck status thread",
+        "url": "https://gdcgroup.slack.com/archives/C0CTNP9728J/p1797975290788019"
+      }
+    ],
+    "evidence": [
+      "Tim 12/22 10:03pm: 'I saw the B2C target go from about 8.1 percent to 16 percent. Did that come from up above?'",
+      "Matt 12/22 9:57pm: 'how do you feel about it' then 'anything make you nervous' (Tim's question follows)",
+      "Tim 12/22 7:19pm in plan group: document 'just about all set' for Matt's last pass; Tim 2:36pm: K.J. numbers have input discrepancies to resolve"
+    ],
+    "alternatives": [
+      "Hold the answer until K.J. finishes the numbers scrub"
     ],
     "risk": "low",
     "reversible": true,
     "authorizes": "Nothing is sent for you.",
     "owner": "Matt Restivo",
-    "due": "2026-12-22",
-    "firstSeen": "2026-12-14",
+    "due": "2026-12-23",
+    "firstSeen": "2026-12-23",
     "draft": {
-      "channel": "Theo DM (D0BDQHUJQ0J)",
-      "text": "on dk early best ball, who's your contact there and what's the pitch in a few lines? if it's a real shot i'll have rasile look at it since he talks to them already"
+      "channel": "Tim DM (D092QJU9746)",
+      "text": "16% was my push, not k.j.'s model. treat it as the target we build the plan around but flag anything that looks unreal after the scrub"
     }
   }
 ];
@@ -2158,9 +2169,9 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-  "updatedAt": "2026-12-22T05:34:00-07:00",
+  "updatedAt": "2026-12-23T05:33:00-07:00",
   "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
-  "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so the SDS MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro. finance-mbr produced no kpis, so tiles come from the 12/22 lead proposals (OddsJam bot 12/21 and 12/17 catch up notes, RotoWire tracker 12/21 post). Optic Pipeline (asOf 12/9) goes stale after 12/23."
+  "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so the SDS MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro. finance-mbr produced no kpis, so tiles come from the 12/23 lead proposals (OddsJam bot 12/22 and 12/17 catch up notes, RotoWire tracker 12/22 post). Optic Pipeline (asOf 12/9) goes stale after 12/23."
 };const SDS_KPIS = [
   {
     "group": "SDS",
@@ -2197,19 +2208,19 @@ const SDS_KPIS_META = {
   {
     "group": "OddsJam",
     "label": "B2C Subs",
-    "value": "6,285",
-    "meta": "Subs counted per the OJ bot, -26 d/d",
-    "asOf": "2026-12-21",
-    "source": "OJ Notifications bot #oj-b2c 12/21",
+    "value": "6,269",
+    "meta": "Subs counted per the OJ bot, -16 d/d",
+    "asOf": "2026-12-22",
+    "source": "OJ Notifications bot #oj-b2c 12/22",
     "status": "live"
   },
   {
     "group": "OddsJam",
     "label": "B2C MRR",
-    "value": "$976,640",
-    "meta": "-$5,734 (-0.58%) d/d, fifth straight down day, -$43.2K from $1,019,879 on 12/12, $23.4K under $1M",
-    "asOf": "2026-12-21",
-    "source": "OJ Notifications bot #oj-b2c 12/21",
+    "value": "$971,316",
+    "meta": "-$5,324 (-0.55%) d/d, sixth straight down day; about $29K under $1M",
+    "asOf": "2026-12-22",
+    "source": "OJ Notifications bot #oj-b2c 12/22",
     "status": "live"
   },
   {
@@ -2233,19 +2244,19 @@ const SDS_KPIS_META = {
   {
     "group": "RotoWire",
     "label": "Paid Subs",
-    "value": "47,982",
-    "meta": "DoD -21, 7-day -106, YoY +4.9%",
-    "asOf": "2026-12-20",
-    "source": "RotoWire Subscriber Tracker bot, #sds-subscription-performance 12/21",
+    "value": "47,954",
+    "meta": "Tracker: -23 d/d, -106 over 7 days, +4.9% YoY",
+    "asOf": "2026-12-21",
+    "source": "RotoWire Subscriber Tracker bot #sds-subscription-performance",
     "status": "live"
   },
   {
     "group": "RotoWire",
     "label": "MRR",
-    "value": "$487K",
-    "meta": "DoD -$576, 7-day -$1.7K, YoY +0.01%",
-    "asOf": "2026-12-20",
-    "source": "RotoWire Subscriber Tracker bot, #sds-subscription-performance 12/21",
+    "value": "$486K",
+    "meta": "Tracker: -$509 d/d, -0.4% over 7 days, YoY about flat",
+    "asOf": "2026-12-21",
+    "source": "RotoWire Subscriber Tracker bot #sds-subscription-performance",
     "status": "live"
   },
   {
