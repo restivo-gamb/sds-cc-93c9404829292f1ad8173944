@@ -3748,3 +3748,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: generated_at 2026-12-22T12:33:36Z (Chrome fetch; WebFetch gave a summary only). Window Mon 12/21: 44 pts, 1 of 13 on target (Jim Coventry 12). 5 at zero (Dustin, OddsJam, Jeff Erickson, James Anderson, Erik Halterman). EVBettors (9 pts) is shown in midTier.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Underdog, Coventry, FanDuel, DraftKings, Theo, RollCard, Sam Hill, Jeremy). Auto-push: see next line.
 - Auto-push: a16564e (dashboard files) and 8f3fe65 (log) pushed to main, confirmed in auto-push.log.
+
+## 2026-12-23
+- Decisions merged: 0 new (Chrome localStorage read OK, 44 stored, latest Mon 12/14 02:26Z). Google Form not set up (QUEUE_SINK.formAction empty). decisions.json unchanged.
+- Queue: 7 open, 3 added (partnerships-chainlink-agreement-signoff-dec, rw-tim-b2c-target-16-question, plus reorder of carried cards), 1 closed with evidence (oj-xmas-free-access-owner, resolved by the oddsjam lead), 1 dropped to overflow by cap (rw-theo-draftkings-early-bestball-ask), 6 overflow. Eight P1 cards competed for seven slots; optic-grading-job-failing-no-owner (P1, third failed run, DB-unreachable alerts) lost on nights shown and sits in overflow. Watch it if the cap is lifted.
+- Lead proposal files present for 12/23: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent). All partial coverage.
+- KPI tiles: 6 live, 2 stale, 6 pending (14 tiles). Updated OJ B2C Subs (6,269) and MRR ($971,316, sixth straight down day), RW Paid Subs (47,954) and MRR ($486K). Optic Pipeline (asOf 12/9) is exactly 14 days old, goes stale tomorrow. Mission Control still illustrative.
+- Forecast scan: newest is still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Revenue Pulse untouched.
+- Creators: WebFetch returned the stored 12/22 12:33Z copy (same 13 creators and points as the prior run, 1 of 13 on target). Carried DATA.creators forward, ingestedAt not bumped. Fresh 12/22 data not yet generated at 5:30 MST.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy). Auto-push: 5bdc989 pushed to main, confirmed in auto-push.log.
