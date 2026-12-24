@@ -3767,3 +3767,4 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Some md5 reads hit EDEADLK; skipped. Revenue Pulse untouched.
 - Creators: fresh pull, generated_at 2026-12-24T13:47:21Z. Scored window Wed 12/23: 55 pts, 2 of 13 on target (Clark Gary 17, Jim Coventry 10). 2 at zero (James Anderson, Nick Whalen). DATA.creators updated.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink). Auto-push: see next check.
+- Auto-push confirmed: 60a8468 pushed to main.
