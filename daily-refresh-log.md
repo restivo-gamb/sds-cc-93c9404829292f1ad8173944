@@ -3757,3 +3757,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest is still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Revenue Pulse untouched.
 - Creators: WebFetch returned the stored 12/22 12:33Z copy (same 13 creators and points as the prior run, 1 of 13 on target). Carried DATA.creators forward, ingestedAt not bumped. Fresh 12/22 data not yet generated at 5:30 MST.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy). Auto-push: 5bdc989 pushed to main, confirmed in auto-push.log.
+
+## 2026-12-24
+- Lead agents did not run for 12/24: no proposals/2026-12-24 folder. Reused the 12/23 folder (flagged in QUEUE_META.writtenBy).
+- Decisions merged: 0 (Chrome localStorage read OK, 44 stored, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open, 0 added, 0 dropped, 6 overflow (optic-grading-job-failing-no-owner P1 still held by the cap). Several due dates (12/23) have passed on the carried cards. nightsShown incremented in queue-state.json.
+- Proposal files present (12/23 copies): finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent).
+- KPI tiles: 5 live, 3 stale, 6 pending (14 tiles). Optic Pipeline (asOf 12/9) demoted to stale. No newer values available.
+- Forecast scan: newest still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Some md5 reads hit EDEADLK; skipped. Revenue Pulse untouched.
+- Creators: fresh pull, generated_at 2026-12-24T13:47:21Z. Scored window Wed 12/23: 55 pts, 2 of 13 on target (Clark Gary 17, Jim Coventry 10). 2 at zero (James Anderson, Nick Whalen). DATA.creators updated.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink). Auto-push: see next check.
