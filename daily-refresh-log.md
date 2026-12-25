@@ -3768,3 +3768,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: fresh pull, generated_at 2026-12-24T13:47:21Z. Scored window Wed 12/23: 55 pts, 2 of 13 on target (Clark Gary 17, Jim Coventry 10). 2 at zero (James Anderson, Nick Whalen). DATA.creators updated.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink). Auto-push: see next check.
 - Auto-push confirmed: 60a8468 pushed to main.
+
+## 2026-12-25
+- Decisions merged: 0 (Chrome localStorage read OK, 44 stored, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open, 0 new on the page, 4 dropped (sds-kevin-sync-tuesday, partnerships-chainlink-agreement-signoff-dec, rw-tim-b2c-target-16-question resolved; optic-2027-deck-and-model merged into finance-fy27-gap-optic), 10 overflow. Rules ranking pushed oj-retention-cancel-strategy, rw-derek-announce-monday-leads, optic-grading-job-failing-no-owner, partnerships-holka-end-partnership-dec (all due Mon 12/28) into overflow.
+- Proposal files present (12/25): finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent).
+- KPI tiles: 5 live, 3 stale, 6 pending (14 tiles). Updated OJ subs/MRR (12/24), RW subs/MRR (12/23), Optic B2B Customers (268, stale 11/30) and Pipeline (stale 12/9).
+- Forecast scan: newest still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Revenue Pulse untouched.
+- Creators: fresh pull, generated_at 2026-12-25T12:33:16Z. Scored Thu 12/24 (partly analyzed): 30 pts, 2 of 13 on target (Jim Coventry 12, Clark Gary 10). DATA.creators updated. WebFetch only summarizes, so the JSON was read via Chrome.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Grandstand). Auto-push confirmed: 016890b pushed to main.
+- Note: a stray empty file agents/state/.wtest was left by a write test and cannot be deleted without delete permission. Safe to remove by hand.
