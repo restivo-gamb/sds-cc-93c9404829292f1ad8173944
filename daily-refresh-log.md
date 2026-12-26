@@ -3778,3 +3778,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: fresh pull, generated_at 2026-12-25T12:33:16Z. Scored Thu 12/24 (partly analyzed): 30 pts, 2 of 13 on target (Jim Coventry 12, Clark Gary 10). DATA.creators updated. WebFetch only summarizes, so the JSON was read via Chrome.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Grandstand). Auto-push confirmed: 016890b pushed to main.
 - Note: a stray empty file agents/state/.wtest was left by a write test and cannot be deleted without delete permission. Safe to remove by hand.
+
+## 2026-12-26
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty).
+- Queue: 7 open, 0 new ids added this pass beyond carried cards, 2 dropped (sds-grandstand-ransom-incident-check resolved by lead; optic-2027-deck-and-model merged into finance-fy27-gap-optic), 11 overflow in queue-state.json.
+- Lead proposals present: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (all 12/26). finance-mbr absent.
+- KPI tiles: OJ B2C Subs/MRR and RW Paid Subs/MRR refreshed from lead proposals (as of 12/24 to 12/25). Pending 5 (4 SDS MBR tiles, RW Retention) plus Contracted ARR; stale 3 (Blended CAC, Optic B2B Customers, Optic Pipeline). Mission Control still illustrative.
+- Forecast scan: no newer file than (36) (mtime 12/18 00:58Z, ingested v36 12/17). Unchanged.
+- Creators: refreshed, Fri 12/25 scored, 1 of 13 on target (Jim Coventry), generated_at 2026-12-26T12:33:35Z.
+- Validation ok. Encrypted ok. Leak probe clean (no DATA, QUEUE, names or figures in index.html). Auto-push confirmed: 10a19c7 pushed.
