@@ -3787,3 +3787,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: no newer file than (36) (mtime 12/18 00:58Z, ingested v36 12/17). Unchanged.
 - Creators: refreshed, Fri 12/25 scored, 1 of 13 on target (Jim Coventry), generated_at 2026-12-26T12:33:35Z.
 - Validation ok. Encrypted ok. Leak probe clean (no DATA, QUEUE, names or figures in index.html). Auto-push confirmed: 10a19c7 pushed.
+
+## 2026-12-27
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty). decisions.json unchanged.
+- Queue: 7 open, 2 added on the page (optic-timescale-db-unreachable-nfl-sunday, rw-derek-announce-monday-leads), 2 moved to overflow on rank (oj-fin-intercom-randall-call dropped to P3, rw-theo-draftkings-early-bestball-ask dropped to P3), 0 rejected by the quality gate, 12 overflow plus oj-trial-growth-weekly-stale carried in queue-state.json. Holka (due Mon 12/28) and the two new OddsJam cards sit in overflow behind P1s and older P2s.
+- Lead proposal files present (12/27): finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent.
+- KPI tiles: 5 live, 3 stale, 6 pending (14 tiles). OJ subs/MRR (12/26), OJ Trial to Paid (10.9%, 12/26) and RW subs/MRR (12/25) refreshed from the lead proposals. Mission Control still illustrative.
+- Forecast scan: newest still (36), mtime 12/18 00:58Z, nothing newer under gamb. Revenue Pulse untouched.
+- Creators: refreshed, generated_at 2026-12-27T12:34:14Z. Sat 12/26 scored 29 pts, 1 of 13 on target (Jim Coventry 12, analysis not yet run for that day). Note: the scoreboard reports "tweets 402" check errors on every creator, so counts may run low; reasons say so. Worth telling Brian S if it persists.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE and card names). Auto-push confirmed: 115732c pushed to main.
