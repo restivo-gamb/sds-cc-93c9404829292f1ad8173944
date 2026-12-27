@@ -1028,7 +1028,7 @@
             <span>|</span>
             <span>17 pods &middot; 113 people</span>
             <span>|</span>
-            <span id="lastUpdated">Updated: Dec 26, 2026</span>
+            <span id="lastUpdated">Updated: Dec 27, 2026</span>
         </div>
     </div>
 
@@ -1819,9 +1819,9 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-  "writtenAt": "2026-12-26T05:40:00-07:00",
+  "writtenAt": "2026-12-27T05:34:00-07:00",
   "writtenBy": "Chief of staff 5:30 refresh",
-  "sources": "Proposals: 2026-12-26 folder, six lead files (finance, oddsjam, optic, optic-product, partnerships, rotowire) plus the sds file; finance-mbr absent. Decisions: Chrome localStorage read OK, 44 found, 0 new (latest Mon 12/14 02:26Z); Google Form not set up. Closed since last night: sds-grandstand-ransom-incident-check (Vincenzo 12/25 says SDS is on a separate Cloudflare account), optic-2027-deck-and-model (merged into finance-fy27-gap-optic). Held in overflow: 11 cards."
+  "sources": "Proposals: 2026-12-27 folder, 7 lead files (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds); finance-mbr absent. Decisions: Chrome localStorage read OK, 44 found, 0 new (latest Mon 12/14 02:26Z); Google Form not set up. New on the page: optic-timescale-db-unreachable-nfl-sunday, rw-derek-announce-monday-leads. Moved to overflow: oj-fin-intercom-randall-call, rw-theo-draftkings-early-bestball-ask. Held in overflow: 14 cards."
 };
 const QUEUE = [
   {
@@ -1829,9 +1829,9 @@ const QUEUE = [
     "lead": "rotowire",
     "loop": "decide",
     "priority": 1,
-    "title": "The shared RotoWire 2027 deck still carries a highly confidential personnel slide, and Tim's plan has Theo and Derek working in that deck today",
-    "problem": "The deck 'RotoWire Consumer 2027' has a slide marked HIGHLY CONFIDENTIAL about current RotoWire seats and their cost (slide text last read Thu 12/24, deck not modified since Wed 12/23). Permissions re-read Sat 12/26 are unchanged: Derek Farnsworth (personal Gmail) and Theo (work account and personal Gmail) are editors. Tim's row 3, due Sat 12/26, asks Theo, Derek and Nick to finish their slides. Editors can see version history, so deleting the slide alone does not remove it for them. I cannot tell whether anyone has opened that slide.",
-    "recommendation": "Today, decide who should see that slide. Simplest fix: move the slide to a separate file for you and Tim, and give Theo and Derek a copy of the deck without it instead of access to this file.",
+    "title": "Theo and Derek still have edit access to the RotoWire 2027 deck that carries a highly confidential personnel slide",
+    "problem": "Permissions re-read Sun 12/27 are unchanged: Derek Farnsworth (personal Gmail) and Theo (work account and personal Gmail) are editors. The deck has not been modified since Wed 12/23, when it still held a slide marked highly confidential about personnel (text last read Thu 12/24). Tim's row asking Theo, Derek and Nick to finish their slides was due Sat 12/26 and still shows In Progress, so they may open it any day. I cannot tell whether anyone has opened that slide.",
+    "recommendation": "Today, decide who should see that slide. Simplest fix: move it to a separate file for you and Tim, and give Theo and Derek a copy of the deck without it in place of access to this file.",
     "where": [
       {
         "label": "RotoWire Consumer 2027 deck",
@@ -1843,14 +1843,13 @@ const QUEUE = [
       }
     ],
     "evidence": [
-      "Drive permissions Sat 12/26: dfarnsworth5 (Gmail) writer, theogremminger (Gmail) writer, theo.gremminger writer",
+      "Drive permissions Sun 12/27: dfarnsworth5 (Gmail) writer, theogremminger (Gmail) writer, theo.gremminger writer",
       "Deck last modified Wed 12/23 2:29pm MST by Kenneth Giles (Drive metadata)",
-      "Tim priorities row 3, due 12/26, In Progress: 'Make sure Theo, Derek and Nick all round out their slides.'",
-      "Slide titled 'ROTOWIRE CONSUMER · PERSONNEL' marked 'HIGHLY CONFIDENTIAL' (read Thu 12/24)"
+      "Tim priorities row 3, due 12/26, In Progress: 'Make sure Theo, Derek and Nick all round out their slides.'"
     ],
     "alternatives": [
-      "Leave access as is if Theo and Derek are meant to see the seat plan",
-      "Remove the slide and set everyone except Tim and K.J. to commenter, who cannot see version history"
+      "Leave access as is if Theo and Derek are meant to see that slide",
+      "Remove the slide and set them to commenter, so they cannot see version history"
     ],
     "risk": "high",
     "reversible": true,
@@ -1864,9 +1863,9 @@ const QUEUE = [
     "lead": "sds",
     "loop": "reply",
     "priority": 1,
-    "title": "Theo still has no answer on probation timing for two of his people, 17 days now, and he leaves on vacation tomorrow, Sun 12/27",
-    "problem": "Wed 12/9 10:19 MST Theo asked whether to give HR an answer on two of his people clearing probation now or wait until the end of the season. The Theo DM has no messages since 12/22. Theo is away from Sun 12/27, reachable by cell. His DraftKings early best ball ask (rw-theo-draftkings-early-bestball-ask) is also unanswered and due today. This card covers timing only and makes no judgment on the people.",
-    "recommendation": "Answer Theo on probation timing and DraftKings in one reply today, Sat 12/26.",
+    "title": "Theo leaves on vacation today, Sun 12/27, and still has no answer on probation timing for two of his people (18 days)",
+    "problem": "On Wed 12/9 at 10:19 MST Theo asked whether to give HR an answer now on two of his people clearing probation, or wait until the end of the season. The Theo DM has no messages since Tue 12/22, and nothing in the window. Theo is away from today and says he can be reached by cell. His DraftKings early best ball ask is also unanswered (rotowire card, now P3). This card covers timing only and makes no judgment on the people.",
+    "recommendation": "Answer Theo on probation timing in one short DM today, before he leaves. Add the DraftKings question if you want.",
     "where": [
       {
         "label": "Theo DM 12/9 10:19 MST: HR asked about probation",
@@ -1879,8 +1878,8 @@ const QUEUE = [
     ],
     "evidence": [
       "Theo 12/9 10:19 MST: 'HR asked me about guys clearing probation I said I would get back to them/ should we wait till end of season ?'",
-      "Theo DM D0BDQHUJQ0J: no messages from 12/25 03:30 to 12/26 03:30 MST",
-      "Theo 12/22 12:59 MST: headed out of town 12/27, reachable on cell"
+      "Theo DM D0BDQHUJQ0J: no messages from 12/26 03:30 to 12/27 03:30 MST (read directly)",
+      "Theo 12/22: headed out of town 12/27, reachable on cell"
     ],
     "alternatives": [
       "Ask Tim to own the answer to HR since he runs RotoWire"
@@ -1889,50 +1888,20 @@ const QUEUE = [
     "reversible": true,
     "authorizes": "Nothing is sent for you. The draft below is for you to send.",
     "owner": "Matt Restivo",
-    "due": "2026-12-26",
+    "due": "2026-12-27",
     "firstSeen": "2026-12-16",
     "draft": {
       "channel": "Theo DM (D0BDQHUJQ0J)",
-      "text": "sorry for the slow one on probation. [lets wait til end of season / go ahead and tell hr now], loop tim in. on dk best ball, who's your contact and what's the pitch in a few lines?"
+      "text": "sorry for the slow one on probation. [lets wait til end of season / go ahead and tell hr now], loop tim in. enjoy the trip. on dk best ball, who's your contact and what's the pitch in a few lines?"
     }
-  },
-  {
-    "id": "oj-fin-intercom-randall-call",
-    "lead": "oddsjam",
-    "loop": "join",
-    "priority": 1,
-    "title": "Today (Sat 12/26): your call with Randall on setting up Intercom's AI support agent (Fin)",
-    "problem": "You told Brian on Thu 12/24 that you will call Randall on 12/26. Randall wrote the same day that he will set up what he can in Fin without paying more. No scope or live date is given, and nothing new was posted in the channels read since Fri 12/25.",
-    "recommendation": "On the call, ask Randall for a first scope (which questions Fin answers on its own) and a date to have it live.",
-    "where": [
-      {
-        "label": "Randall on Fin status, Thu 12/24",
-        "url": "https://gdcgroup.slack.com/archives/C0AAFEFUU9X/p1798098363437209"
-      },
-      {
-        "label": "Your note to Brian about calling 12/26",
-        "url": "https://gdcgroup.slack.com/archives/D08G6FT5MC2/p1798128036081739"
-      }
-    ],
-    "evidence": [
-      "Matt to Brian 12/24: 'i'm gunna call him on 12/26'",
-      "Randall 12/24: 'I'll do more work with Fin to set up the things that can be set up without having to pay more than what we do.'",
-      "Randall 12/18: 'it is already built and we pay for it. Just needs to be set up.'"
-    ],
-    "risk": "low",
-    "reversible": true,
-    "authorizes": "Nothing is sent for you.",
-    "owner": "Randall Knaak",
-    "due": "2026-12-26",
-    "firstSeen": "2026-12-25"
   },
   {
     "id": "optic-api-key-traffic-monahan",
     "lead": "optic",
     "loop": "unblock",
     "priority": 1,
-    "title": "Traffic on Alex Monahan's Optic API key is still unexplained in Slack three days after Vincenzo raised it",
-    "problem": "On Wednesday 12/23 at 15:42 MST Vincenzo posted in #vrr that Alex Monahan's Optic API key had started generating a considerable amount of traffic ('seems unlikely'). The thread on Monahan's key still has no replies. His 12/24 answer covers a different key (Biagio's). On Friday 12/25 17:18 he scoped the Grandstand hack (WordPress, then Cloudflare, about 20 sites; SDS in a separate Cloudflare account) and did not mention the keys. No message links the hack to the keys. Monahan reports to you on the Roster tab. Vincenzo may have closed this outside Slack; screenshots were not opened.",
+    "title": "Traffic on Alex Monahan's Optic API key is still unexplained in Slack four days after Vincenzo raised it",
+    "problem": "On Wednesday 12/23 at 15:42 MST Vincenzo posted in #vrr that Alex Monahan's Optic API key had started generating a considerable amount of traffic ('seems unlikely'). The thread still has no replies as of Sunday 12/27, and #vrr had no new messages in the window. Vincenzo's 12/24 answer covered a different key (Biagio's). Monahan reports to you on the Roster tab. This may have been closed outside Slack; the screenshot was not opened.",
     "recommendation": "Today, ask Vincenzo whether Monahan's traffic is explained. If it is not, have him rotate that key now and not wait for 1/4.",
     "where": [
       {
@@ -1942,16 +1911,12 @@ const QUEUE = [
       {
         "label": "Vincenzo: the other key is Biagio's, #vrr 12/24 05:19",
         "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1798114763775119?thread_ts=1798068270.381709&cid=C08MN1GCX3N"
-      },
-      {
-        "label": "Vincenzo: hack scope, SDS exempt, #vrr 12/25 17:18",
-        "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1798244324828509"
       }
     ],
     "evidence": [
-      "Vincenzo 12/23 15:42, #vrr: 'Alex Monahan has a Optic Api key and started generating a considerable amount of traffic? seems unlikely.' (thread has no replies as of 12/26 run)",
+      "Vincenzo 12/23 15:42, #vrr: 'Alex Monahan has a Optic Api key and started generating a considerable amount of traffic? seems unlikely.' (no replies as of 12/27 run)",
       "Vincenzo 12/24 05:19, #vrr: 'It's Biagio. I already contacted him.' (answers the other key only)",
-      "Vincenzo 12/25 17:18, #vrr: 'We are exempt because we are in a different cloudflare account.' (about the Grandstand hack, not the keys)"
+      "Slack search for 'Monahan' after 12/25 returned nothing"
     ],
     "alternatives": [
       "Ask Alex Monahan directly whether the traffic is his",
@@ -1961,7 +1926,7 @@ const QUEUE = [
     "reversible": true,
     "authorizes": "Nothing is sent for you.",
     "owner": "Vincenzo Ampolo",
-    "due": "2026-12-26",
+    "due": "2026-12-27",
     "firstSeen": "2026-12-24",
     "draft": {
       "channel": "DM Vincenzo (D0871Q0BQUX)",
@@ -1973,86 +1938,91 @@ const QUEUE = [
     "lead": "rotowire",
     "loop": "reply",
     "priority": 1,
-    "title": "Today is Nick's cutoff: he needs your Elite monthly price and refund wording by end of Saturday 12/26, or the plan goes live around Wed 12/30 as written",
-    "problem": "You have not answered Nick on pricing since Wed 12/23. He asked Thu 12/24 whether Elite goes $99.99 monthly and $399 annual, and posted refund terms. On Fri 12/25 you told Memento you want more specific refund language, and it drafted separate Pro and Elite conditions. That draft has not gone to Nick. Correction to last night's card and Memento's 12/25 brief: the open monthly price is Elite's $99.99, not Pro's (Pro is $39.99). Nick is back Sun 12/27 to finalize and is then mostly off. Also, the pricing preview password in his post is the one he uses for all prototypes and was posted in wider RotoWire channels on Mon 11/23.",
-    "recommendation": "Reply in Nick's thread today: keep Elite at $99.99 monthly with $399 annual, send the refund wording you want, and confirm the DEREK code at $399. Ask Nick to change the preview password on Sunday.",
+    "title": "Nick wants to finalize RotoWire pricing today, Sunday 12/27: your refund wording is in dispute and his Elite monthly question is unanswered",
+    "problem": "You replied on Sat 12/26. In the morning you asked for money-back terms tied to the tools not supporting a customer's league format. Nick said at 6:10pm that this could not be called a money-back guarantee, and that being that strict would bring support headaches and chargebacks. At 10:10pm you asked him for a better idea that keeps the name and still has specific terms. No answer yet. His Thu 12/24 question (keep $99.99 monthly if annual goes to $399?) has no reply from you in the thread. The DEREK code math also depends on it: $100 off $399 is $299, not the $199 in his plan. Nick is off the coming week with limited service and go-live is about Wed 12/30. The preview password in his post is one that was also posted in wider RotoWire channels on Mon 11/23 (checked 12/26).",
+    "recommendation": "Send Nick one message today that closes it: keep the name 7-day money-back guarantee, put the specific limits and the league-fit language in the terms, ask for the reason but do not require it, keep Elite at $99.99 monthly with $399 annual, and confirm DEREK makes year one $299.",
     "where": [
       {
-        "label": "Nick 12/23 pricing plan and deadline",
-        "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798067807636149"
+        "label": "Your 12/26 10:10pm question to Nick",
+        "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798348209847739?thread_ts=1798067807.636149&cid=C0C5BS3C9UZ"
+      },
+      {
+        "label": "Nick 12/26 pushback on the name",
+        "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798333805982079?thread_ts=1798067807.636149&cid=C0C5BS3C9UZ"
       },
       {
         "label": "Nick 12/24 monthly price question",
         "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798115195239219?thread_ts=1798067807.636149&cid=C0C5BS3C9UZ"
       },
       {
-        "label": "Nick 12/24 refund terms draft",
-        "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798115827763699?thread_ts=1798067807.636149&cid=C0C5BS3C9UZ"
-      },
-      {
-        "label": "Your 12/25 ask to Memento for specific language",
-        "url": "https://gdcgroup.slack.com/archives/D0AMG6HK6DQ/p1798221801477869?thread_ts=1798175013.336559&cid=D0AMG6HK6DQ"
+        "label": "Nick 12/23 pricing plan",
+        "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798067807636149"
       }
     ],
     "evidence": [
-      "Nick Wed 12/23 4:16pm: 'if anything needs to change lmk by EOD sat ... if i don't hear anything this is what goes live next week, prob 12/30'",
+      "Matt Sat 12/26 7:04am: 'i think it should be more specific' with league format or settings wording",
+      "Nick Sat 12/26 6:10pm: 'we could do that, just then cannot call it a money-back guarantee as it wouldn't be'",
+      "Matt Sat 12/26 10:10pm: 'what's a better idea? i wanna be able to say money back guarantee and also make the terms specific'",
       "Nick Thu 12/24 5:26am: 'we could do 399, then do we need to bump up monthly or good w 99/399 monthly/annual?'",
-      "Nick's plan: 'rotowire pro: 39.99/mo, 99.99/yr' and 'rotowire elite: 99.99/mo, 299/yr'",
-      "Matt to Memento Fri 12/25 11:03am: 'i want something more specific'",
-      "Thread read Sat 12/26: 5 replies, the last from Nick Thu 12/24 5:37am",
-      "Password check: same string as Nick's plan post appears in Jake Letarski's Mon 11/23 posts in #rw-full-timers and #rw-freelancers (Slack search 12/26)"
+      "Nick Wed 12/23: 'DEREK code $100 off first year of annual (199), renews at 299'",
+      "Nick Wed 12/23: 'if anything needs to change lmk by EOD sat and we can chat and finalize sunday'"
     ],
     "alternatives": [
-      "Keep Nick's plain 7-day money-back wording",
-      "Use a softer version: any reason accepted, but the customer must say what did not fit"
+      "Keep Nick's plain 7-day money-back terms as drafted on 12/24 and ship",
+      "Keep your stricter league-fit condition and rename it, for example a 7-day fit guarantee"
     ],
     "risk": "medium",
     "reversible": true,
     "authorizes": "Nothing is sent for you.",
     "owner": "Nick Piovano",
-    "due": "2026-12-26",
+    "due": "2026-12-27",
     "firstSeen": "2026-12-24",
     "draft": {
       "channel": "Thread in Tim+Nick+Theo+K.J. group (C0C5BS3C9UZ)",
-      "text": "99/399 is good on elite, leave monthly. on refunds i want a real reason: pro = the rankings/projections/draft tools don't support your league's sport, format or settings. elite = the dfs tools don't support your sport, contest type or platform. plus tech issues support can't fix. 7 days, first purchase, tell us what didn't work. keep your renewal and weekend pass terms. DEREK at 399 = $100 off year one? also can you change the preview pw"
+      "text": "how about we keep 7 day money back guarantee, first purchase only, one per customer, no renewals. in the terms spell out the fit thing: if our rankings, projections or tools don't support your league or contest, email cs and tell us which one. we ask but don't deny anyone over it. also 99/399 on elite is good, leave monthly. DEREK = $299 year one then 399? and can you swap the preview pw"
     }
   },
   {
-    "id": "rw-theo-draftkings-early-bestball-ask",
-    "lead": "rotowire",
-    "loop": "reply",
-    "priority": 2,
-    "title": "Theo's ask for an early DraftKings best ball deal is still unanswered and he leaves tomorrow, Sunday 12/27",
-    "problem": "On Sun 12/13 Theo asked for an early DraftKings deal. The Theo DM has no message after Tue 12/22. Both of you posted holiday wishes in the talent group chat Fri 12/25, but the ask was not addressed there. He leaves Sun 12/27 and says he is reachable by cell. His Wed 12/9 timing question (card sds-theo-probation-timing-reply) can go in the same message.",
-    "recommendation": "Answer Theo today: say whether you will open a DraftKings conversation or he should go direct, and ask for a short pitch.",
+    "id": "optic-timescale-db-unreachable-nfl-sunday",
+    "lead": "optic",
+    "loop": "unblock",
+    "priority": 1,
+    "title": "Optic odds ticks stopped landing in five bursts Saturday, on a Timescale database shared with OddsJam, going into NFL Sunday",
+    "problem": "On Saturday 12/26 the Optic pipeline alerted 20 times that odds_ts was unreachable or had no recent rows, in five bursts between 09:26 and 16:38 MST. The OddsJam incident bot traced the 11:00 burst to the shared Timescale database running out of connection slots, with Optic services among those hit. Nils posted at 12:01 that it looked good again, but Optic alerts returned at 13:31, 15:00 and 16:37. No one posted in #sds-optic-alerts and no fix was posted in the threads read. No alert since 16:38. The later bursts are not confirmed to have the same cause.",
+    "recommendation": "This morning, before the NFL games, ask Vincenzo to check the Timescale connection count and limit and to say who is watching it today.",
     "where": [
       {
-        "label": "Theo 12/13 DraftKings ask",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797220980136239"
+        "label": "Latest odds_ts alert, #sds-optic-alerts 12/26 16:38",
+        "url": "https://gdcgroup.slack.com/archives/C0AKYKTP9S9/p1798328319309449"
       },
       {
-        "label": "Theo 12/22 vacation note",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1797969592849899"
+        "label": "Incident bot: Timescale out of connection slots, 12/26 11:09",
+        "url": "https://gdcgroup.slack.com/archives/C08BC1HU0HJ/p1798308592992999?thread_ts=1798308415.933659&cid=C08BC1HU0HJ"
+      },
+      {
+        "label": "Nils: looks good now, 12/26 12:01",
+        "url": "https://gdcgroup.slack.com/archives/C08BC1HU0HJ/p1798311718713729?thread_ts=1798311529.795319&cid=C08BC1HU0HJ"
       }
     ],
     "evidence": [
-      "Theo Sun 12/13: 'can we get an early DraftKings deal ? We can do early best ball for them hard on multiple channels and on the website'",
-      "Theo Tue 12/22: 'headed out of town for a family vacation on 12/27 but ill be accessible if needed on my cell'",
-      "Theo DM D0BDQHUJQ0J read Sat 12/26: last message Tue 12/22 2:55pm"
+      "#sds-optic-alerts 12/26: 'odds_ts freshness: unknown (DB unreachable or no recent rows) (limit: 60s), ticks are not landing'. Bursts 09:26 to 09:33, 11:00 to 11:24, 13:31 to 13:34, 15:00 to 15:06, 16:37 to 16:38",
+      "SDS Al bot 12/26 11:09: 'Timescale has hit its connection limit' and 'The instance is shared between OddsJam and OpticOdds.'",
+      "Nils 12/26 12:01: 'looks like it's all good now, timescale was timing out'",
+      "Google Cloud Monitoring 12/26 11:13 and 11:29: opticodds-redis-odds-listener-v3 restart count above threshold"
     ],
     "alternatives": [
-      "Park until January",
-      "Hand the DraftKings ask to Michael Rasile, who talks with DraftKings for OddsJam"
+      "Ask Nils, who was on the Momentum side of it",
+      "Wait and act only if an alert fires today"
     ],
-    "risk": "low",
+    "risk": "medium",
     "reversible": true,
     "authorizes": "Nothing is sent for you.",
-    "owner": "Matt Restivo",
-    "due": "2026-12-26",
-    "firstSeen": "2026-12-14",
+    "owner": "Vincenzo Ampolo",
+    "due": "2026-12-27",
+    "firstSeen": "2026-12-27",
     "draft": {
-      "channel": "Theo DM (D0BDQHUJQ0J)",
-      "text": "on dk early best ball, who's your contact there and what's the pitch in a few lines? if it's a real shot i'll have rasile look at it since he talks to them already"
+      "channel": "DM Vincenzo (D0871Q0BQUX)",
+      "text": "optic odds_ts dropped 5 times yesterday, last at 4:38pm. looks like timescale connection limits, shared with oj. can someone check headroom before the nfl games today?"
     }
   },
   {
@@ -2061,7 +2031,7 @@ const QUEUE = [
     "loop": "approve",
     "priority": 2,
     "title": "Optic 2027 holds a $40K sponsorship buffer and Sam Hill has not said what it is for; budget locks Mon 12/28 or Tue 12/29",
-    "problem": "Abe raised a sponsorship offer in #optic-marketing on Wed 12/9. You approved a nudge to Sam on Mon 12/14 (drafting only). Sam said on Fri 12/11 he would chase media packs. No cost or yes/no has been posted. Your Thu 12/24 deck draft sets aside a $40K headline sponsorship buffer, but K.J. said on Thu 12/17 that marketing is held flat. The choice still open is Abe's offer, the NYCE successor (Ryan said yes to the same price on Tue 12/22), or neither. Nothing moved on Fri 12/25 or overnight.",
+    "problem": "Abe raised a sponsorship offer in #optic-marketing on Wed 12/9. You approved a nudge to Sam on Mon 12/14 (drafting only). Sam said on Fri 12/11 he would chase media packs. No cost or yes/no has been posted. Your Thu 12/24 deck draft sets aside a $40K headline sponsorship buffer, but K.J. said on Thu 12/17 that marketing is held flat. The choice still open is Abe's offer, the NYCE successor (Ryan said yes to the same price on Tue 12/22), or neither. Nothing moved on Sat 12/26 or overnight. The budget lock is as soon as tomorrow.",
     "recommendation": "Send Sam the short DM below on Mon 12/28. If you are happy to leave the $40K unassigned until January, reject this card and it closes.",
     "where": [
       {
@@ -2088,9 +2058,9 @@ const QUEUE = [
     "evidence": [
       "Deck, growth strategy slide: 'about $92K plus a $40K buffer for a headline sponsorship, vs $70K in 2026'",
       "Sam 12/11, #optic-marketing: 'Yep I've been in contact with them for media packs, I'll chase them up'",
-      "Matt/Sam DM: no messages from Wed 12/23 to Sat 12/26 03:12 MT",
+      "Matt/Sam DM: no messages from Thu 12/24 to Sun 12/27 03:30 MT",
       "Slack search for posts by Sam Hill after 12/24: none",
-      "#optic-marketing: no messages since Fri 12/25 03:30 MT",
+      "#optic-marketing: no messages since Sat 12/26 03:30 MT",
       "Matt decision: approve on 2026-12-14 (drafting only). No newer decision"
     ],
     "alternatives": [
@@ -2107,6 +2077,47 @@ const QUEUE = [
       "channel": "DM to Sam Hill (D08G27A3YG3)",
       "text": "sam, penciled a 40k buffer for one headline sponsorship in optic 2027\n\nwhich one should it be? send me cost + yes/no on the one abe flagged and the nyce replacement\n\ntoday if you can, budget locks mon/tue"
     }
+  },
+  {
+    "id": "rw-derek-announce-monday-leads",
+    "lead": "rotowire",
+    "loop": "decide",
+    "priority": 2,
+    "title": "Derek Farnsworth is still not announced to the RotoWire team, and the DEREK price code is due on the site around Wednesday 12/30",
+    "problem": "No go from you to Tim on the Derek announcement, the rw-dfs channel or the team Zoom turned up through early Sun 12/27. Tim's Sat 12/26 note already plans around 'Derek's Q1 launch'. Nick's plan puts a DEREK code on the site around Wed 12/30. Tim's row on this was due Sat 12/26 and still shows In Progress. Theo starts his family vacation today.",
+    "recommendation": "By Monday 12/28, give Tim a go and a date: tell the content team before 12/30 so they do not learn it from the pricing page, and hold the Zoom in the first week of January.",
+    "where": [
+      {
+        "label": "Tim 12/19 note on Zoom once you say go",
+        "url": "https://gdcgroup.slack.com/archives/C0CTNP9728J/p1797745500800819"
+      },
+      {
+        "label": "Tim 12/26 note on Derek's Q1 launch",
+        "url": "https://gdcgroup.slack.com/archives/D092QJU9746/p1798312511741179"
+      },
+      {
+        "label": "Nick 12/23 pricing plan with DEREK code",
+        "url": "https://gdcgroup.slack.com/archives/C0C5BS3C9UZ/p1798067807636149"
+      }
+    ],
+    "evidence": [
+      "Tim Sat 12/19: 'We should probably set up a Zoom as soon as Matt says that's a go.'",
+      "Tim priorities row 2, due 12/26, In Progress: 'Need to set up rw-dfs channel once Derek is official and get him in the same room with the team.'",
+      "Plan group C0CTNP9728J has no messages since Sat 12/26 3:30am"
+    ],
+    "alternatives": [
+      "Announce internally and publicly together on Jan. 1 and hold the DEREK code until then"
+    ],
+    "risk": "low",
+    "reversible": true,
+    "authorizes": "Nothing is sent for you. Approve lets the agent finalize the draft only.",
+    "owner": "Matt Restivo",
+    "due": "2026-12-28",
+    "firstSeen": "2026-12-16",
+    "draft": {
+      "channel": "RotoWire plan group DM (C0CTNP9728J)",
+      "text": "tim, go on announcing derek. let's tell the content team before the DEREK code hits the site on 12/30, make the rw-dfs channel then, and do the zoom first week of jan"
+    }
   }
 ];
 
@@ -2122,9 +2133,9 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-  "updatedAt": "2026-12-26T05:40:00-07:00",
+  "updatedAt": "2026-12-27T05:34:00-07:00",
   "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
-  "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so the SDS MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro. finance-mbr produced no kpis for 12/26, so tiles fell back to the OddsJam and RotoWire lead proposals. OJ MRR uses the bot ($954,822); the ChartMogul reading ($901,822) is on a different basis and a different account."
+  "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so the SDS MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro. finance-mbr produced no kpis for 12/27, so tiles fell back to the OddsJam and RotoWire lead proposals. OJ MRR uses the bot ($951,285 on 12/26); the ChartMogul reading ($894,990) is a different basis on the 'OddsJam Test' account and is not used."
 };const SDS_KPIS = [
   {
     "group": "SDS",
@@ -2161,35 +2172,35 @@ const SDS_KPIS_META = {
   {
     "group": "OddsJam",
     "label": "B2C Subs",
-    "value": "6,219",
-    "meta": "Subs counted per the OJ bot. Paying customers 3,999 (-27 d/d), total customers 4,418.",
-    "asOf": "2026-12-25",
-    "source": "OJ Notifications bot #oj-b2c 12/25 (oddsjam lead 12/26 proposal)",
+    "value": "6,203",
+    "meta": "Subs counted per the OJ bot. Paying customers 3,986 (-13 d/d), total customers 4,405.",
+    "asOf": "2026-12-26",
+    "source": "OJ Notifications bot #oj-b2c 12/26 (oddsjam lead 12/27 proposal)",
     "status": "live"
   },
   {
     "group": "OddsJam",
     "label": "B2C MRR",
-    "value": "$954,822",
-    "meta": "-$11,011 (-1.14%) d/d; -$43,454 vs 12/18. Static FX, discounts excluded. 12/26 post not out at run time",
-    "asOf": "2026-12-25",
-    "source": "OJ Notifications bot #oj-b2c 12/25 (oddsjam lead 12/26 proposal)",
+    "value": "$951,285",
+    "meta": "-$3,538 (-0.37%) d/d; -$54,224 (-5.4%) vs 12/17. Static FX, discounts excluded. 12/27 post not out at run time",
+    "asOf": "2026-12-26",
+    "source": "OJ Notifications bot #oj-b2c 12/26 (oddsjam lead 12/27 proposal)",
     "status": "live"
   },
   {
     "group": "OddsJam",
     "label": "Trial→Paid",
-    "value": "12% in 2026 vs 19% in 2025",
-    "meta": "Spoken in the 12/17 oj catch up. Month-one retention 38% vs 43%. X paid trial-to-paid about 13% over the last 7 days vs about 20% before (New Growth Meeting 12/17). Not blended-cohort and not from ChartMogul. Earlier readings used other definitions: Momentum-only ~22% (Jeremy Tran 11/16), SendBlue 15.7% (Nigel 12/7), Matt's ~10% blended (11/30).",
-    "asOf": "2026-12-17",
-    "source": "Gemini oj catch up 12/17 and New Growth Meeting 12/17 via oddsjam lead 12/18 proposal",
+    "value": "10.9%",
+    "meta": "Trials started 11/13 to 12/12, vs 12.4% for 10/5 to 11/12. Platinum 7.9% vs 9.9%. From Matt's Claude analysis, not re-checked; Brian is running a second one. Earlier readings used other definitions (12/17 call: 12% in 2026 vs 19% in 2025).",
+    "asOf": "2026-12-26",
+    "source": "Brian DM 12/26 (cites ChartMogul OddsJam account) via oddsjam lead 12/27 proposal",
     "status": "live"
   },
   {
     "group": "OddsJam",
     "label": "Blended CAC",
     "value": "$162",
-    "meta": "Carried from 11/16: paid media only, 30 days to 11/15. Not refreshed.",
+    "meta": "Carried from 11/16: paid media only, 30 days to 11/15. Not refreshed. For reference, K.J. 12/26 put December paid cost per sub at $200 vs $59 in November (paid only, a different basis).",
     "asOf": "2026-11-15",
     "source": "#sds-paid, Nigel Carreiro, 2026-11-16",
     "status": "stale"
@@ -2197,19 +2208,19 @@ const SDS_KPIS_META = {
   {
     "group": "RotoWire",
     "label": "Paid Subs",
-    "value": "47,840",
-    "meta": "Data as of EOD Thu 12/24: DoD -36 (-0.08%), 7-day -165 (-0.3%), YoY +2,207 (+4.8%)",
-    "asOf": "2026-12-24",
-    "source": "RotoWire tracker (rotowire lead 12/26 proposal)",
+    "value": "47,809",
+    "meta": "Data as of EOD Fri 12/25: DoD -25 (-0.05%), 7-day -174 (-0.4%), YoY +2,217 (+4.9%)",
+    "asOf": "2026-12-25",
+    "source": "RotoWire tracker (rotowire lead 12/27 proposal)",
     "status": "live"
   },
   {
     "group": "RotoWire",
     "label": "MRR",
     "value": "$484K",
-    "meta": "DoD -$871 (-0.18%), 7-day -$3,284 (-0.7%), YoY -$1,342 (-0.3%). 7-day decline has widened three posts running",
-    "asOf": "2026-12-24",
-    "source": "RotoWire tracker (rotowire lead 12/26 proposal)",
+    "meta": "DoD -$418 (-0.09%), 7-day -$3,329 (-0.7%), YoY -$829 (-0.2%)",
+    "asOf": "2026-12-25",
+    "source": "RotoWire tracker (rotowire lead 12/27 proposal)",
     "status": "live"
   },
   {
@@ -2247,6 +2258,7 @@ const SDS_KPIS_META = {
     "status": "stale"
   }
 ];
+
 
 function escHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
