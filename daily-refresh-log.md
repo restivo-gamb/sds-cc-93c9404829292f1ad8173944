@@ -3796,3 +3796,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), mtime 12/18 00:58Z, nothing newer under gamb. Revenue Pulse untouched.
 - Creators: refreshed, generated_at 2026-12-27T12:34:14Z. Sat 12/26 scored 29 pts, 1 of 13 on target (Jim Coventry 12, analysis not yet run for that day). Note: the scoreboard reports "tweets 402" check errors on every creator, so counts may run low; reasons say so. Worth telling Brian S if it persists.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE and card names). Auto-push confirmed: 115732c pushed to main.
+
+## 2026-12-28
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open, 0 added, 0 dropped, 14 overflow. LEAD AGENTS DID NOT RUN: no proposals/2026-12-28 folder, so the queue was rebuilt from 12/27 (same 7 cards, ranking unchanged). Card facts are as of Sat 12/27; several due dates have passed.
+- Lead proposal files present: none for 12/28. Used 12/27: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent.
+- KPI tiles: 5 live, 3 stale, 6 pending (unchanged, no newer source). Mission Control still illustrative.
+- Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
+- Creators: the 12/28 pull (generated_at 2026-12-28T15:14Z) is an in-progress, mostly unscored morning (all zeros, "No posts today"), so DATA.creators carried forward from the 12/26 scoring and ingestedAt not bumped.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push: pending, checked below.
