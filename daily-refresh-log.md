@@ -3805,3 +3805,4 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
 - Creators: the 12/28 pull (generated_at 2026-12-28T15:14Z) is an in-progress, mostly unscored morning (all zeros, "No posts today"), so DATA.creators carried forward from the 12/26 scoring and ingestedAt not bumped.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push: pending, checked below.
+- Auto-push confirmed: 1aa3a70 pushed to main.
