@@ -3804,5 +3804,14 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: 5 live, 3 stale, 6 pending (unchanged, no newer source). Mission Control still illustrative.
 - Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
 - Creators: the 12/28 pull (generated_at 2026-12-28T15:14Z) is an in-progress, mostly unscored morning (all zeros, "No posts today"), so DATA.creators carried forward from the 12/26 scoring and ingestedAt not bumped.
-- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push: pending, checked below.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push confirmed: 08c3404 pushed to main.
 - Auto-push confirmed: 1aa3a70 pushed to main.
+
+## 2026-12-29
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty). decisions.json unchanged.
+- Queue: 7 open (all priority 1), 7 added on the page (holka-end, finance-fy27-gap-optic, oj-academy-offshore-signoff, oj-fy27-deck-open-link-staff-names, oj-paid-spend-dec-efficiency, rw-derek-dfs-data-feeds; rw-nick-pricing-399 carried), 6 dropped from the page (optic-marketing-sponsorship-owner resolved; optic-api-key-traffic-monahan watching; optic-timescale-db-unreachable not re-proposed; rw-2027-deck-personnel-slide-access, rw-derek-announce-monday-leads and sds-theo-probation moved to overflow on rank), 12 overflow in queue-state.json. All 18 proposed cards passed the quality gate. Eleven older overflow ids were closed (resolved, moved or not re-proposed), see queue-state.json closed.
+- Lead proposal files present (12/29): finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent. Ignored superseded finance.first-pass.json.bak and partnerships.first-pass.json.bak.
+- KPI tiles: 6 live, 2 stale, 6 pending (14 tiles). OJ subs/MRR (12/28), OJ Blended CAC ($169 full-year deck figure, 12/28), RW subs/MRR (12/27) refreshed; Optic B2B Customers now 231 (stale, 11/30); Optic Pipeline stale (12/9); 4 SDS MBR tiles, RW Retention and Contracted ARR pending. Mission Control still illustrative.
+- Forecast scan: newest still (36), mtime 12/18 00:58Z, nothing newer under gamb. Revenue Pulse untouched.
+- Creators: fresh pull, generated_at 2026-12-29T12:33:01Z, scored Mon 12/28: 74 pts, 2 of 13 on target (Jim Coventry 11, Jeff Erickson 11); OddsJam and James Anderson had no posts. DATA.creators updated.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Pikkit, Holka, Reece, Academy). Auto-push confirmed: 08c3404 pushed to main.
