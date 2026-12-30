@@ -3815,3 +3815,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), mtime 12/18 00:58Z, nothing newer under gamb. Revenue Pulse untouched.
 - Creators: fresh pull, generated_at 2026-12-29T12:33:01Z, scored Mon 12/28: 74 pts, 2 of 13 on target (Jim Coventry 11, Jeff Erickson 11); OddsJam and James Anderson had no posts. DATA.creators updated.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Pikkit, Holka, Reece, Academy). Auto-push confirmed: 08c3404 pushed to main.
+
+## 2026-12-30
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
+- Queue: 7 open (same cards as 12/29), 0 added, 0 dropped, 12 overflow. LEAD AGENTS DID NOT RUN: no proposals/2026-12-30 folder, so the queue was carried from 12/29. Card facts are as of Tue 12/29; some due dates are now today or past.
+- Lead proposal files present: none for 12/30. Used 12/29: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent.
+- KPI tiles: 6 live, 2 stale, 6 pending (unchanged, no newer source). Mission Control still illustrative.
+- Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
+- Creators: 12/30 pull (generated_at 2026-12-30T14:01Z) is an unscored early morning, so DATA.creators carried forward from 12/28 scoring and ingestedAt not bumped.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push confirmed: de55fd4 pushed to main.
