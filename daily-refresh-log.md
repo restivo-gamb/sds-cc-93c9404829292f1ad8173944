@@ -3488,7 +3488,7 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: v34 file (34) unchanged since 11/25 ingest, no newer file in finance/ or __inbox. forecast.json untouched.
 - Creators: refreshed (generated_at 2026-11-28T12:33Z, scored Fri 11/27: 49 pts, 0 of 13 on target, 2 laggards). midTier includes 8-pt not-on-target creators, as in prior runs.
 - Encryption OK (✓ Encrypted), leak probe on index.html clean (0 hits), auto-push result: see next line.
-- Auto-push confirmed: 78dbfb3 pushed after the write.
+- 
 
 ## 2026-11-29
 - Decisions merged: 0 new (Chrome read OK, 25 found, latest is the 11/27 Kalshi/Gannett done; Google Form not set up). decisions.json unchanged.
@@ -3767,7 +3767,7 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Some md5 reads hit EDEADLK; skipped. Revenue Pulse untouched.
 - Creators: fresh pull, generated_at 2026-12-24T13:47:21Z. Scored window Wed 12/23: 55 pts, 2 of 13 on target (Clark Gary 17, Jim Coventry 10). 2 at zero (James Anderson, Nick Whalen). DATA.creators updated.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe on index.html clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink). Auto-push: see next check.
-- Auto-push confirmed: 60a8468 pushed to main.
+- 
 
 ## 2026-12-25
 - Decisions merged: 0 (Chrome localStorage read OK, 44 stored, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
@@ -3776,7 +3776,7 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: 5 live, 3 stale, 6 pending (14 tiles). Updated OJ subs/MRR (12/24), RW subs/MRR (12/23), Optic B2B Customers (268, stale 11/30) and Pipeline (stale 12/9).
 - Forecast scan: newest still (36), mtime 12/17 17:58 MST, nothing newer under gamb. Revenue Pulse untouched.
 - Creators: fresh pull, generated_at 2026-12-25T12:33:16Z. Scored Thu 12/24 (partly analyzed): 30 pts, 2 of 13 on target (Jim Coventry 12, Clark Gary 10). DATA.creators updated. WebFetch only summarizes, so the JSON was read via Chrome.
-- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Grandstand). Auto-push confirmed: 016890b pushed to main.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Grandstand). 
 - Note: a stray empty file agents/state/.wtest was left by a write test and cannot be deleted without delete permission. Safe to remove by hand.
 
 ## 2026-12-26
@@ -3786,7 +3786,7 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: OJ B2C Subs/MRR and RW Paid Subs/MRR refreshed from lead proposals (as of 12/24 to 12/25). Pending 5 (4 SDS MBR tiles, RW Retention) plus Contracted ARR; stale 3 (Blended CAC, Optic B2B Customers, Optic Pipeline). Mission Control still illustrative.
 - Forecast scan: no newer file than (36) (mtime 12/18 00:58Z, ingested v36 12/17). Unchanged.
 - Creators: refreshed, Fri 12/25 scored, 1 of 13 on target (Jim Coventry), generated_at 2026-12-26T12:33:35Z.
-- Validation ok. Encrypted ok. Leak probe clean (no DATA, QUEUE, names or figures in index.html). Auto-push confirmed: 10a19c7 pushed.
+- Validation ok. Encrypted ok. Leak probe clean (no DATA, QUEUE, names or figures in index.html). 
 
 ## 2026-12-27
 - Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty). decisions.json unchanged.
@@ -3795,7 +3795,7 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: 5 live, 3 stale, 6 pending (14 tiles). OJ subs/MRR (12/26), OJ Trial to Paid (10.9%, 12/26) and RW subs/MRR (12/25) refreshed from the lead proposals. Mission Control still illustrative.
 - Forecast scan: newest still (36), mtime 12/18 00:58Z, nothing newer under gamb. Revenue Pulse untouched.
 - Creators: refreshed, generated_at 2026-12-27T12:34:14Z. Sat 12/26 scored 29 pts, 1 of 13 on target (Jim Coventry 12, analysis not yet run for that day). Note: the scoreboard reports "tweets 402" check errors on every creator, so counts may run low; reasons say so. Worth telling Brian S if it persists.
-- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE and card names). Auto-push confirmed: 115732c pushed to main.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE and card names). 
 
 ## 2026-12-28
 - Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
@@ -3804,8 +3804,8 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: 5 live, 3 stale, 6 pending (unchanged, no newer source). Mission Control still illustrative.
 - Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
 - Creators: the 12/28 pull (generated_at 2026-12-28T15:14Z) is an in-progress, mostly unscored morning (all zeros, "No posts today"), so DATA.creators carried forward from the 12/26 scoring and ingestedAt not bumped.
-- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push confirmed: 08c3404 pushed to main.
-- Auto-push confirmed: 1aa3a70 pushed to main.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. 
+- 
 
 ## 2026-12-29
 - Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty). decisions.json unchanged.
@@ -3814,7 +3814,7 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: 6 live, 2 stale, 6 pending (14 tiles). OJ subs/MRR (12/28), OJ Blended CAC ($169 full-year deck figure, 12/28), RW subs/MRR (12/27) refreshed; Optic B2B Customers now 231 (stale, 11/30); Optic Pipeline stale (12/9); 4 SDS MBR tiles, RW Retention and Contracted ARR pending. Mission Control still illustrative.
 - Forecast scan: newest still (36), mtime 12/18 00:58Z, nothing newer under gamb. Revenue Pulse untouched.
 - Creators: fresh pull, generated_at 2026-12-29T12:33:01Z, scored Mon 12/28: 74 pts, 2 of 13 on target (Jim Coventry 11, Jeff Erickson 11); OddsJam and James Anderson had no posts. DATA.creators updated.
-- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Pikkit, Holka, Reece, Academy). Auto-push confirmed: 08c3404 pushed to main.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean (0 hits for const DATA, const QUEUE, Kalshi, Coventry, FanDuel, Theo, Sam Hill, Jeremy, Chainlink, Pikkit, Holka, Reece, Academy). 
 
 ## 2026-12-30
 - Decisions merged: 0 (Chrome localStorage read OK, 44 found, latest Mon 12/14 02:26Z; Google Form not set up). decisions.json unchanged.
@@ -3823,13 +3823,14 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - KPI tiles: 6 live, 2 stale, 6 pending (unchanged, no newer source). Mission Control still illustrative.
 - Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
 - Creators: 12/30 pull (generated_at 2026-12-30T14:01Z) is an unscored early morning, so DATA.creators carried forward from 12/28 scoring and ingestedAt not bumped.
-- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push confirmed: de55fd4 pushed to main.
+- Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. 
 
 ## 2026-12-31
 - Decisions merged: 0 (Chrome localStorage read OK, 44 found, 0 new, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty).
-- Queue: 7 open / 6 added vs last page (rw-2027-deck-personnel-slide-access, finance-ramp-yearend-approvals, oj-cs-reduction-line-team-doc, optic-switcher-mts-lite-date, rw-derek-amplify-seeding, plus holka and oj-fy27-deck-open-link-staff-names carried) / 5 dropped (oj-academy-offshore-signoff, rw-derek-dfs-data-feeds, rw-nick-pricing-399-refund-terms resolved by leads; finance-fy27-gap-optic and oj-paid-spend-dec-efficiency moved to overflow) / 17 in overflow. Merged duplicates: Pikkit creator program (OJ + Partnerships), Stats Perform soccer (SDS + Optic). The 4casters 4cx shutdown FYI (due today) is in overflow under the 7-card cap.
+- Queue: 7 open / 5 added vs last page (rw-2027-deck-personnel-slide-access, finance-ramp-yearend-approvals, oj-cs-reduction-line-team-doc, optic-switcher-mts-lite-date, rw-derek-amplify-seeding; holka and oj-fy27-deck-open-link-staff-names carried) / 5 dropped (oj-academy-offshore-signoff, rw-derek-dfs-data-feeds, rw-nick-pricing-399-refund-terms resolved by leads; finance-fy27-gap-optic and oj-paid-spend-dec-efficiency moved to overflow) / 17 in overflow. Merged duplicates: Pikkit creator program (OJ + Partnerships), Stats Perform soccer (SDS + Optic). The 4casters 4cx shutdown FYI (due today) is in overflow under the 7-card cap.
 - Lead proposals present 12/31: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent.
 - SDS KPIs: 6 live / 2 stale / 6 pending (14 tiles). Mission Control still treated as illustrative.
 - Forecast scan: no file newer than v36 (md5 8e73f160... unchanged, 2026 SDS Revenue & Forecasting (36).xlsx). Revenue Pulse unchanged.
 - Creators: refreshed from API generated_at 2026-12-31T12:34:17Z, scoring day Wed 12/30 (3 on target, 70 pts total; 13 creators).
 - Validation OK; encrypted OK; leak probe clean (no const DATA, const QUEUE, names).
+- Auto-push: confirmed, main 70311b6..94687b2 at 12:36Z.
