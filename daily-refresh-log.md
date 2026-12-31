@@ -3824,3 +3824,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), mtime 12/18 00:58Z. Revenue Pulse untouched.
 - Creators: 12/30 pull (generated_at 2026-12-30T14:01Z) is an unscored early morning, so DATA.creators carried forward from 12/28 scoring and ingestedAt not bumped.
 - Validation ok. Encryption OK (✓ Encrypted). Leak probe clean. Auto-push confirmed: de55fd4 pushed to main.
+
+## 2026-12-31
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, 0 new, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty).
+- Queue: 7 open / 6 added vs last page (rw-2027-deck-personnel-slide-access, finance-ramp-yearend-approvals, oj-cs-reduction-line-team-doc, optic-switcher-mts-lite-date, rw-derek-amplify-seeding, plus holka and oj-fy27-deck-open-link-staff-names carried) / 5 dropped (oj-academy-offshore-signoff, rw-derek-dfs-data-feeds, rw-nick-pricing-399-refund-terms resolved by leads; finance-fy27-gap-optic and oj-paid-spend-dec-efficiency moved to overflow) / 17 in overflow. Merged duplicates: Pikkit creator program (OJ + Partnerships), Stats Perform soccer (SDS + Optic). The 4casters 4cx shutdown FYI (due today) is in overflow under the 7-card cap.
+- Lead proposals present 12/31: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent.
+- SDS KPIs: 6 live / 2 stale / 6 pending (14 tiles). Mission Control still treated as illustrative.
+- Forecast scan: no file newer than v36 (md5 8e73f160... unchanged, 2026 SDS Revenue & Forecasting (36).xlsx). Revenue Pulse unchanged.
+- Creators: refreshed from API generated_at 2026-12-31T12:34:17Z, scoring day Wed 12/30 (3 on target, 70 pts total; 13 creators).
+- Validation OK; encrypted OK; leak probe clean (no const DATA, const QUEUE, names).
