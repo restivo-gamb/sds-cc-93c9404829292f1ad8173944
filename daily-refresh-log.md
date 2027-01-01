@@ -3834,3 +3834,12 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Creators: refreshed from API generated_at 2026-12-31T12:34:17Z, scoring day Wed 12/30 (3 on target, 70 pts total; 13 creators).
 - Validation OK; encrypted OK; leak probe clean (no const DATA, const QUEUE, names).
 - Auto-push: confirmed, main 70311b6..94687b2 at 12:36Z.
+
+## 2027-01-01
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, 0 new, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty).
+- Queue: 7 open / 0 added / 0 dropped / 17 in overflow. Lead agents did not run for Fri 1/1 (no proposals/2027-01-01 folder), so the queue is carried from the Thu 12/31 proposals and flagged in QUEUE_META.writtenBy. nightsShown bumped in queue-state.json. Note: due dates on several cards (4casters FYI, Pikkit/Pranav, ramp year-end) have passed; leads have not confirmed resolution.
+- Lead proposal files present: none for 1/1. Used 12/31: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds (finance-mbr absent).
+- SDS KPIs: 6 live / 2 stale / 6 pending (14 tiles), values unchanged; no live tile older than 14 days. Mission Control still treated as illustrative.
+- Forecast scan: newest still (36), md5 8e73f160... unchanged. Revenue Pulse untouched.
+- Creators: refreshed from API generated_at 2027-01-01T13:42:32Z. Today (1/1) is unscored, so DATA.creators shows scoring day Thu 12/31 from each creator's history (3 on target, 65 pts total; 13 creators). Per-day reasons are not in the API, so card text states points and target status only.
+- Validation OK; encrypted OK (✓ Encrypted); leak probe clean (no const DATA, const QUEUE, names).
