@@ -1028,7 +1028,7 @@
             <span>|</span>
             <span>17 pods &middot; 113 people</span>
             <span>|</span>
-            <span id="lastUpdated">Updated: Jan 01, 2027</span>
+            <span id="lastUpdated">Updated: Jan 02, 2027</span>
         </div>
     </div>
 
@@ -1829,19 +1829,19 @@ const DATA = {
 //   owner, due (YYYY-MM-DD), firstSeen (YYYY-MM-DD)
 //   draft     optional {channel, text} — a message the agent prepared for Matt to send himself (shown with Copy)
 const QUEUE_META = {
-  "writtenAt": "2027-01-01T06:45:00-07:00",
-  "writtenBy": "Chief of staff 5:30 refresh (lead agents did not run; carried from 12/31)",
-  "sources": "Lead agents did not run for Fri 1/1 (no proposals folder), so the queue is carried from the Thu 12/31 proposals (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds; finance-mbr absent). Decisions: Chrome localStorage read OK, 44 found, 0 new (latest Mon 12/14 02:26Z); Google Form not set up. 17 cards remain in overflow, including the 4casters key shutdown FYI that closed 12/31."
-};
+  "writtenAt": "2027-01-02T05:40:00-07:00",
+  "writtenBy": "Chief of staff 5:30 refresh",
+  "sources": "Lead proposals for Sat 1/2 (finance, oddsjam, optic, optic-product, partnerships, rotowire, sds; finance-mbr absent). Decisions: Chrome localStorage read OK, 44 found, 0 new (latest Mon 12/14 02:26Z); Google Form not set up. Cap of 7 open cards, all seven are priority 1; 9 priority 2 cards with card text wait in overflow, plus 8 more items the leads still list as open. Dropped: optic-switcher-mts-lite-date (Vincenzo 12/31 said the switcher is in dev, so the date conflict is moot)."
+}};
 const QUEUE = [
   {
     "id": "partnerships-holka-end-partnership-dec",
     "lead": "partnerships",
     "loop": "approve",
     "priority": 1,
-    "title": "Holka: no sign he has been told the partnership is ending (due Mon 12/28)",
-    "problem": "You told Tyler on Tue 12/22 you would end it the Monday after Christmas. On Mon 12/28 Brian counted another $5k of savings once Joe Holka has been spoken to. No message saying he has been told was found in Slack through early Thu 12/31. A call, text or email would not show.",
-    "recommendation": "Settle today, the last day of the year, who tells Holka, you or Tyler. Check the notice terms, send the note, then have Tyler retire the code and page.",
+    "title": "Holka: still no sign he has been told the partnership is ending (was due Mon 12/28)",
+    "problem": "You told Tyler on Tue 12/22 you would end it the Monday after Christmas. On Mon 12/28 Brian counted another $5k of savings once Joe Holka has been spoken to. No message saying he has been told was found in Slack through early Sat 1/2. Your 1/1 assistant brief also lists it as unconfirmed. A call, text or email would not show.",
+    "recommendation": "On Mon 1/4, settle who tells Holka, you or Tyler. Check the notice terms, send the note, then have Tyler retire the code and page.",
     "where": [
       {
         "label": "Brian 12/28: $5k Holka saving once spoken to",
@@ -1850,12 +1850,16 @@ const QUEUE = [
       {
         "label": "Your DM with Tyler 12/22: cut him the Monday after",
         "url": "https://gdcgroup.slack.com/archives/D08G1BJSZ2R/p1797964431907719"
+      },
+      {
+        "label": "1/1 daily brief: end not confirmed",
+        "url": "https://gdcgroup.slack.com/archives/D0AMG6HK6DQ/p1798819223893859"
       }
     ],
     "evidence": [
       "Brian 12/28: \"another 5k (Joe Holka - once spoken to)\"",
       "Matt 12/22: \"i’ll let him have his christmas and cut him the monday after\"",
-      "Slack search for Holka and the Tyler DM, checked early Thu 12/31: no notice or confirmation"
+      "Tyler DM: no messages from Fri 1/1 6:45am to early Sat 1/2"
     ],
     "alternatives": [
       "Ask Tyler to tell him",
@@ -1863,13 +1867,13 @@ const QUEUE = [
     ],
     "risk": "low",
     "reversible": false,
-    "authorizes": "Nothing is sent for you. Agents change no code, coupon or payment.",
+    "authorizes": "Nothing is sent for you. Agents change no code, coupon, page or payment.",
     "owner": "Matt Restivo",
     "due": "2026-12-28",
     "firstSeen": "2026-12-25",
     "draft": {
       "channel": "DM with Tyler Wisnewski",
-      "text": "did joe holka get the wrap up yet? brian's counting the 5k. if not, can you or i get it to him today"
+      "text": "did joe holka get the wrap up yet? brian's counting the 5k. if not, can you or i get it to him monday"
     }
   },
   {
@@ -1877,9 +1881,9 @@ const QUEUE = [
     "lead": "rotowire",
     "loop": "decide",
     "priority": 1,
-    "title": "The RotoWire 2027 deck's confidential personnel slide is editable by Theo, Derek and Charlie Graham",
-    "problem": "Checked Thu 12/31 at 3am: the slide marked highly confidential is still in the deck. Derek (personal Gmail) and Theo (work and personal Gmail) are still editors, and so is charlie@secondcoffee.xyz, the outside contractor you asked McKinzey to contract on 12/18. I do not know when he was added. The file's modified time moved to Wed 12/30 8:10pm with no new content revision, which would fit a sharing change, but I cannot confirm that. I cannot tell who has opened the slide. Derek starts Fri 1/1.",
-    "recommendation": "Today, move the personnel slide into a separate file for you and Tim. If Theo, Derek and Charlie should not have seen it, also remove their editor access to this file so they cannot open version history.",
+    "title": "The RotoWire 2027 deck's confidential personnel slide is still editable by Theo, Derek and Charlie Graham",
+    "problem": "Checked Sat 1/2: the slide marked highly confidential is still in the deck. Derek (personal Gmail), Theo (work and personal Gmail) and charlie@secondcoffee.xyz are still editors. Nick, K.J. and Kenneth Giles can also edit. The last content revision is Mon 12/28. Derek started Friday. I cannot tell who has opened the slide.",
+    "recommendation": "Move the personnel slide into a separate file for you and Tim. If Theo, Derek and Charlie should not have seen it, also remove their editor access so they cannot open version history.",
     "where": [
       {
         "label": "RotoWire Consumer 2027 deck",
@@ -1891,12 +1895,12 @@ const QUEUE = [
       }
     ],
     "evidence": [
-      "Drive permissions Thu 12/31: charlie@secondcoffee.xyz writer, dfarnsworth5 (Gmail) writer, theogremminger (Gmail) writer, theo.gremminger writer",
-      "Deck text read Thu 12/31 still contains the slide marked 'HIGHLY CONFIDENTIAL'",
-      "Drive revisions: last content revision Mon 12/28 9:45pm MST; file modified time Wed 12/30 8:10pm MST"
+      "Drive permissions Sat 1/2: charlie@secondcoffee.xyz, dfarnsworth5 (Gmail), theogremminger (Gmail) and theo.gremminger are all writers",
+      "Deck text Sat 1/2 still has the 'PERSONNEL' slide marked 'HIGHLY CONFIDENTIAL'",
+      "Drive revisions: latest Mon 12/28 9:45pm MST"
     ],
     "alternatives": [
-      "Leave access as is if all three are meant to see it, and mark this done",
+      "Leave access as is if everyone on it is meant to see it, and mark this done",
       "Set them to commenter after removing the slide"
     ],
     "risk": "high",
@@ -1907,88 +1911,13 @@ const QUEUE = [
     "firstSeen": "2026-12-24"
   },
   {
-    "id": "oj-fy27-deck-open-link-staff-names",
-    "lead": "oddsjam",
-    "loop": "approve",
-    "priority": 1,
-    "title": "Your OJ FY27 deck still names staff for likely cuts and anyone with the link can open it",
-    "problem": "You edited '2027 FY Plan - OJ' Wed 12/30 evening and posted slide links to Randall and Brian. The Resources slide still names individual people as likely reductions, and sharing is still anyone with the link, as commenter. Jeremy, Nigel and Randall have commented, so it is circulating.",
-    "recommendation": "Today, move the names to a private doc and turn off link sharing. Check version history too.",
-    "where": [
-      {
-        "label": "2027 FY Plan - OJ (Resources slide)",
-        "url": "https://docs.google.com/presentation/d/1ulbGSIWRBy8ISHboz0zY4CnpF5zmPAI4BjQUl2wbpc0/edit"
-      },
-      {
-        "label": "You send the deck link to Randall and Brian, Wed 12/30",
-        "url": "https://gdcgroup.slack.com/archives/C0AAFEFUU9X/p1798685155735869"
-      }
-    ],
-    "evidence": [
-      "Drive permissions checked Thu 12/31: 'anyoneWithLink', role 'commenter'",
-      "Deck text read Thu 12/31: Resources slide still lists named individuals (names not repeated here)",
-      "Drive: modified 2026-12-31 03:10 UTC by you"
-    ],
-    "alternatives": [
-      "Restrict the file to named people who are allowed to see the slide"
-    ],
-    "risk": "high",
-    "reversible": true,
-    "authorizes": "Nothing is changed for you. You change sharing and the slide yourself.",
-    "owner": "Matt Restivo",
-    "due": "2026-12-31",
-    "firstSeen": "2026-12-29"
-  },
-  {
-    "id": "finance-ramp-yearend-approvals",
-    "lead": "finance",
-    "loop": "unblock",
-    "priority": 1,
-    "title": "Year ends today: no sign in Slack that the Pikkit $7,500 bill got your Ramp approval",
-    "problem": "The last Ramp message for Pikkit invoice 2459 ($7,500, 'Partnerships November', sent Mon 12/28) reads 'Require Matt Restivo'. It was due on the card Wed 12/30 and no newer Pikkit message has arrived. Another approver follows you, and the year closes today, Thu 12/31. Ramp also asked you for two receipts: $1,999 Dromo (Fri 12/25) and $272.17 LinkedIn (Tue 12/29). Vincenzo wrote on Wed 12/30 that a company card was locked that day for missing receipts. He did not say which card. This bill is separate from the new Pikkit creator plan Brian proposed last night.",
-    "recommendation": "Open Ramp this morning: approve the Pikkit bill and attach the two receipts.",
-    "where": [
-      {
-        "label": "Ramp: Pikkit $7,500 bill",
-        "url": "https://gdcgroup.slack.com/archives/D0BE7FK4K89/p1798470904657329"
-      },
-      {
-        "label": "Ramp: Dromo receipt, 12/25",
-        "url": "https://gdcgroup.slack.com/archives/D0BE7FK4K89/p1798235008629449"
-      },
-      {
-        "label": "Ramp: LinkedIn receipt, 12/29",
-        "url": "https://gdcgroup.slack.com/archives/D0BE7FK4K89/p1798575196460369"
-      },
-      {
-        "label": "Vincenzo: card locked, 12/30",
-        "url": "https://gdcgroup.slack.com/archives/D0871Q0BQUX/p1798661778245289"
-      }
-    ],
-    "evidence": [
-      "Ramp DM, 12/28: '2. Require Matt Restivo' on Pikkit $7,500.00; no later Pikkit message as of Thu 12/31 03:10 MT",
-      "Ramp 12/25: 'Please send a photo of the receipt for the $1,999 Dromo charge here.'",
-      "Ramp 12/29: 'Please send a photo of the receipt for the $272.17 LinkedIn charge here.'",
-      "Vincenzo 12/30: 'the card got locked today for missing receipts'"
-    ],
-    "alternatives": [
-      "If you already approved it on the Ramp site, mark this done"
-    ],
-    "risk": "low",
-    "reversible": false,
-    "authorizes": "Nothing is approved, paid or sent for you. You act in Ramp.",
-    "owner": "Matt Restivo",
-    "due": "2026-12-31",
-    "firstSeen": "2026-12-28"
-  },
-  {
     "id": "oj-cs-reduction-line-team-doc",
     "lead": "oddsjam",
     "loop": "join",
     "priority": 1,
     "title": "Randall wants to talk with you or Brian about CS positions, and the line about cutting CS staff is still in a team doc",
     "problem": "On Wed 12/30 at 7:54pm MT Randall told you and Brian he had a conversation that day about positions and the future, and asked to speak with one of you in the next few days. You acknowledged it and no time was set in that thread. The line about cutting CS staff under his name in Brian's Growth Priorities doc is still there: the doc has not changed since Tue 12/29 and anyone with the link can still edit it.",
-    "recommendation": "Offer Randall a time today or Mon 1/4, and ask him in the same message to take the line out of the shared doc before then.",
+    "recommendation": "Offer Randall a time by Mon 1/4, and ask him in the same message to take the line out of the shared doc before then.",
     "where": [
       {
         "label": "Randall asks for a conversation, Wed 12/30",
@@ -2002,7 +1931,8 @@ const QUEUE = [
     "evidence": [
       "Randall, group DM 12/30: asks to speak with you or Brian 'at some point in the next few days' about positions",
       "Drive checked Thu 12/31: last modified 2026-12-29 23:00 UTC; permission 'anyoneWithLink', role 'writer'",
-      "The 12/27-1/2 section still carries the CS staffing line (not quoted here)"
+      "The 12/27-1/2 section still carries the CS staffing line (not quoted here)",
+      "Sat 1/2 check: Growth Priorities not modified since Tue 12/29 and 'anyoneWithLink' is still 'writer' (https://docs.google.com/document/d/1P1wYHPpdoNunfdUU3vUuw8-6-oXPlYjGIhuTim31oAk/edit). No new message in the Randall group DM since Wed 12/30."
     ],
     "alternatives": [
       "Have Brian take the conversation",
@@ -2021,95 +1951,171 @@ const QUEUE = [
     }
   },
   {
-    "id": "optic-switcher-mts-lite-date",
-    "lead": "optic",
-    "loop": "decide",
+    "id": "oj-fy27-deck-open-link-staff-names",
+    "lead": "oddsjam",
+    "loop": "approve",
     "priority": 1,
-    "title": "Switcher: Vincenzo says it rolls out tomorrow (Fri 1/1), Ahti says clients get it the second week of January",
-    "problem": "You asked for a date on Tue 12/29. Ahti said it is mostly built in dev, needs testing, the developer is off next week, and clients should get it the second week of January. Vincenzo said it rolls out this Friday, which is now tomorrow. Ryan told you he trusts Ahti's timeline more. No new Switcher message from Ahti or Vincenzo was seen since. The Dec 30 draft of the Optic 2027 deck says Switcher is still in dev, proposes Jan 31 for production, and says to move the MTS start date if that is missed.",
-    "recommendation": "Today, tell Vincenzo and Ahti to agree one date, and do not swap the production algo on Friday unless both say testing is done.",
+    "title": "Your OJ FY27 deck that names staff for likely cuts is still open by link, and an outside contractor can still edit it",
+    "problem": "This is a day past its Fri 1/1 date. As of early Sat 1/2, the Resources slide in '2027 FY Plan - OJ' still names individual people as likely reductions. Sharing is still anyone with the link, as commenter. charlie@secondcoffee.xyz (Charlie Graham) still has edit access, and the file was last modified under that account on Thu 12/31 at 6:16pm MT. I have not seen confirmation that his contract or NDA is signed. Editors can also see version history, so deleting the names from the slide is not enough.",
+    "recommendation": "Today, turn off link sharing and remove Charlie's access (or confirm his NDA is signed and that you want him to see that slide). Move the names to a private doc. If others need the deck, give them a fresh copy without the old version history.",
     "where": [
       {
-        "label": "Ahti: second week of January, Tue 12/29 07:50",
-        "url": "https://gdcgroup.slack.com/archives/C0C16R13ZQF/p1798555828621869"
+        "label": "2027 FY Plan - OJ (Resources slide, sharing, version history)",
+        "url": "https://docs.google.com/presentation/d/1ulbGSIWRBy8ISHboz0zY4CnpF5zmPAI4BjQUl2wbpc0/edit"
       },
       {
-        "label": "Vincenzo: this Friday, #vrr, Tue 12/29 15:46",
-        "url": "https://gdcgroup.slack.com/archives/C08MN1GCX3N/p1798584374198659"
-      },
-      {
-        "label": "Ryan's advice, DM, Tue 12/29 23:19",
-        "url": "https://gdcgroup.slack.com/archives/D086SMXAR0X/p1798611557457549"
-      },
-      {
-        "label": "2027 Plan - Optic deck",
-        "url": "https://docs.google.com/presentation/d/1Fnaaekz9YeFj18kyfm6kiZ2hsdOF6fQdXntoiVDauS8/edit"
+        "label": "Your contract request for Charlie, Fri 12/18",
+        "url": "https://gdcgroup.slack.com/archives/D08D8PHAJP8/p1797630903906239"
       }
     ],
     "evidence": [
-      "Ahti 12/29 07:50: 'It's mostly built dev and needs testing... make it available for clients on the second week of January'",
-      "Vincenzo 12/29 15:46, on when Switcher rolls out: 'This Friday'",
-      "Ryan 12/29 23:19: 'tbh i trust ahti timeline more than Vs'",
-      "2027 Plan - Optic, Dec 30 draft: 'Optic Switcher... In production Jan 31*... Move the MTS start date'"
+      "Drive permissions checked Sat 1/2: 'anyoneWithLink' is 'commenter'; charlie@secondcoffee.xyz is 'writer'",
+      "Drive metadata Sat 1/2: last modified by 'charlie', 2027-01-01 01:16 UTC (Thu 12/31 6:16pm MT)",
+      "Deck text read Sat 1/2: Resources slide still lists named individuals (names not repeated here)"
     ],
     "alternatives": [
-      "Let Vincenzo ship Friday to dev or a shadow run only, with client availability in the second week of January",
-      "Ship Friday if Vincenzo confirms testing is complete and there is a rollback"
+      "Restrict the file to named people who are allowed to see the slide",
+      "Leave Charlie as editor on a copy that has no staffing slide"
     ],
-    "risk": "medium",
+    "risk": "high",
     "reversible": true,
-    "authorizes": "Nothing is sent for you.",
-    "owner": "Ahti Lepanurm and Vincenzo Ampolo",
-    "due": "2026-12-31",
-    "firstSeen": "2026-12-28",
-    "draft": {
-      "channel": "#vrr thread with Vincenzo",
-      "text": "v, ahti is saying second week of jan for clients, needs testing first. is friday a prod swap? can you two agree one date. i'd rather not replace the algo til you're both confident"
-    }
+    "authorizes": "Nothing is changed or sent for you. You change sharing and the slide yourself.",
+    "owner": "Matt Restivo",
+    "due": "2027-01-01",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "rw-derek-amplify-seeding",
     "lead": "rotowire",
     "loop": "reply",
     "priority": 1,
-    "title": "You told Theo you would ask Levitan, Jennings and Davidow to amplify Derek's announcement tomorrow",
-    "problem": "Derek's announcement goes out Fri 1/1. On Tue 12/29 you told Theo you would line up Levitan, Jennings, Davidow and others, with friends quote tweeting Sat 1/2. I found no outreach from you in Slack. You may have done it by text or X, which I cannot see. Thu 12/31 is the last day to ask ahead of the announcement.",
-    "recommendation": "Send your three asks today, asking them to quote tweet on Saturday 1/2.",
+    "title": "Derek's post is up: send Jennings and Levitan the link to quote today",
+    "problem": "The main @RotoWire announcement went up Fri 1/1 about 3:22pm. On Thu 12/31 you said you were talking to Jennings, Levitan and a few others, and Lauren said they should quote that main post. The plan was Saturday 1/2, which is today. I cannot see texts or X, so I do not know if you have sent it. I saw no message confirming ELITE100 works at checkout.",
+    "recommendation": "Text them the main post link this morning. Ask Steve to test ELITE100 at checkout first.",
     "where": [
       {
-        "label": "Your ask to Theo",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1798589808643779"
+        "label": "Main @RotoWire post",
+        "url": "https://x.com/RotoWire/status/2139124855576342684"
       },
       {
-        "label": "Friday internal, Saturday friends",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1798592483237789"
+        "label": "Lauren: link shared with the launch group",
+        "url": "https://gdcgroup.slack.com/archives/C0D0Q7Q7WP8/p1798842178415059"
       },
       {
-        "label": "Theo's list",
-        "url": "https://gdcgroup.slack.com/archives/D0BDQHUJQ0J/p1798592487259549"
+        "label": "Lauren: quote the main post",
+        "url": "https://gdcgroup.slack.com/archives/C0D0Q7Q7WP8/p1798752726300559?thread_ts=1798747755.747709&cid=C0D0Q7Q7WP8"
       }
     ],
     "evidence": [
-      "Matt Tue 12/29: 'i'll do the same with levitan jennings davidow etc etc'",
-      "Matt Tue 12/29: 'and we ask all our friends to amplify sat 1/2'",
-      "Tim Wed 12/30 on the launch emails: 'We want those to all be set to go out Friday.'"
+      "Lauren Thu 12/31: 'the main X post is the one for Levitan and Jennings to QT. It has the code and pricing link in it'",
+      "Lauren Fri 1/1 3:22pm posted the live link in the launch group DM",
+      "Matt Thu 12/31: 'talking to jennings and levitan and a few other folks'"
     ],
     "alternatives": [
-      "Mark done if you already asked by text",
-      "Leave all amplification to Theo and Lauren"
+      "Mark done if they already have the link"
     ],
     "risk": "low",
     "reversible": true,
     "authorizes": "Nothing is sent for you.",
     "owner": "Matt Restivo",
-    "due": "2026-12-31",
+    "due": "2027-01-02",
     "firstSeen": "2026-12-30",
     "draft": {
-      "channel": "Text to Levitan, Jennings, Davidow (send yourself)",
-      "text": "we hired farnsworth to run dfs at rotowire, announcing friday (keep it quiet til then). would u quote tweet it saturday? would mean a lot"
+      "channel": "Text to Jennings, Levitan and others (send yourself)",
+      "text": "farnsworth announcement is up: https://x.com/RotoWire/status/2139124855576342684 . would u quote tweet it today? would mean a lot"
+    }
+  },
+  {
+    "id": "rw-switch-plans-dead-link",
+    "lead": "rotowire",
+    "loop": "unblock",
+    "priority": 1,
+    "title": "Switching plans from the account page has a ticket but no confirmed fix, and the Elite launch is live",
+    "problem": "Bryan reported on Thu 12/31 that the switch plans link on account pages goes to a dead link. Nick replied Fri 1/1 9:55am with ticket RD-8724. I found no message saying it is fixed. I did not open the ticket or test the link. The announcement went out Friday, so subscribers who try to move to Elite from their account page may not be able to. Derek said Friday that Nick is out until Monday 1/4.",
+    "recommendation": "Ask Kurt today whether the switch plans link works, since Nick is out until Monday.",
+    "where": [
+      {
+        "label": "Bryan's report and Nick's ticket reply",
+        "url": "https://gdcgroup.slack.com/archives/C0ATJL2MPAM/p1798745369635929"
+      },
+      {
+        "label": "RD-8724",
+        "url": "https://gdcgroup.atlassian.net/browse/RD-8724"
+      },
+      {
+        "label": "Derek: Nick is out until Monday",
+        "url": "https://gdcgroup.slack.com/archives/C0D0Q7Q7WP8/p1798818057304419"
+      }
+    ],
+    "evidence": [
+      "Bryan Thu 12/31: 'the ability to switch plans on account pages goes to a dead link since we updated the subs'",
+      "Nick Fri 1/1 reply is the RD-8724 ticket link only",
+      "Derek Fri 1/1: 'he's out of the office until Monday'"
+    ],
+    "alternatives": [
+      "Have support switch plans by hand until Monday",
+      "Mark done if you know it is fixed"
+    ],
+    "risk": "medium",
+    "reversible": true,
+    "authorizes": "Nothing is sent for you.",
+    "owner": "Nick Piovano (Kurt Kroll as cover)",
+    "due": "2027-01-02",
+    "firstSeen": "2027-01-01",
+    "draft": {
+      "channel": "DM to Kurt Kroll",
+      "text": "kurt, is the switch plans link on account pages working now? nick logged rd-8724 fri and i haven't seen a fix note. with the derek launch live i don't want upgrades hitting a dead end"
+    }
+  },
+  {
+    "id": "partnerships-gan-google-manual-action-jan",
+    "lead": "partnerships",
+    "loop": "join",
+    "priority": 1,
+    "title": "Gannett: Google penalized prediction-market pages and our publishing there is stopped until Monday's call",
+    "problem": "On Fri 1/1 Google applied site reputation manual actions to Gannett sites. Gannett says six areas were flagged: Chiefs Wire, Golfweek, The Oklahoman, El Paso Times, Palm Beach Post and casino content on Cowboys Wire. Gannett asked us to stop prediction-market publishing on every site until the Monday call, and to confirm the same day that our own teams had stopped. Jamie put January revenue at risk at $100k to $125k (about 90% of prediction-market revenue on this partnership, at December's run rate). That estimate was made before the stop widened to all sites. Michael Kates said nothing is scheduled. Slack does not show whether the confirmation went back to Gannett. You are in the group DM and have not posted there.",
+    "recommendation": "Join the Monday 1/4 game plan call Jamie is setting up (before the 12 ET Gannett editorial call). Before then, check with Jamie that Gannett got the confirmation it asked for on Friday and that our legal side has seen the request.",
+    "where": [
+      {
+        "label": "Jamie 1/1: Google manual action notice from Gannett",
+        "url": "https://gdcgroup.slack.com/archives/C0D1LT42NKE/p1798813139660019"
+      },
+      {
+        "label": "Jamie 1/1: $100k to $125k January exposure",
+        "url": "https://gdcgroup.slack.com/archives/C0D1LT42NKE/p1798821902669079"
+      },
+      {
+        "label": "Jamie 1/1: Gannett asks us to confirm the stop",
+        "url": "https://gdcgroup.slack.com/archives/C0D1LT42NKE/p1798836467713689"
+      },
+      {
+        "label": "Jamie 1/1: Monday game plan call",
+        "url": "https://gdcgroup.slack.com/archives/C0D1LT42NKE/p1798828447065599"
+      }
+    ],
+    "evidence": [
+      "Jamie 1/1: \"the revenue exposure here is $100k-$125k in Jan. Essentially 90% of our prediction markets revenue for the partnership.\"",
+      "Jamie 1/1: \"they want us to stop doing PM on *any* site until we speak on Monday\"",
+      "Mike Kates 1/1 1:51pm: \"We can do that. Nothing is scheduled.\"",
+      "Mike Kates 1/1 1:56pm asks Jamie whether Gannett has no-indexed the Cowboys Wire content; no reply in the DM through early Sat 1/2",
+      "Jamie 1/1: \"We are going to do a Monday AM game plan call\""
+    ],
+    "alternatives": [
+      "Let Jamie and Craig run Monday and ask for a written plan and revised revenue number after it",
+      "Ask Michael Stein to look at the confirmation wording before Monday"
+    ],
+    "risk": "high",
+    "reversible": false,
+    "authorizes": "Nothing is sent for you. Agents publish, unpublish and no-index nothing.",
+    "owner": "Jamie Mulligan",
+    "due": "2027-01-04",
+    "firstSeen": "2027-01-02",
+    "draft": {
+      "channel": "DM with Jamie Mulligan",
+      "text": "did gannett get the confirmation they wanted yesterday? has anyone on legal seen it? add me to the monday am call"
     }
   }
-];
+]];
 
 // Where decisions go besides this device. Until formAction is set, decisions stay in this browser only
 // and the chief of staff reads them from Matt's Chrome. Setup: agents/DECISIONS-SETUP.md.
@@ -2123,9 +2129,9 @@ const QUEUE_SINK = {
 // ═══════════════════════════════════════════════════
 // status: "live" (sourced this week) · "stale" (real but older than 14 days) · "pending" (no source wired yet)
 const SDS_KPIS_META = {
-  "updatedAt": "2027-01-01T06:45:00-07:00",
+  "updatedAt": "2027-01-02T05:40:00-07:00",
   "missionControl": "https://claude.ai/artifact/EV5N5AtfJucHPZ2XF7hLn1",
-  "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so the SDS MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro. finance-mbr produced no kpis and no finance-mbr file exists for 12/31, so tiles carry the OddsJam, RotoWire and Optic lead proposal values. OJ MRR uses the bot ($924,304 on 12/29); the ChartMogul reading ($884,694 on 12/30) is a different basis and is not used. OpticOdds Contracted ARR stays pending because the deck figure is a run rate, not contracted ARR. OpticOdds B2B Customers and Pipeline stay stale (as of 11/30 and 12/9)."
+  "note": "Mission Control is still treated as illustrative (last checked Sat 11/14, not re-checked this run), so the SDS MBR tiles stay pending until its actuals and FY26 budget land. K.J. Giles told Matt on 12/11 he is rebuilding Mission Control with Pedro. No finance-mbr file exists for 1/2, so tiles carry the OddsJam, RotoWire and Optic lead proposal values. OJ MRR uses the bot ($930,062 on 1/1); the ChartMogul December close ($885,125 on 12/31) is a different basis and is not used. OpticOdds Contracted ARR stays pending because the deck figure is a run rate, not contracted ARR. OpticOdds B2B Customers and Pipeline stay stale (as of 11/30 and 12/9). RotoWire Retention stays pending: no live RotoWire feed."
 };const SDS_KPIS = [
   {
     "group": "SDS",
@@ -2162,19 +2168,19 @@ const SDS_KPIS_META = {
   {
     "group": "OddsJam",
     "label": "B2C Subs",
-    "value": "6,098",
-    "meta": "Subs counted per the OJ bot, -34 d/d. Paying customers 3,949 (-21 d/d), total customers 4,370. 12/29 post not out at run time.",
-    "asOf": "2026-12-29",
-    "source": "oddsjam lead 12/31 proposal (carried; bot report moved to a channel the agents cannot open)",
+    "value": "6,146",
+    "meta": "OJ bot: +16 vs 12/31. Paying customers 3,919 (+5 d/d).",
+    "asOf": "2027-01-01",
+    "source": "OJ Notifications bot, #oj-ai-analytics (oddsjam lead 1/2 proposal)",
     "status": "live"
   },
   {
     "group": "OddsJam",
     "label": "B2C MRR",
-    "value": "$924,304",
-    "meta": "OJ bot 12/29, excludes customer discounts. ChartMogul shows $884,694 on 12/30, a different basis.",
-    "asOf": "2026-12-29",
-    "source": "OJ Notifications bot via finance lead 12/31 proposal",
+    "value": "$930,062",
+    "meta": "OJ bot 1/1: +$31 vs 12/31, excludes customer discounts. ChartMogul December close was $885,125 on 12/31 (-9.7% vs November), a different basis; do not compare the two.",
+    "asOf": "2027-01-01",
+    "source": "OJ Notifications bot, #oj-ai-analytics (oddsjam lead 1/2 proposal)",
     "status": "live"
   },
   {
@@ -2198,19 +2204,19 @@ const SDS_KPIS_META = {
   {
     "group": "RotoWire",
     "label": "Paid Subs",
-    "value": "47,633",
-    "meta": "Data as of EOD Sun 12/27: DoD -28 (-0.06%), 7-day -201 (-0.4%), YoY +2,220 (+4.9%)",
-    "asOf": "2026-12-29",
-    "source": "RotoWire tracker (rotowire lead 12/31 proposal)",
+    "value": "47,506",
+    "meta": "DoD -42 (-0.09%), 7-day -249 (-0.5%), YoY +2,179 (+4.8%). December: -1,289 (-2.6%) from 48,795 at 11/30.",
+    "asOf": "2026-12-31",
+    "source": "RotoWire Subscriber Tracker bot, #sds-subscription-performance Fri 1/1 (rotowire lead 1/2 proposal)",
     "status": "live"
   },
   {
     "group": "RotoWire",
     "label": "MRR",
-    "value": "$480K",
-    "meta": "DoD -$578 (-0.12%), 7-day -$3,905 (-0.8%), YoY -$702 (-0.1%)",
-    "asOf": "2026-12-29",
-    "source": "RotoWire tracker (rotowire lead 12/31 proposal)",
+    "value": "$478K",
+    "meta": "DoD -$307 (-0.06%), 7-day -$4,753 (-1.0%), YoY -$2,441 (-0.5%). December: -$25K (-5.0%) from $503K at 11/30.",
+    "asOf": "2026-12-31",
+    "source": "RotoWire Subscriber Tracker bot, #sds-subscription-performance Fri 1/1 (rotowire lead 1/2 proposal)",
     "status": "live"
   },
   {
@@ -2234,7 +2240,7 @@ const SDS_KPIS_META = {
     "label": "B2B Customers",
     "value": "227",
     "meta": "Paying customers, vs 185 in Nov 2025; monthly customer churn 13.6% in Nov, partly cleanup, being checked. Replaces 268 from deck draft v1. From Matt's draft deck, not reconciled to a finance source.",
-    "source": "OpticOdds 2027 deck draft (optic lead 12/31 proposal)",
+    "source": "OpticOdds 2027 deck draft, Draft v3 (optic lead 1/2 proposal)",
     "status": "stale",
     "asOf": "2026-11-30"
   },
@@ -2244,7 +2250,7 @@ const SDS_KPIS_META = {
     "value": "About $140K/mo with contract sent or final terms",
     "meta": "Stages as of 11/26 to 12/9; the deck says refresh from HubSpot before sharing. Earlier GTM readings (Shay 12/9): contracts sent or closed-won about $100-130K/mo.",
     "asOf": "2026-12-09",
-    "source": "OpticOdds 2027 deck draft (optic lead 12/31 proposal)",
+    "source": "OpticOdds 2027 deck draft, Draft v3 (optic lead 1/2 proposal)",
     "status": "stale"
   }
 ];
