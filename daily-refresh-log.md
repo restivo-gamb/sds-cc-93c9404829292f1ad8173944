@@ -3843,3 +3843,13 @@ Second run of the day. The scheduled 5:30 AM refresh had already completed (and 
 - Forecast scan: newest still (36), md5 8e73f160... unchanged. Revenue Pulse untouched.
 - Creators: refreshed from API generated_at 2027-01-01T13:42:32Z. Today (1/1) is unscored, so DATA.creators shows scoring day Thu 12/31 from each creator's history (3 on target, 65 pts total; 13 creators). Per-day reasons are not in the API, so card text states points and target status only.
 - Validation OK; encrypted OK (✓ Encrypted); leak probe clean (no const DATA, const QUEUE, names).
+
+## 2027-01-02
+- Decisions merged: 0 (Chrome localStorage read OK, 44 found, 0 new, latest Mon 12/14 02:26Z; Google Form not set up, QUEUE_SINK.formAction empty).
+- Queue: 7 open / 2 added (rw-switch-plans-dead-link, partnerships-gan-google-manual-action-jan) / 2 off the page (optic-switcher-mts-lite-date resolved per Vincenzo 12/31; finance-ramp-yearend-approvals now P2 with stale text, moved to overflow) / 22 in overflow. All seven open cards are P1. Lead proposals for 1/2 were present, so no "lead agents did not run" flag.
+- Lead proposal files present 1/2: finance, oddsjam, optic, optic-product, partnerships, rotowire, sds. finance-mbr absent.
+- SDS KPIs: 6 live / 2 stale / 6 pending (14 tiles). OJ B2C Subs/MRR and RW Paid Subs/MRR refreshed from 1/1 and 12/31 bot figures. Mission Control still treated as illustrative.
+- Forecast scan: newest still (36), mtime 12/18, md5 8e73f160... unchanged; nothing in __inbox. Revenue Pulse untouched.
+- Creators: refreshed from API generated_at 2027-01-02T12:34:21Z, scoring day Fri 1/1 (2 on target, 50 pts total; 13 creators). Fetched through Chrome, the device shell has no network.
+- Validation OK (one mid-run splice error, a stray "}" after QUEUE_META and "]]" after QUEUE, fixed before encrypting). Encrypted OK (✓ Encrypted). Leak probe clean (no const DATA, const QUEUE, names, figures).
+- Auto-push: confirmed, main be7b303..3eec41b pushed after the write (log read 12:36Z).
